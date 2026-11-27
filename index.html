@@ -57,6 +57,14 @@
   .stat span { font-size: 12px; color: var(--muted); letter-spacing: 0.1em; }
 
   .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; color: var(--muted); font-size: 13px; }
+  .bar { flex-wrap: wrap; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+  .sort { display: inline-flex; align-items: center; gap: 8px; }
+  .sort select {
+    padding: 5px 8px; border: 1px solid var(--line); border-radius: 4px; cursor: pointer;
+    background: var(--panel); color: var(--text); font: inherit; color-scheme: dark;
+  }
+  .sort select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
   .toggle { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; }
   .toggle input { accent-color: var(--gold); width: 15px; height: 15px; margin: 0; }
 
@@ -114,7 +122,17 @@
   <section class="stats" id="stats"></section>
   <div class="bar">
     <span id="hint"></span>
-    <label class="toggle"><input type="checkbox" id="reveal"><span>显示未遇到的首领名字（剧透）</span></label>
+    <div class="controls">
+      <label class="sort">排序
+        <select id="sort">
+          <option value="default">默认顺序</option>
+          <option value="deaths">身陨最多</option>
+          <option value="slow">用时最长</option>
+          <option value="fast">用时最短</option>
+        </select>
+      </label>
+      <label class="toggle"><input type="checkbox" id="reveal"><span>显示未遇到的首领名字（剧透）</span></label>
+    </div>
   </div>
   <main class="grid" id="grid"></main>
   <footer id="foot"></footer>
@@ -223,6 +241,16 @@
     renderTabs();
     const reveal = $('reveal').checked;
     const list = bosses.filter((b) => inTab(b, current));
+    // Array.prototype.sort is stable, so ties keep the catalog order. Bosses with nothing to
+    // compare (never fought, or no best time) go last.
+    const sort = $('sort').value;
+    const rank = { won: 0, tried: 1, unseen: 2 };
+    if (sort === 'deaths') {
+      list.sort((a, z) => rank[a.state === 'unseen' ? 'unseen' : 'won'] - rank[z.state === 'unseen' ? 'unseen' : 'won'] || z.deaths - a.deaths);
+    } else if (sort === 'slow' || sort === 'fast') {
+      const dir = sort === 'slow' ? -1 : 1;
+      list.sort((a, z) => (a.best == null) - (z.best == null) || (a.best == null ? rank[a.state] - rank[z.state] : dir * (a.best - z.best)));
+    }
     const counted = list.filter((b) => b.counted);
     const won = counted.filter((b) => b.state === 'won').length;
     const pct = counted.length ? Math.round((won / counted.length) * 100) : 0;
@@ -240,6 +268,13 @@
     if (!btn) return;
     current = btn.dataset.id;
     store.set('pbz.tab', current);
+    render();
+  });
+  // A ?sort=deaths link overrides the remembered choice.
+  $('sort').value = new URLSearchParams(location.search).get('sort') ?? store.get('pbz.sort', 'default');
+  if (!$('sort').value) $('sort').value = 'default';
+  $('sort').addEventListener('change', (e) => {
+    store.set('pbz.sort', e.target.value);
     render();
   });
   $('reveal').addEventListener('change', (e) => {
