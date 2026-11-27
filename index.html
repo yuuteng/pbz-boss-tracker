@@ -202,10 +202,8 @@
       lines.push(`<div class="line">教学关卡</div>`);
     } else if (b.state === 'won') {
       lines.push(`<div class="line">最佳用时 ${b.best != null ? clock(b.best) : '-'}</div>`);
-      lines.push(`<div class="line sub">挑战 ${b.attempts} 次</div>`);
     } else if (b.state === 'tried') {
       lines.push(`<div class="line state">尚未击败</div>`);
-      lines.push(`<div class="line sub">挑战 ${b.attempts} 次</div>`);
     } else {
       lines.push(`<div class="line sub">未遭遇</div>`);
     }
