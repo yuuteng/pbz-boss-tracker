@@ -198,9 +198,11 @@
     const hidden = b.state === 'unseen' && !reveal;
     const name = hidden ? '？？？' : b.zh;
     const lines = [];
-    if (b.state === 'won') {
+    if (b.noRecord) {
+      lines.push(`<div class="line">-</div>`);
+    } else if (b.state === 'won') {
       lines.push(`<div class="line">最佳用时 ${b.best != null ? clock(b.best) : '-'}</div>`);
-      lines.push(`<div class="line sub">${b.noRecord ? '教学战 · 游戏不记录战绩' : `挑战 ${b.attempts} 次`}</div>`);
+      lines.push(`<div class="line sub">挑战 ${b.attempts} 次</div>`);
     } else if (b.state === 'tried') {
       lines.push(`<div class="line state">尚未击败</div>`);
       lines.push(`<div class="line sub">挑战 ${b.attempts} 次</div>`);
