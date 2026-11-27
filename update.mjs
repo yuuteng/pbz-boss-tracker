@@ -155,6 +155,15 @@ for (const [id, recs] of Object.entries(records)) {
   });
 }
 
+// The game writes no BossRecord for a tutorial fight. When the account-wide codex lists such a boss as
+// discovered, mark it so the page counts it as defeated and shows "-" for the missing numbers.
+const discovered = new Set(
+  (slots.__Advanced__?.Codex?.DiscoveredEnemies ?? []).map((p) => p.split('.').pop().replace(/_C$/, '')),
+);
+for (const b of bosses) {
+  if (b.id.endsWith('_Tutorial') && discovered.has(b.id) && Object.keys(b.records).length === 0) b.noRecord = true;
+}
+
 const mapOrder = new Map(maps.map((m) => [m.id, m.order]));
 bosses.sort((a, b) => (mapOrder.get(a.map) ?? 99) - (mapOrder.get(b.map) ?? 99) || a.order - b.order);
 
@@ -174,5 +183,5 @@ const unchanged = previousStamp !== undefined && previous === render({ ...data, 
 if (!unchanged) fs.writeFileSync(dataPath, render(data));
 
 const counted = bosses.filter((b) => b.counted);
-const defeated = counted.filter((b) => Object.values(b.records).some((r) => r.kills > 0)).length;
+const defeated = counted.filter((b) => b.noRecord || Object.values(b.records).some((r) => r.kills > 0)).length;
 console.log(`OK: ${defeated}/${counted.length} bosses defeated. Latest save ${data.latest?.savedAt}. ${unchanged ? 'No change in data.js' : 'Wrote data.js'}`);
