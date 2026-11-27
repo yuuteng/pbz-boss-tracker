@@ -165,8 +165,14 @@ const data = {
   maps: maps.filter((m) => bosses.some((b) => b.map === m.id)),
   bosses,
 };
-fs.writeFileSync(path.join(HERE, 'data.js'), `window.PBZ_DATA = ${JSON.stringify(data, null, 1)};\n`);
+// Leave data.js untouched when only the timestamp would change, so a repeated run is a no-op.
+const dataPath = path.join(HERE, 'data.js');
+const render = (d) => `window.PBZ_DATA = ${JSON.stringify(d, null, 1)};\n`;
+const previous = fs.existsSync(dataPath) ? fs.readFileSync(dataPath, 'utf8').replace(/\r\n/g, '\n') : '';
+const previousStamp = previous.match(/"generatedAt": "([^"]+)"/)?.[1];
+const unchanged = previousStamp !== undefined && previous === render({ ...data, generatedAt: previousStamp });
+if (!unchanged) fs.writeFileSync(dataPath, render(data));
 
 const counted = bosses.filter((b) => b.counted);
 const defeated = counted.filter((b) => Object.values(b.records).some((r) => r.kills > 0)).length;
-console.log(`OK: ${defeated}/${counted.length} bosses defeated. Latest save ${data.latest?.savedAt}. Wrote data.js`);
+console.log(`OK: ${defeated}/${counted.length} bosses defeated. Latest save ${data.latest?.savedAt}. ${unchanged ? 'No change in data.js' : 'Wrote data.js'}`);
