@@ -1,0 +1,21 @@
+# 影之刃零 · 首领战绩
+
+A personal boss-record page for *Phantom Blade Zero*, built from a local save file: which bosses are defeated, on which difficulty, how many attempts and the best time.
+
+Unofficial fan project. Not affiliated with S-GAME. It contains no game artwork.
+
+## How it works
+
+- `update.mjs` reads `PBZSaveGame.sav` (read-only), decrypts it, and writes `data.js`.
+- `index.html` shows `data.js`. It is a static page with no build step.
+- `更新数据.bat` runs the update, then commits and pushes `data.js`, which redeploys the page.
+
+## Setup
+
+1. Install Node.js 18 or later.
+2. Create `save-path.txt` next to `update.mjs`, holding the full path of your `PBZSaveGame.sav` on one line. It is in `ProjectPBZ\Saved\SaveGames\Steam\<id>\` inside the game folder.
+3. Run `node update.mjs`, then open `index.html`.
+
+## Credits
+
+The save format (PBZS v3), the key and the boss catalog in `catalog/` come from [SaveSmith](https://github.com/gundamff/SaveSmith) (MIT, see `catalog/SaveSmith-LICENSE.txt`). The Oodle decoder in `lib/ooz/` is the oozextract 0.5.7 WASM build (MIT).

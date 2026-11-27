@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影之刃零 · 首领战绩</title>
+<style>
+  :root {
+    --bg: #0d0c0b;
+    --panel: #171513;
+    --panel-2: #1f1c19;
+    --line: #2c2823;
+    --text: #e9e1d3;
+    --muted: #8d8477;
+    --faint: #5a544b;
+    --gold: #c9a45c;
+    --gold-dim: #7d6739;
+    --blood: #c2463e;
+    --display: "KaiTi", "STKaiti", "Kaiti SC", "Noto Serif SC", serif;
+    --body: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 16px 64px; }
+
+  header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; }
+  h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: 34px; letter-spacing: 0.08em; }
+  h1 small { display: block; margin-top: 2px; font-family: var(--body); font-size: 12px; letter-spacing: 0.3em; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px 22px; color: var(--muted); font-size: 13px; }
+  .meta b { color: var(--text); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+  nav { display: flex; gap: 4px; margin: 26px 0 0; overflow-x: auto; border-bottom: 1px solid var(--line); scrollbar-width: none; }
+  nav::-webkit-scrollbar { display: none; }
+  nav button {
+    flex: none; padding: 10px 14px 12px; border: 0; background: none; cursor: pointer;
+    font-family: var(--display); font-size: 19px; color: var(--muted);
+    border-bottom: 2px solid transparent; margin-bottom: -1px;
+  }
+  nav button span { margin-left: 6px; font-family: var(--body); font-size: 11px; color: var(--faint); font-variant-numeric: tabular-nums; }
+  nav button:hover { color: var(--text); }
+  nav button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--gold); }
+  nav button[aria-selected="true"] span { color: var(--gold); }
+  nav button:focus-visible, .toggle input:focus-visible + span { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 14px 8px; text-align: center; }
+  .stat b { display: block; font-size: 28px; font-weight: 400; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: 12px; color: var(--muted); letter-spacing: 0.1em; }
+
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; color: var(--muted); font-size: 13px; }
+  .toggle { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; }
+  .toggle input { accent-color: var(--gold); width: 15px; height: 15px; margin: 0; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+  .card { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .art {
+    position: relative; aspect-ratio: 5 / 4; display: grid; place-items: center;
+    background: radial-gradient(120% 90% at 50% 0%, #2a2520 0%, #15130f 70%);
+    font-family: var(--display); font-size: 76px; line-height: 1; color: #d8cbb2;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
+  }
+  .badge { position: absolute; top: 0; left: 0; padding: 3px 9px 4px; font-family: var(--display); font-size: 14px; color: #f1dfb6; background: rgba(120, 92, 40, 0.82); border-bottom-right-radius: 6px; }
+  .deaths { position: absolute; right: 7px; bottom: 6px; display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--blood); font-variant-numeric: tabular-nums; }
+  .deaths svg { width: 14px; height: 14px; fill: currentColor; }
+  .info { padding: 9px 10px 11px; text-align: center; }
+  .name { font-family: var(--display); font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .line { margin-top: 2px; font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .line.sub { color: var(--faint); font-size: 11.5px; }
+
+  .card.won { border-color: #3a3327; }
+  .card.won .art { color: var(--gold); background: radial-gradient(120% 90% at 50% 0%, #3a2f1c 0%, #17140f 72%); }
+  .card.tried .art { color: #c98a82; background: radial-gradient(120% 90% at 50% 0%, #37201d 0%, #16110f 72%); }
+  .card.tried .line.state { color: var(--blood); }
+  .card.unseen { background: transparent; border-style: dashed; }
+  .card.unseen .art { background: none; color: #332f29; text-shadow: none; }
+  .card.unseen .name { color: var(--faint); }
+  .card.extra .name::after { content: " ·阶段"; font-family: var(--body); font-size: 11px; color: var(--faint); }
+
+  .empty { padding: 48px 0; text-align: center; color: var(--muted); }
+  footer { margin-top: 34px; color: var(--faint); font-size: 12px; line-height: 1.8; }
+  footer code { color: var(--muted); font-family: Consolas, monospace; }
+
+  @media (max-width: 520px) {
+    h1 { font-size: 28px; }
+    .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .art { font-size: 60px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>首领战绩<small>PHANTOM BLADE ZERO</small></h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <nav id="tabs" role="tablist" aria-label="地区"></nav>
+  <section class="stats" id="stats"></section>
+  <div class="bar">
+    <span id="hint"></span>
+    <label class="toggle"><input type="checkbox" id="reveal"><span>显示未遇到的首领名字（剧透）</span></label>
+  </div>
+  <main class="grid" id="grid"></main>
+  <footer id="foot"></footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.PBZ_DATA;
+  const $ = (id) => document.getElementById(id);
+  if (!D) {
+    $('grid').outerHTML = '<p class="empty">没有数据。先双击「更新数据.bat」。</p>';
+    return;
+  }
+
+  const DIFF = ['辅助', '入阵者', '破局者', '逆天者', '六十六天'];
+  const SKULL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7 2 3 5.8 3 10.5c0 2.9 1.5 5.4 3.8 6.9V20a2 2 0 0 0 2 2h.7v-2.5h1.5V22h2v-2.5h1.500V22h.7a2 2 0 0 0 2-2v-2.600c2.300-1.500 3.800-4 3.800-6.900C21 5.800 17 2 12 2ZM8.500 13.500a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm3.500 3.500-1.200-2.500h2.400L12 17Zm3.500-3.500a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>';
+
+  const store = {
+    get(k, fallback) { try { return localStorage.getItem(k) ?? fallback; } catch { return fallback; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch { /* storage blocked */ } },
+  };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const clock = (ms) => {
+    const s = Math.floor(ms / 1000);
+    return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+  };
+  const diffName = (key) => {
+    const [cycle, diff] = key.split('_').map(Number);
+    return (cycle > 0 ? '周目' + cycle + ' · ' : '') + (DIFF[diff] ?? '难度' + diff);
+  };
+  // "追命：六绝凶镰" -> 镰 is less telling than 追; use the first character of the title part.
+  const glyph = (name) => (name.replace(/^[^一-鿿]+/, '').charAt(0) || '？');
+
+  const bosses = D.bosses.map((b) => {
+    const recs = Object.entries(b.records).map(([key, r]) => ({ key, ...r }));
+    recs.sort((a, z) => z.key.localeCompare(a.key, 'en', { numeric: true }));
+    const wins = recs.filter((r) => r.kills > 0);
+    const best = wins.filter((r) => r.bestMs != null).sort((a, z) => a.bestMs - z.bestMs)[0];
+    return {
+      ...b,
+      recs,
+      attempts: recs.reduce((n, r) => n + r.attempts, 0),
+      deaths: recs.reduce((n, r) => n + Math.max(0, r.attempts - r.kills), 0),
+      state: wins.length ? 'won' : recs.length ? 'tried' : 'unseen',
+      badge: (wins[0] ?? recs[0])?.key ?? null,
+      best: best?.bestMs ?? null,
+    };
+  });
+
+  const tabs = [{ id: '*', zh: '全部' }, ...D.maps];
+  if (bosses.some((b) => !D.maps.some((m) => m.id === b.map))) tabs.push({ id: '?', zh: '其他' });
+  const inTab = (b, id) => id === '*' || b.map === id || (id === '?' && !D.maps.some((m) => m.id === b.map));
+
+  let current = store.get('pbz.tab', '*');
+  if (!tabs.some((t) => t.id === current)) current = '*';
+  $('reveal').checked = store.get('pbz.reveal', '0') === '1';
+
+  function renderMeta() {
+    const L = D.latest;
+    if (!L) return;
+    const h = Math.floor(L.playSeconds / 3600), m = Math.floor((L.playSeconds % 3600) / 60);
+    const parts = [
+      ['难度', (L.cycle > 0 ? '周目' + L.cycle + ' · ' : '') + (DIFF[L.difficulty] ?? '—')],
+      ['游戏时长', h + ' 小时 ' + m + ' 分'],
+      ['身陨', L.deaths + ' 次'],
+      ['存档时间', L.savedAt.replace('-', ' ').replace(/\.(\d\d)\.(\d\d)$/, ':$1:$2')],
+    ];
+    $('meta').innerHTML = parts.map(([k, v]) => `<span>${k} <b>${esc(v)}</b></span>`).join('');
+  }
+
+  function renderTabs() {
+    $('tabs').innerHTML = tabs.map((t) => {
+      const list = bosses.filter((b) => b.counted && inTab(b, t.id));
+      const won = list.filter((b) => b.state === 'won').length;
+      return `<button role="tab" data-id="${esc(t.id)}" aria-selected="${t.id === current}">${esc(t.zh)}<span>${won}/${list.length}</span></button>`;
+    }).join('');
+  }
+
+  function card(b, reveal) {
+    const hidden = b.state === 'unseen' && !reveal;
+    const name = hidden ? '？？？' : b.zh;
+    const lines = [];
+    if (b.state === 'won') {
+      lines.push(`<div class="line">最佳用时 ${b.best != null ? clock(b.best) : '—'}</div>`);
+      lines.push(`<div class="line sub">挑战 ${b.attempts} 次</div>`);
+    } else if (b.state === 'tried') {
+      lines.push(`<div class="line state">尚未击败</div>`);
+      lines.push(`<div class="line sub">挑战 ${b.attempts} 次</div>`);
+    } else {
+      lines.push(`<div class="line sub">未遭遇</div>`);
+    }
+    const detail = b.recs.map((r) =>
+      `${diffName(r.key)}：挑战 ${r.attempts}，击败 ${r.kills}` + (r.bestMs != null ? `，最佳 ${clock(r.bestMs)}` : '')).join('\n');
+    return `<article class="card ${b.state}${b.counted ? '' : ' extra'}" title="${esc(hidden ? '未遭遇' : b.zh + (detail ? '\n' + detail : ''))}">
+      <div class="art">${esc(hidden ? '？' : glyph(b.zh))}
+        ${b.badge ? `<span class="badge">${esc(diffName(b.badge))}</span>` : ''}
+        ${b.state !== 'unseen' ? `<span class="deaths" aria-label="身陨 ${b.deaths} 次">${SKULL}${b.deaths}</span>` : ''}
+      </div>
+      <div class="info"><div class="name">${esc(name)}</div>${lines.join('')}</div>
+    </article>`;
+  }
+
+  function render() {
+    renderTabs();
+    const reveal = $('reveal').checked;
+    const list = bosses.filter((b) => inTab(b, current));
+    const counted = list.filter((b) => b.counted);
+    const won = counted.filter((b) => b.state === 'won').length;
+    const pct = counted.length ? Math.round((won / counted.length) * 100) : 0;
+    $('stats').innerHTML =
+      `<div class="stat"><b>${won}</b><span>已击败首领</span></div>` +
+      `<div class="stat"><b>${counted.length}</b><span>首领数量</span></div>` +
+      `<div class="stat"><b>${pct}%</b><span>击败完成度</span></div>`;
+    const deaths = list.reduce((n, b) => n + b.deaths, 0);
+    $('hint').textContent = `本页首领战身陨 ${deaths} 次`;
+    $('grid').innerHTML = list.map((b) => card(b, reveal)).join('') || '<p class="empty">这里还没有首领。</p>';
+  }
+
+  $('tabs').addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-id]');
+    if (!btn) return;
+    current = btn.dataset.id;
+    store.set('pbz.tab', current);
+    render();
+  });
+  $('reveal').addEventListener('change', (e) => {
+    store.set('pbz.reveal', e.target.checked ? '1' : '0');
+    render();
+  });
+
+  renderMeta();
+  render();
+  const gen = new Date(D.generatedAt);
+  $('foot').innerHTML =
+    `数据更新于 ${esc(gen.toLocaleString('zh-CN'))}，读自本地存档。` +
+    `<br>身陨 = 挑战次数 − 击败次数。标「阶段」的条目是同一场战斗的前一阶段，不计入首领数量。` +
+    `<br>非官方页面，与 S-GAME 无关。存档格式与首领名单来自 MIT 项目 SaveSmith。`;
+})();
+</script>
+</body>
+</html>
