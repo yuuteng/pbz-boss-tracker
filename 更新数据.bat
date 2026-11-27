@@ -4,13 +4,14 @@ cd /d "%~dp0"
 node update.mjs
 if errorlevel 1 goto failed
 
-rem Build the folder that goes to Cloudflare Pages: the page, the data and the local-only portraits.
+rem Build dist\, the only folder wrangler uploads (see wrangler.jsonc): the page, the data and the
+rem local-only portraits. The site must stay behind Cloudflare Access while portraits are in it.
 if exist dist rmdir /s /q dist
 mkdir dist
 copy /y index.html dist\ >nul
 copy /y data.js dist\ >nul
 if exist portraits xcopy /e /i /q /y portraits dist\portraits >nul
-call npx --yes wrangler pages deploy dist --project-name pbz-boss-tracker --branch main --commit-dirty=true
+call npx --yes wrangler deploy
 if errorlevel 1 goto failed
 
 rem Keep the code and data history on GitHub (no portraits).
@@ -21,7 +22,7 @@ if errorlevel 1 (
   git push -q
 )
 
-start "" "https://pbz-boss-tracker.pages.dev/"
+start "" "https://pbz-boss-tracker.yuuteng.workers.dev/"
 exit /b 0
 
 :failed

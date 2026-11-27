@@ -1,0 +1,9 @@
+{
+  // Static site on Cloudflare Workers. Only dist/ is uploaded: never the project root,
+  // which holds save-path.txt and the source portraits folder.
+  "name": "pbz-boss-tracker",
+  "compatibility_date": "2026-11-23",
+  "assets": {
+    "directory": "./dist"
+  }
+}
