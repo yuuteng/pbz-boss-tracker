@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-27T11:15:17.960Z",
+ "generatedAt": "2026-11-27T11:34:57.864Z",
  "latest": {
   "name": "ManualSave5",
   "savedAt": "2026.11.26-23.40.50",
@@ -182,7 +182,8 @@ window.PBZ_DATA = {
    "map": "ZhuLinGuWu",
    "order": 1,
    "counted": true,
-   "records": {}
+   "records": {},
+   "noRecord": true
   },
   {
    "id": "BP_Monster_ZuoShang",
