@@ -4,20 +4,24 @@ cd /d "%~dp0"
 node update.mjs
 if errorlevel 1 goto failed
 
+rem Build the folder that goes to Cloudflare Pages: the page, the data and the local-only portraits.
+if exist dist rmdir /s /q dist
+mkdir dist
+copy /y index.html dist\ >nul
+copy /y data.js dist\ >nul
+if exist portraits xcopy /e /i /q /y portraits dist\portraits >nul
+call npx --yes wrangler pages deploy dist --project-name pbz-boss-tracker --branch main --commit-dirty=true
+if errorlevel 1 goto failed
+
+rem Keep the code and data history on GitHub (no portraits).
 git add data.js
 git diff --cached --quiet
-if not errorlevel 1 (
-  echo No change since the last update.
-  goto open
+if errorlevel 1 (
+  git commit -q -m "Update boss records"
+  git push -q
 )
-git commit -q -m "Update boss records"
-if errorlevel 1 goto failed
-git push -q
-if errorlevel 1 goto failed
-echo Pushed. The page updates in about one minute.
 
-:open
-start "" "https://yuuteng.github.io/pbz-boss-tracker/"
+start "" "https://pbz-boss-tracker.pages.dev/"
 exit /b 0
 
 :failed

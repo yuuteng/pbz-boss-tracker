@@ -8,7 +8,8 @@ Unofficial fan project. Not affiliated with S-GAME. It contains no game artwork.
 
 - `update.mjs` reads `PBZSaveGame.sav` (read-only), decrypts it, and writes `data.js`.
 - `index.html` shows `data.js`. It is a static page with no build step.
-- `更新数据.bat` runs the update, then commits and pushes `data.js`, which redeploys the page.
+- `更新数据.bat` runs the update, deploys the page to Cloudflare Pages with `wrangler`, then commits and pushes `data.js`.
+- Optional portraits: the page shows `portraits/<bossId>.webp` when the file exists and falls back to a calligraphy character when it does not. The folder is not in this repository.
 
 ## Setup
 

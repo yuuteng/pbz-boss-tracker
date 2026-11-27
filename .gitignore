@@ -1,1 +1,5 @@
 save-path.txt
+portraits/
+dist/
+.wrangler/
+node_modules/

@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-27T10:33:23.528Z",
+ "generatedAt": "2026-11-27T10:49:46.513Z",
  "latest": {
   "name": "ManualSave5",
   "savedAt": "2026.11.26-23.40.50",
@@ -260,6 +260,7 @@ window.PBZ_DATA = {
    "map": "XiGu",
    "order": 20.5,
    "counted": false,
+   "portrait": "BP_Monster_HookMan_HorseCartCombat",
    "records": {
     "0_3": {
      "attempts": 6,

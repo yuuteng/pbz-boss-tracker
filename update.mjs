@@ -21,8 +21,13 @@ const OOZ_WASM_SHA256 = 'a4207524a1edee6a67bd8fb3707011adb32a244595149d3ddf86fdd
 
 // Boss fights that the save records but the in-game codex does not list as their own entry.
 const EXTRA_BOSSES = {
-  BP_Monster_HookMan: { zh: '猎杀者：追命', map: 'XiGu', after: 'BP_Monster_YuCong_FirstTime' },
-  BP_Monster_YuCong: { zh: '卅四号.混沌魔偶：“玉琮”', map: 'FuJiZhiLin', after: 'BP_Monster_ChiLian_P2' },
+  // `portrait` names the codex boss whose portrait file this fight borrows.
+  BP_Monster_HookMan: {
+    zh: '猎杀者：追命', map: 'XiGu', after: 'BP_Monster_YuCong_FirstTime', portrait: 'BP_Monster_HookMan_HorseCartCombat',
+  },
+  BP_Monster_YuCong: {
+    zh: '卅四号.混沌魔偶：“玉琮”', map: 'FuJiZhiLin', after: 'BP_Monster_ChiLian_P2', portrait: 'BP_Monster_YuCong_P1',
+  },
 };
 
 function unseal(block) {
@@ -145,6 +150,7 @@ for (const [id, recs] of Object.entries(records)) {
     map: extra?.map ?? codex?.ownMapId ?? 'Unknown',
     order: anchor ? anchor.order + 0.5 : (codex?.displayOrder ?? 999),
     counted: false,
+    portrait: extra?.portrait,
     records: recs,
   });
 }

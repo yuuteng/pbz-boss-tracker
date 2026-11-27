@@ -60,12 +60,20 @@
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
   .card { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
   .art {
-    position: relative; aspect-ratio: 5 / 4; display: grid; place-items: center;
+    position: relative; aspect-ratio: 1 / 1; display: grid; place-items: center; overflow: hidden;
     background: radial-gradient(120% 90% at 50% 0%, #2a2520 0%, #15130f 70%);
     font-family: var(--display); font-size: 76px; line-height: 1; color: #d8cbb2;
     text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
   }
-  .badge { position: absolute; top: 0; left: 0; padding: 3px 9px 4px; font-family: var(--display); font-size: 14px; color: #f1dfb6; background: rgba(120, 92, 40, 0.82); border-bottom-right-radius: 6px; }
+  /* Portraits are optional: the folder is not in the repository, and a missing file leaves the glyph. */
+  .art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
+  .art.has-img { background: radial-gradient(120% 90% at 50% 0%, #cfc8bb 0%, #8e877b 100%); }
+  .art.has-img .glyph { visibility: hidden; }
+  .card.tried .art.has-img img { filter: grayscale(0.85) brightness(0.8); }
+  .card.unseen .art.has-img { background: #1b1916; }
+  .card.unseen .art.has-img img { filter: grayscale(1) brightness(0.45); }
+  .art.has-img .deaths { padding: 1px 6px 1px 5px; border-radius: 10px; background: rgba(13, 12, 11, 0.72); color: #ff7a70; }
+  .badge { position: absolute; z-index: 1; top: 0; left: 0; padding: 3px 9px 4px; font-family: var(--display); font-size: 14px; color: #f1dfb6; background: rgba(120, 92, 40, 0.82); border-bottom-right-radius: 6px; }
   .deaths { position: absolute; right: 7px; bottom: 6px; display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--blood); font-variant-numeric: tabular-nums; }
   .deaths svg { width: 14px; height: 14px; fill: currentColor; }
   .info { padding: 9px 10px 11px; text-align: center; }
@@ -199,7 +207,8 @@
     const detail = b.recs.map((r) =>
       `${diffName(r.key)}：挑战 ${r.attempts}，击败 ${r.kills}` + (r.bestMs != null ? `，最佳 ${clock(r.bestMs)}` : '')).join('\n');
     return `<article class="card ${b.state}${b.counted ? '' : ' extra'}" title="${esc(hidden ? '未遭遇' : b.zh + (detail ? '\n' + detail : ''))}">
-      <div class="art">${esc(hidden ? '？' : glyph(b.zh))}
+      <div class="art"><span class="glyph">${esc(hidden ? '？' : glyph(b.zh))}</span>
+        ${hidden ? '' : `<img src="portraits/${esc(b.portrait ?? b.id)}.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()">`}
         ${b.badge ? `<span class="badge">${esc(diffName(b.badge))}</span>` : ''}
         ${b.state !== 'unseen' ? `<span class="deaths" aria-label="身陨 ${b.deaths} 次">${SKULL}${b.deaths}</span>` : ''}
       </div>
