@@ -199,7 +199,7 @@
     const name = hidden ? '？？？' : b.zh;
     const lines = [];
     if (b.noRecord) {
-      lines.push(`<div class="line">-</div>`);
+      lines.push(`<div class="line">教学关卡</div>`);
     } else if (b.state === 'won') {
       lines.push(`<div class="line">最佳用时 ${b.best != null ? clock(b.best) : '-'}</div>`);
       lines.push(`<div class="line sub">挑战 ${b.attempts} 次</div>`);
@@ -215,7 +215,7 @@
       <div class="art"><span class="glyph">${esc(hidden ? '？' : glyph(b.zh))}</span>
         ${hidden ? '' : `<img src="portraits/${esc(b.portrait ?? b.id)}.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()">`}
         ${b.badge ? `<span class="badge">${esc(diffName(b.badge))}</span>` : ''}
-        ${b.state !== 'unseen' ? `<span class="deaths" aria-label="${b.noRecord ? '身陨次数无记录' : `身陨 ${b.deaths} 次`}">${SKULL}${b.noRecord ? '-' : b.deaths}</span>` : ''}
+        ${b.state !== 'unseen' ? `<span class="deaths" aria-label="身陨 ${b.deaths} 次">${SKULL}${b.deaths}</span>` : ''}
       </div>
       <div class="info"><div class="name">${esc(name)}</div>${lines.join('')}</div>
     </article>`;
