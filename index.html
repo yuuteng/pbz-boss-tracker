@@ -245,7 +245,10 @@
     // compare (never fought, or no best time) go last.
     const sort = $('sort').value;
     const rank = { won: 0, tried: 1, unseen: 2 };
-    if (sort === 'deaths') {
+    if (sort === 'default') {
+      // Catalog order, with the bosses not met yet moved to the end.
+      list.sort((a, z) => (a.state === 'unseen') - (z.state === 'unseen'));
+    } else if (sort === 'deaths') {
       list.sort((a, z) => rank[a.state === 'unseen' ? 'unseen' : 'won'] - rank[z.state === 'unseen' ? 'unseen' : 'won'] || z.deaths - a.deaths);
     } else if (sort === 'slow' || sort === 'fast') {
       const dir = sort === 'slow' ? -1 : 1;
