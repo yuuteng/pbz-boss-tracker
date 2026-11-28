@@ -1,49 +1,60 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-28T13:42:08.181Z",
+ "generatedAt": "2026-11-28T15:50:41.784Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.11.28-14.40.05",
-  "playSeconds": 29903,
+  "savedAt": "2026.11.28-16.49.33",
+  "playSeconds": 35734,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Fujizhilin_WP",
-  "deaths": 43,
-  "dust": 8906,
-  "remainingDays": 61
+  "deaths": 51,
+  "dust": 15363,
+  "remainingDays": 60
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.11.28-14.40.05",
-   "playSeconds": 29903,
+   "savedAt": "2026.11.28-16.49.33",
+   "playSeconds": 35734,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Fujizhilin_WP",
-   "deaths": 43,
-   "dust": 8906,
-   "remainingDays": 61
+   "deaths": 51,
+   "dust": 15363,
+   "remainingDays": 60
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.11.28-14.40.05",
-   "playSeconds": 29903,
+   "savedAt": "2026.11.28-16.49.28",
+   "playSeconds": 35728,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Fujizhilin_WP",
-   "deaths": 43,
-   "dust": 8906,
-   "remainingDays": 61
+   "deaths": 51,
+   "dust": 15363,
+   "remainingDays": 60
+  },
+  {
+   "name": "ManualSave6",
+   "savedAt": "2026.11.28-16.42.39",
+   "playSeconds": 35407,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 50,
+   "dust": 11677,
+   "remainingDays": 60
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.11.28-14.19.12",
-   "playSeconds": 28761,
+   "savedAt": "2026.11.28-16.42.29",
+   "playSeconds": 35397,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Fujizhilin_WP",
-   "deaths": 42,
-   "dust": 12834,
-   "remainingDays": 61
+   "deaths": 50,
+   "dust": 11677,
+   "remainingDays": 60
   },
   {
    "name": "ManualSave4",
@@ -356,7 +367,13 @@ window.PBZ_DATA = {
    "map": "FuJiZhiLin",
    "order": 25,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 4,
+     "kills": 1,
+     "bestMs": 300100
+    }
+   }
   },
   {
    "id": "BP_Monster_JingYe",
@@ -366,9 +383,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 1,
-     "kills": 0,
-     "bestMs": null
+     "attempts": 5,
+     "kills": 1,
+     "bestMs": 275636
     }
    }
   },
