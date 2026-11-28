@@ -1,71 +1,71 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-27T11:34:57.864Z",
+ "generatedAt": "2026-11-28T12:16:01.093Z",
  "latest": {
-  "name": "ManualSave5",
-  "savedAt": "2026.11.26-23.40.50",
-  "playSeconds": 20161,
+  "name": "ManualSave4",
+  "savedAt": "2026.11.28-12.58.32",
+  "playSeconds": 26557,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Xigu_WP",
-  "deaths": 23,
-  "dust": 22418,
+  "level": "PBZ_Fujizhilin_WP",
+  "deaths": 38,
+  "dust": 1000,
   "remainingDays": 61
  },
  "slots": [
   {
-   "name": "ManualSave5",
-   "savedAt": "2026.11.26-23.40.50",
-   "playSeconds": 20161,
+   "name": "ManualSave4",
+   "savedAt": "2026.11.28-12.58.32",
+   "playSeconds": 26557,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Xigu_WP",
-   "deaths": 23,
-   "dust": 22418,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 38,
+   "dust": 1000,
    "remainingDays": 61
   },
   {
    "name": "AutoSave0",
-   "savedAt": "2026.11.26-23.40.42",
-   "playSeconds": 20153,
+   "savedAt": "2026.11.28-12.58.25",
+   "playSeconds": 26550,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Xigu_WP",
-   "deaths": 23,
-   "dust": 22418,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 38,
+   "dust": 1000,
    "remainingDays": 61
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.11.26-23.40.42",
-   "playSeconds": 20153,
+   "savedAt": "2026.11.28-12.58.25",
+   "playSeconds": 26550,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Xigu_WP",
-   "deaths": 23,
-   "dust": 22418,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 38,
+   "dust": 1000,
    "remainingDays": 61
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.11.26-23.22.31",
-   "playSeconds": 19115,
+   "savedAt": "2026.11.28-12.36.53",
+   "playSeconds": 25304,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Xigu_WP",
-   "deaths": 23,
-   "dust": 25764,
-   "remainingDays": 62
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 34,
+   "dust": 9926,
+   "remainingDays": 61
   },
   {
-   "name": "ManualSave4",
-   "savedAt": "2026.11.26-22.03.50",
-   "playSeconds": 15458,
+   "name": "ManualSave5",
+   "savedAt": "2026.11.27-23.30.52",
+   "playSeconds": 22485,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Xigu_WP",
-   "deaths": 12,
-   "dust": 5083,
-   "remainingDays": 64
+   "deaths": 25,
+   "dust": 15863,
+   "remainingDays": 61
   },
   {
    "name": "ManualSave3",
@@ -292,9 +292,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 4,
-     "kills": 0,
-     "bestMs": null
+     "attempts": 5,
+     "kills": 1,
+     "bestMs": 217217
     }
    }
   },
@@ -320,7 +320,13 @@ window.PBZ_DATA = {
    "map": "XiGu",
    "order": 25,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 11,
+     "kills": 0,
+     "bestMs": null
+    }
+   }
   },
   {
    "id": "BP_Monster_MoTian",
@@ -336,7 +342,13 @@ window.PBZ_DATA = {
    "map": "FuJiZhiLin",
    "order": 24,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 5,
+     "kills": 0,
+     "bestMs": null
+    }
+   }
   },
   {
    "id": "BP_Monster_LuanShi",
