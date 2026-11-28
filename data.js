@@ -1,30 +1,52 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-28T15:50:41.784Z",
+ "generatedAt": "2026-11-28T16:15:28.093Z",
  "latest": {
-  "name": "AutoSave0",
-  "savedAt": "2026.11.28-16.49.33",
-  "playSeconds": 35734,
+  "name": "ManualSave6",
+  "savedAt": "2026.11.28-17.15.05",
+  "playSeconds": 37203,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Fujizhilin_WP",
-  "deaths": 51,
-  "dust": 15363,
+  "deaths": 53,
+  "dust": 12942,
   "remainingDays": 60
  },
  "slots": [
   {
-   "name": "AutoSave0",
-   "savedAt": "2026.11.28-16.49.33",
-   "playSeconds": 35734,
+   "name": "ManualSave6",
+   "savedAt": "2026.11.28-17.15.05",
+   "playSeconds": 37203,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Fujizhilin_WP",
-   "deaths": 51,
-   "dust": 15363,
+   "deaths": 53,
+   "dust": 12942,
+   "remainingDays": 60
+  },
+  {
+   "name": "AutoSave0",
+   "savedAt": "2026.11.28-17.14.46",
+   "playSeconds": 37184,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 53,
+   "dust": 25442,
    "remainingDays": 60
   },
   {
    "name": "AutoSave1",
+   "savedAt": "2026.11.28-17.14.46",
+   "playSeconds": 37184,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 53,
+   "dust": 25442,
+   "remainingDays": 60
+  },
+  {
+   "name": "AutoSave2",
    "savedAt": "2026.11.28-16.49.28",
    "playSeconds": 35728,
    "difficulty": 3,
@@ -32,28 +54,6 @@ window.PBZ_DATA = {
    "level": "PBZ_Fujizhilin_WP",
    "deaths": 51,
    "dust": 15363,
-   "remainingDays": 60
-  },
-  {
-   "name": "ManualSave6",
-   "savedAt": "2026.11.28-16.42.39",
-   "playSeconds": 35407,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Fujizhilin_WP",
-   "deaths": 50,
-   "dust": 11677,
-   "remainingDays": 60
-  },
-  {
-   "name": "AutoSave2",
-   "savedAt": "2026.11.28-16.42.29",
-   "playSeconds": 35397,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Fujizhilin_WP",
-   "deaths": 50,
-   "dust": 11677,
    "remainingDays": 60
   },
   {
