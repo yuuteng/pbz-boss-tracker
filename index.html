@@ -106,7 +106,21 @@
   footer code { color: var(--muted); font-family: Consolas, monospace; }
 
   @media (max-width: 520px) {
-    h1 { font-size: 28px; }
+    /* A compact page head, so the boss cards start higher on the screen. */
+    .wrap { padding: 16px 12px 48px; }
+    header { gap: 8px 24px; }
+    h1 { font-size: 22px; }
+    h1 small { font-size: 10px; }
+    .meta { gap: 2px 14px; font-size: 12px; }
+    nav { margin-top: 12px; }
+    nav button { padding: 6px 8px; font-size: 14px; }
+    nav button span { margin-left: 3px; font-size: 10px; }
+    .stats { gap: 6px; margin: 12px 0; }
+    .stat { padding: 8px 4px; }
+    .stat b { font-size: 20px; }
+    .stat span { font-size: 11px; }
+    .bar { margin-bottom: 10px; font-size: 12px; }
+    .controls { gap: 8px 14px; }
     /* Four small cards per row on a phone. */
     .grid { grid-template-columns: repeat(4, 1fr); gap: 5px; }
     .art { font-size: 34px; }
