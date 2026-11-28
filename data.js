@@ -1,17 +1,50 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-28T12:16:01.093Z",
+ "generatedAt": "2026-11-28T13:42:08.181Z",
  "latest": {
-  "name": "ManualSave4",
-  "savedAt": "2026.11.28-12.58.32",
-  "playSeconds": 26557,
+  "name": "AutoSave0",
+  "savedAt": "2026.11.28-14.40.05",
+  "playSeconds": 29903,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Fujizhilin_WP",
-  "deaths": 38,
-  "dust": 1000,
+  "deaths": 43,
+  "dust": 8906,
   "remainingDays": 61
  },
  "slots": [
+  {
+   "name": "AutoSave0",
+   "savedAt": "2026.11.28-14.40.05",
+   "playSeconds": 29903,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 43,
+   "dust": 8906,
+   "remainingDays": 61
+  },
+  {
+   "name": "AutoSave1",
+   "savedAt": "2026.11.28-14.40.05",
+   "playSeconds": 29903,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 43,
+   "dust": 8906,
+   "remainingDays": 61
+  },
+  {
+   "name": "AutoSave2",
+   "savedAt": "2026.11.28-14.19.12",
+   "playSeconds": 28761,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 42,
+   "dust": 12834,
+   "remainingDays": 61
+  },
   {
    "name": "ManualSave4",
    "savedAt": "2026.11.28-12.58.32",
@@ -21,39 +54,6 @@ window.PBZ_DATA = {
    "level": "PBZ_Fujizhilin_WP",
    "deaths": 38,
    "dust": 1000,
-   "remainingDays": 61
-  },
-  {
-   "name": "AutoSave0",
-   "savedAt": "2026.11.28-12.58.25",
-   "playSeconds": 26550,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Fujizhilin_WP",
-   "deaths": 38,
-   "dust": 1000,
-   "remainingDays": 61
-  },
-  {
-   "name": "AutoSave1",
-   "savedAt": "2026.11.28-12.58.25",
-   "playSeconds": 26550,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Fujizhilin_WP",
-   "deaths": 38,
-   "dust": 1000,
-   "remainingDays": 61
-  },
-  {
-   "name": "AutoSave2",
-   "savedAt": "2026.11.28-12.36.53",
-   "playSeconds": 25304,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Fujizhilin_WP",
-   "deaths": 34,
-   "dust": 9926,
    "remainingDays": 61
   },
   {
@@ -344,9 +344,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 5,
-     "kills": 0,
-     "bestMs": null
+     "attempts": 9,
+     "kills": 1,
+     "bestMs": 305929
     }
    }
   },
@@ -364,7 +364,13 @@ window.PBZ_DATA = {
    "map": "FuJiZhiLin",
    "order": 26,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 0,
+     "bestMs": null
+    }
+   }
   },
   {
    "id": "BP_Monster_ChiLian",
