@@ -107,8 +107,17 @@
 
   @media (max-width: 520px) {
     h1 { font-size: 28px; }
-    .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
-    .art { font-size: 60px; }
+    /* Three smaller cards per row on a phone. */
+    .grid { grid-template-columns: repeat(3, 1fr); gap: 7px; }
+    .art { font-size: 44px; }
+    .badge { padding: 2px 6px 3px; font-size: 11px; }
+    .deaths { right: 4px; bottom: 4px; gap: 2px; font-size: 11.5px; }
+    .deaths svg { width: 11px; height: 11px; }
+    .info { padding: 6px 4px 8px; }
+    .name { font-size: 14px; }
+    .line { font-size: 11px; }
+    .line.sub { font-size: 10.5px; }
+    .card.extra .name::after { font-size: 9.5px; }
   }
 </style>
 </head>
