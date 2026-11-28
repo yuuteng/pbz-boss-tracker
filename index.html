@@ -107,7 +107,9 @@
 
   @media (max-width: 520px) {
     /* A compact page head, so the boss cards start higher on the screen. */
-    .wrap { padding: 16px 12px 48px; }
+    /* The large top padding is a workaround: Brave on iOS draws its top address bar over the first
+       60px or so of this page, which hid the title. */
+    .wrap { padding: 72px 12px 48px; }
     header { gap: 8px 24px; }
     h1 { font-size: 22px; }
     h1 small { font-size: 10px; }
