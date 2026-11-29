@@ -1,59 +1,59 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-28T22:56:46.387Z",
+ "generatedAt": "2026-11-29T13:04:03.781Z",
  "latest": {
-  "name": "ManualSave8",
-  "savedAt": "2026.11.28-23.55.16",
-  "playSeconds": 50342,
+  "name": "AutoSave0",
+  "savedAt": "2026.11.29-14.01.44",
+  "playSeconds": 53412,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Zhengdaodaying_WP",
-  "deaths": 72,
-  "dust": 13525,
+  "deaths": 81,
+  "dust": 24096,
   "remainingDays": 59
  },
  "slots": [
   {
-   "name": "ManualSave8",
-   "savedAt": "2026.11.28-23.55.16",
-   "playSeconds": 50342,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 72,
-   "dust": 13525,
-   "remainingDays": 59
-  },
-  {
    "name": "AutoSave0",
-   "savedAt": "2026.11.28-23.55.07",
-   "playSeconds": 50333,
+   "savedAt": "2026.11.29-14.01.44",
+   "playSeconds": 53412,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 72,
-   "dust": 13525,
+   "deaths": 81,
+   "dust": 24096,
    "remainingDays": 59
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.11.28-23.55.07",
-   "playSeconds": 50333,
+   "savedAt": "2026.11.29-13.43.45",
+   "playSeconds": 52356,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 72,
-   "dust": 13525,
+   "deaths": 74,
+   "dust": 65428,
    "remainingDays": 59
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.11.28-23.45.50",
-   "playSeconds": 49790,
+   "savedAt": "2026.11.29-13.37.06",
+   "playSeconds": 51992,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Zhengdaodaying_WP",
+   "deaths": 73,
+   "dust": 59773,
+   "remainingDays": 59
+  },
+  {
+   "name": "ManualSave8",
+   "savedAt": "2026.11.29-11.58.37",
+   "playSeconds": 50918,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
    "deaths": 72,
-   "dust": 7028,
+   "dust": 40080,
    "remainingDays": 59
   },
   {
@@ -499,7 +499,13 @@ window.PBZ_DATA = {
    "map": "LuJiaCun",
    "order": 15,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 8,
+     "kills": 0,
+     "bestMs": null
+    }
+   }
   },
   {
    "id": "BP_Monster_FemaleVessel_YuZan",
