@@ -1,49 +1,60 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-29T13:04:03.781Z",
+ "generatedAt": "2026-11-29T23:14:36.893Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.11.29-14.01.44",
-  "playSeconds": 53412,
+  "savedAt": "2026.11.30-00.12.34",
+  "playSeconds": 60145,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Zhengdaodaying_WP",
-  "deaths": 81,
-  "dust": 24096,
-  "remainingDays": 59
+  "deaths": 82,
+  "dust": 20093,
+  "remainingDays": 58
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.11.29-14.01.44",
-   "playSeconds": 53412,
+   "savedAt": "2026.11.30-00.12.34",
+   "playSeconds": 60145,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 81,
-   "dust": 24096,
-   "remainingDays": 59
+   "deaths": 82,
+   "dust": 20093,
+   "remainingDays": 58
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.11.29-13.43.45",
-   "playSeconds": 52356,
+   "savedAt": "2026.11.30-00.12.34",
+   "playSeconds": 60145,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 74,
-   "dust": 65428,
-   "remainingDays": 59
+   "deaths": 82,
+   "dust": 20093,
+   "remainingDays": 58
+  },
+  {
+   "name": "ManualSave9",
+   "savedAt": "2026.11.30-00.09.48",
+   "playSeconds": 59985,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Zhengdaodaying_WP",
+   "deaths": 82,
+   "dust": 20093,
+   "remainingDays": 58
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.11.29-13.37.06",
-   "playSeconds": 51992,
+   "savedAt": "2026.11.30-00.09.34",
+   "playSeconds": 59971,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 73,
-   "dust": 59773,
-   "remainingDays": 59
+   "deaths": 82,
+   "dust": 20093,
+   "remainingDays": 58
   },
   {
    "name": "ManualSave8",
@@ -491,7 +502,13 @@ window.PBZ_DATA = {
    "map": "LuJiaCun",
    "order": 14,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 340797
+    }
+   }
   },
   {
    "id": "BP_Monster_BiYuan",
@@ -501,9 +518,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 8,
-     "kills": 0,
-     "bestMs": null
+     "attempts": 10,
+     "kills": 1,
+     "bestMs": 161669
     }
    }
   },
@@ -521,7 +538,13 @@ window.PBZ_DATA = {
    "map": "LuJiaCun",
    "order": 17,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 203730
+    }
+   }
   },
   {
    "id": "BP_Monster_Danghui",
