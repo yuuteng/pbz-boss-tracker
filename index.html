@@ -101,6 +101,43 @@
   .card.unseen .name { color: var(--faint); }
   .card.extra .name::after { content: " ·阶段"; font-family: var(--body); font-size: 11px; color: var(--faint); }
 
+  /* A card of a boss that was met opens the detail dialog. */
+  .card[data-id] { cursor: pointer; }
+  .card[data-id]:hover { border-color: var(--gold-dim); }
+  .card[data-id]:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+  dialog.detail {
+    width: min(440px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; overflow: auto;
+    border: 1px solid #3a3327; border-radius: 8px; background: var(--panel); color: var(--text);
+  }
+  dialog.detail::backdrop { background: rgba(0, 0, 0, 0.78); }
+  .detail .big {
+    position: relative; height: min(60dvh, 560px); display: grid; place-items: center; overflow: hidden;
+    background: radial-gradient(120% 90% at 50% 0%, #3a2f1c 0%, #17140f 72%);
+    font-family: var(--display); font-size: 120px; line-height: 1; color: var(--gold);
+  }
+  .detail .big.has-img { background: radial-gradient(120% 90% at 50% 0%, #cfc8bb 0%, #8e877b 100%); }
+  .detail .big.has-img .glyph { visibility: hidden; }
+  .detail .big img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
+  .detail .close {
+    position: absolute; z-index: 2; top: 8px; right: 8px; width: 36px; height: 36px; border: 0; border-radius: 50%;
+    background: rgba(13, 12, 11, 0.72); color: var(--text); font-size: 20px; line-height: 1; cursor: pointer;
+  }
+  .detail .close:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .detail .body { padding: 14px 16px 18px; }
+  .detail h2 { margin: 0; font-family: var(--display); font-weight: 400; font-size: 24px; line-height: 1.3; overflow-wrap: anywhere; }
+  .detail .where { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
+  .detail .where .lost { color: var(--blood); }
+  .detail .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+  .detail .fact { padding: 8px 4px; border: 1px solid var(--line); border-radius: 6px; text-align: center; }
+  .detail .fact b { display: block; font-size: 18px; font-weight: 400; font-variant-numeric: tabular-nums; }
+  .detail .fact span { font-size: 11.5px; color: var(--muted); }
+  .detail table { width: 100%; margin-top: 12px; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+  .detail th, .detail td { padding: 6px 4px; border-top: 1px solid var(--line); text-align: right; }
+  .detail th { color: var(--muted); font-weight: 400; font-size: 12px; }
+  .detail th:first-child, .detail td:first-child { text-align: left; }
+  .detail .note { margin: 12px 0 0; font-size: 12.5px; color: var(--muted); }
+
   .empty { padding: 48px 0; text-align: center; color: var(--muted); }
   footer { margin-top: 34px; color: var(--faint); font-size: 12px; line-height: 1.8; }
   footer code { color: var(--muted); font-family: Consolas, monospace; }
@@ -162,6 +199,7 @@
   <main class="grid" id="grid"></main>
   <footer id="foot"></footer>
 </div>
+<dialog class="detail" id="detail" aria-labelledby="detail-name"></dialog>
 
 <script src="data.js"></script>
 <script>
@@ -252,7 +290,9 @@
     }
     const detail = b.recs.map((r) =>
       `${diffName(r.key)}：挑战 ${r.attempts}，击败 ${r.kills}` + (r.bestMs != null ? `，最佳 ${clock(r.bestMs)}` : '')).join('\n');
-    return `<article class="card ${b.state}${b.counted ? '' : ' extra'}" title="${esc(hidden ? '未遭遇' : b.zh + (detail ? '\n' + detail : ''))}">
+    // A boss whose name is still hidden has no detail dialog, so nothing is given away.
+    const open = hidden ? '' : ` data-id="${esc(b.id)}" tabindex="0" role="button" aria-haspopup="dialog"`;
+    return `<article class="card ${b.state}${b.counted ? '' : ' extra'}"${open} title="${esc(hidden ? '未遭遇' : b.zh + (detail ? '\n' + detail : ''))}">
       <div class="art"><span class="glyph">${esc(hidden ? '？' : glyph(b.zh))}</span>
         ${hidden ? '' : `<img src="portraits/${esc(b.portrait ?? b.id)}.webp" alt="" loading="lazy" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()">`}
         ${b.badge ? `<span class="badge">${esc(diffName(b.badge))}</span>` : ''}
@@ -291,6 +331,52 @@
     $('grid').innerHTML = list.map((b) => card(b, reveal)).join('') || '<p class="empty">这里还没有首领。</p>';
   }
 
+  // The detail dialog: the whole portrait, the full name and the record of each difficulty.
+  const dialog = $('detail');
+  function openDetail(b) {
+    if (typeof dialog.showModal !== 'function') return;
+    const region = D.maps.find((m) => m.id === b.map)?.zh ?? '其他';
+    const status = b.state === 'won' ? '已击败' : '<span class="lost">尚未击败</span>';
+    const rows = b.recs.map((r) =>
+      `<tr><td>${esc(diffName(r.key))}</td><td>${r.attempts}</td><td>${r.kills}</td><td>${Math.max(0, r.attempts - r.kills)}</td><td>${r.bestMs != null ? clock(r.bestMs) : '-'}</td></tr>`).join('');
+    dialog.innerHTML = `
+      <div class="big"><span class="glyph">${esc(glyph(b.zh))}</span>
+        <img src="portraits/${esc(b.portrait ?? b.id)}.webp" alt="" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()">
+        <button class="close" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div class="body">
+        <h2 id="detail-name">${esc(b.zh)}</h2>
+        <div class="where">${esc(region)} · ${status}${b.counted ? '' : ' · 阶段战，不计入首领数量'}</div>
+        ${b.noRecord ? '<p class="note">教学关卡，游戏不记录这场战斗的战绩。</p>' : `
+        <div class="facts">
+          <div class="fact"><b>${b.deaths}</b><span>身陨</span></div>
+          <div class="fact"><b>${b.attempts}</b><span>挑战</span></div>
+          <div class="fact"><b>${b.best != null ? clock(b.best) : '-'}</b><span>最佳用时</span></div>
+        </div>
+        <table><thead><tr><th>难度</th><th>挑战</th><th>击败</th><th>身陨</th><th>最佳</th></tr></thead><tbody>${rows}</tbody></table>`}
+      </div>`;
+    document.documentElement.style.overflow = 'hidden';
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+  dialog.addEventListener('close', () => { document.documentElement.style.overflow = ''; });
+  dialog.addEventListener('click', (e) => {
+    // A click on the dark area around the dialog lands on the dialog element itself.
+    if (e.target === dialog || e.target.closest('.close')) dialog.close();
+  });
+  const openFromCard = (el) => {
+    const b = el && bosses.find((x) => x.id === el.dataset.id);
+    if (b) openDetail(b);
+  };
+  $('grid').addEventListener('click', (e) => openFromCard(e.target.closest('.card[data-id]')));
+  $('grid').addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const el = e.target.closest('.card[data-id]');
+    if (!el) return;
+    e.preventDefault();
+    openFromCard(el);
+  });
+
   $('tabs').addEventListener('click', (e) => {
     const btn = e.target.closest('button[data-id]');
     if (!btn) return;
@@ -312,6 +398,9 @@
 
   renderMeta();
   render();
+  // A ?boss=<id> link opens that boss's detail at once (only for a boss that was met).
+  const linked = bosses.find((b) => b.id === new URLSearchParams(location.search).get('boss'));
+  if (linked && linked.state !== 'unseen') openDetail(linked);
   const gen = new Date(D.generatedAt);
   $('foot').innerHTML =
     `数据更新于 ${esc(gen.toLocaleString('zh-CN'))}，读自本地存档。` +
