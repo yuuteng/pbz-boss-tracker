@@ -1,54 +1,54 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-30T13:12:55.709Z",
+ "generatedAt": "2026-11-30T23:30:02.119Z",
  "latest": {
-  "name": "ManualSave12",
-  "savedAt": "2026.11.30-13.59.57",
-  "playSeconds": 61747,
+  "name": "AutoSave0",
+  "savedAt": "2026.12.01-00.29.18",
+  "playSeconds": 74800,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Zhengdaodaying_WP",
-  "deaths": 82,
-  "dust": 40777,
-  "remainingDays": 57
+  "level": "PBZ_Pangzhen_WP",
+  "deaths": 90,
+  "dust": 135092,
+  "remainingDays": 55
  },
  "slots": [
+  {
+   "name": "AutoSave0",
+   "savedAt": "2026.12.01-00.29.18",
+   "playSeconds": 74800,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 90,
+   "dust": 135092,
+   "remainingDays": 55
+  },
+  {
+   "name": "AutoSave1",
+   "savedAt": "2026.12.01-00.29.18",
+   "playSeconds": 74800,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 90,
+   "dust": 135092,
+   "remainingDays": 55
+  },
+  {
+   "name": "AutoSave2",
+   "savedAt": "2026.12.01-00.16.04",
+   "playSeconds": 74027,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 90,
+   "dust": 114407,
+   "remainingDays": 55
+  },
   {
    "name": "ManualSave12",
    "savedAt": "2026.11.30-13.59.57",
    "playSeconds": 61747,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 82,
-   "dust": 40777,
-   "remainingDays": 57
-  },
-  {
-   "name": "AutoSave0",
-   "savedAt": "2026.11.30-13.59.52",
-   "playSeconds": 61742,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 82,
-   "dust": 40777,
-   "remainingDays": 57
-  },
-  {
-   "name": "AutoSave1",
-   "savedAt": "2026.11.30-13.59.52",
-   "playSeconds": 61742,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 82,
-   "dust": 40777,
-   "remainingDays": 57
-  },
-  {
-   "name": "AutoSave2",
-   "savedAt": "2026.11.30-13.25.32",
-   "playSeconds": 61635,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
@@ -599,7 +599,13 @@ window.PBZ_DATA = {
    "map": "LuJiaCun",
    "order": 19,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 132203
+    }
+   }
   },
   {
    "id": "BP_Monster_MuXiaoKui_P2",
@@ -607,7 +613,13 @@ window.PBZ_DATA = {
    "map": "LuJiaCun",
    "order": 20,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 0,
+     "bestMs": null
+    }
+   }
   },
   {
    "id": "BP_Monster_Yuu",
@@ -615,7 +627,13 @@ window.PBZ_DATA = {
    "map": "LuJiaCun",
    "order": 21,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 1,
+     "bestMs": 314150
+    }
+   }
   },
   {
    "id": "BP_Monster_TieGui",
@@ -623,7 +641,13 @@ window.PBZ_DATA = {
    "map": "LuJiaCun",
    "order": 22,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 1,
+     "bestMs": 273096
+    }
+   }
   },
   {
    "id": "BP_Monster_GuiChai_Red",
@@ -631,7 +655,13 @@ window.PBZ_DATA = {
    "map": "PangZhen",
    "order": 23,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 239041
+    }
+   }
   },
   {
    "id": "BP_Monster_GuiChai_Red_P2",
@@ -639,7 +669,13 @@ window.PBZ_DATA = {
    "map": "PangZhen",
    "order": 24,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 5,
+     "kills": 1,
+     "bestMs": 192858
+    }
+   }
   },
   {
    "id": "BP_Monster_GuiChai_Yellow_MoDao",
@@ -647,7 +683,13 @@ window.PBZ_DATA = {
    "map": "PangZhen",
    "order": 25,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 1,
+     "bestMs": 133179
+    }
+   }
   },
   {
    "id": "BP_Monster_GuiChai_Yellow_ShuangGou",
