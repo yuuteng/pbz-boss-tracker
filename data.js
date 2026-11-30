@@ -1,9 +1,9 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-30T12:48:16.099Z",
+ "generatedAt": "2026-11-30T13:12:55.709Z",
  "latest": {
-  "name": "AutoSave0",
-  "savedAt": "2026.11.30-13.30.14",
-  "playSeconds": 61410,
+  "name": "ManualSave12",
+  "savedAt": "2026.11.30-13.59.57",
+  "playSeconds": 61747,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Zhengdaodaying_WP",
@@ -13,9 +13,20 @@ window.PBZ_DATA = {
  },
  "slots": [
   {
+   "name": "ManualSave12",
+   "savedAt": "2026.11.30-13.59.57",
+   "playSeconds": 61747,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Zhengdaodaying_WP",
+   "deaths": 82,
+   "dust": 40777,
+   "remainingDays": 57
+  },
+  {
    "name": "AutoSave0",
-   "savedAt": "2026.11.30-13.30.14",
-   "playSeconds": 61410,
+   "savedAt": "2026.11.30-13.59.52",
+   "playSeconds": 61742,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
@@ -25,8 +36,8 @@ window.PBZ_DATA = {
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.11.30-13.30.14",
-   "playSeconds": 61410,
+   "savedAt": "2026.11.30-13.59.52",
+   "playSeconds": 61742,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
