@@ -1,54 +1,76 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-29T23:14:36.893Z",
+ "generatedAt": "2026-11-30T12:48:16.099Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.11.30-00.12.34",
-  "playSeconds": 60145,
+  "savedAt": "2026.11.30-13.30.14",
+  "playSeconds": 61410,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Zhengdaodaying_WP",
   "deaths": 82,
-  "dust": 20093,
-  "remainingDays": 58
+  "dust": 40777,
+  "remainingDays": 57
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.11.30-00.12.34",
-   "playSeconds": 60145,
+   "savedAt": "2026.11.30-13.30.14",
+   "playSeconds": 61410,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
    "deaths": 82,
-   "dust": 20093,
-   "remainingDays": 58
+   "dust": 40777,
+   "remainingDays": 57
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.11.30-00.12.34",
-   "playSeconds": 60145,
+   "savedAt": "2026.11.30-13.30.14",
+   "playSeconds": 61410,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
    "deaths": 82,
-   "dust": 20093,
-   "remainingDays": 58
+   "dust": 40777,
+   "remainingDays": 57
+  },
+  {
+   "name": "AutoSave2",
+   "savedAt": "2026.11.30-13.25.32",
+   "playSeconds": 61635,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Zhengdaodaying_WP",
+   "deaths": 82,
+   "dust": 40777,
+   "remainingDays": 57
+  },
+  {
+   "name": "ManualSave11",
+   "savedAt": "2026.11.30-13.21.45",
+   "playSeconds": 61418,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Zhengdaodaying_WP",
+   "deaths": 82,
+   "dust": 40777,
+   "remainingDays": 57
+  },
+  {
+   "name": "ManualSave10",
+   "savedAt": "2026.11.30-13.21.43",
+   "playSeconds": 61416,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Zhengdaodaying_WP",
+   "deaths": 82,
+   "dust": 40777,
+   "remainingDays": 57
   },
   {
    "name": "ManualSave9",
    "savedAt": "2026.11.30-00.09.48",
    "playSeconds": 59985,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 82,
-   "dust": 20093,
-   "remainingDays": 58
-  },
-  {
-   "name": "AutoSave2",
-   "savedAt": "2026.11.30-00.09.34",
-   "playSeconds": 59971,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
@@ -530,7 +552,13 @@ window.PBZ_DATA = {
    "map": "LuJiaCun",
    "order": 16,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 569002
+    }
+   }
   },
   {
    "id": "BP_Monster_QiShu_Huo",
