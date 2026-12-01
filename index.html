@@ -783,15 +783,12 @@
     const safe = (q.risks ?? []).filter((r) => r.done);
     const reasons = (list) => [...new Set(list.map((r) => r.why))].join('；');
     const unknown = (r) => r.why.startsWith('触发条件不明');
+    // The tag on the row already says what this is about, so the notice gives only the condition.
+    const cond = (list) => `失败条件：${esc(reasons(list))}` + (list.some((r) => r.quest) ? '（整个任务失败）' : '') + '。';
     const warn =
-      (open.length ? `<p class="warn"><b>⚠ 有会失败的阶段。</b>` +
-        // A reason this page cannot name reads as a plain statement, not as a deadline.
-        (open.every(unknown) ? esc(reasons(open)) + '。'
-          : `在这件事发生前完成：${esc(reasons(open))}。` + (open.some((r) => r.quest) ? '发生后整个任务失败。' : '发生后对应的阶段作废。')) +
-        '</p>' : '') +
-      (lost.length ? `<p class="warn"><b>⚠ 有阶段已经作废。</b>原因：${esc(reasons(lost))}。</p>` : '') +
-      (safe.length ? `<p class="warn safe"><b>这个任务有会失败的阶段，你已完成，不受影响。</b>` +
-        (safe.every(unknown) ? esc(reasons(safe)) : `条件：${esc(reasons(safe))}之后，没做完的对应阶段作废`) + '。</p>' : '');
+      (open.length ? `<p class="warn">${cond(open)}</p>` : '') +
+      (lost.length ? `<p class="warn">已作废。${cond(lost)}</p>` : '') +
+      (safe.length ? `<p class="warn safe">${cond(safe)}</p>` : '');
     const steps = (q.steps ?? []).map(([id, target, state, done, total]) => {
       // A step that was not reached stays hidden, so the page gives nothing away.
       const shown = state > 0 || reveal;
@@ -801,9 +798,7 @@
       return `<li class="s${state}"><span class="mark">${MARK[state]}</span>` +
         `<div class="t">${shown ? esc(target) : '？？？'}${note}${count}</div>` +
         (shown && d.steps[id] ? `<div class="d">${d.steps[id]}</div>` : '') +
-        (risk ? (risk.done
-          ? `<div class="r safe">会失败的阶段，已完成：${esc(risk.why)}</div>`
-          : `<div class="r">⚠ ${risk.hit ? '已作废：' : '会失败：'}${esc(risk.why)}${risk.hit || unknown(risk) ? '' : '之后，这个阶段作废'}</div>`) : '') + '</li>';
+        (risk ? `<div class="r${risk.done ? ' safe' : ''}">${risk.done ? '' : '⚠ '}${risk.hit && !risk.done ? '已作废。' : ''}失败条件：${esc(risk.why)}</div>` : '') + '</li>';
     }).join('');
     const hiddenCount = (q.steps ?? []).filter((x) => x[2] === 0).length;
     return `<div class="q-detail">${d.sub ? `<p class="sub-title">${esc(d.sub)}</p>` : ''}${warn}` +
