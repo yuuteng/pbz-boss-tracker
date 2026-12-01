@@ -279,6 +279,7 @@
     display: inline-block; vertical-align: 2px; margin-left: 8px; padding: 0 7px; border: 1px solid var(--gold-dim);
     border-radius: 9px; line-height: 1.5; white-space: nowrap;
   }
+  .quests .q em.stage.dim { border-color: var(--line); background: none; color: var(--muted); }
   .quests .q em.risk { border-color: rgba(194, 70, 62, 0.6); background: rgba(194, 70, 62, 0.14); color: #ff8a80; }
   .q-detail .warn {
     margin: 0 0 12px; padding: 8px 12px; border: 1px solid rgba(194, 70, 62, 0.5); border-left-width: 3px; border-radius: 0 6px 6px 0;
@@ -823,7 +824,11 @@
     const reveal = $('reveal').checked;
     const item = (q) => {
       const open = openQuests.has(q.key);
-      const stage = q.state === 'active' && q.stage ? `<em class="stage">阶段 ${q.stage}</em>` : '';
+      // Stages done out of all stages. A finished quest counts only the stages it went through,
+      // because the branches that were not taken can no longer be done.
+      const doneSteps = (q.steps ?? []).filter((x) => x[2] === 2).length;
+      const allSteps = q.state === 'done' ? doneSteps : (q.steps?.length ?? q.stepCount ?? 0);
+      const stage = allSteps ? `<em class="stage${q.state === 'active' ? '' : ' dim'}">阶段 ${doneSteps}/${allSteps}</em>` : '';
       return `<li class="${q.state}${open ? ' open' : ''}"><button class="head" type="button" data-q="${esc(q.key)}" aria-expanded="${open}">` +
         `<span class="q">${esc(q.zh)}${stage}${q.tracked ? '<em>追踪中</em>' : ''}${risky(q)}</span>` +
         (q.goal ? `<span class="goal">${esc(q.goal)}</span>` : '') + '<span class="chev" aria-hidden="true">›</span></button>' +
