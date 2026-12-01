@@ -7,18 +7,13 @@
 // (github.com/gundamff/SaveSmith). This script never writes to the game folder.
 import fs from 'node:fs';
 import path from 'node:path';
-import crypto from 'node:crypto';
-import zlib from 'node:zlib';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url';
+import { readSlots } from './lib/save.mjs';
+import { buildProgress } from './lib/progress.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 // The save path is read from save-path.txt (one line, not committed) unless given as an argument.
 const SAVE_PATH_FILE = path.join(HERE, 'save-path.txt');
-// AES key of Steam build 26266538 and later. After a game update, an "unable to authenticate" error
-// means the key changed: take the new one from SaveSmith's crypto/pbzsCrypto.ts.
-const KEY = Buffer.from('15a1fe0f55e0eb298e7c9461548351696a2a0700ed2d17ba1f871457e8f93e2d', 'hex');
-const OOZ_WASM_SHA256 = 'a4207524a1edee6a67bd8fb3707011adb32a244595149d3ddf86fddedbc32a94';
-
 // Boss fights that the save records but the in-game codex does not list as their own entry.
 const EXTRA_BOSSES = {
   // `portrait` names the codex boss whose portrait file this fight borrows.
@@ -29,62 +24,6 @@ const EXTRA_BOSSES = {
     zh: '卅四号.混沌魔偶：“玉琮”', map: 'FuJiZhiLin', after: 'BP_Monster_ChiLian_P2', portrait: 'BP_Monster_YuCong_P1',
   },
 };
-
-function unseal(block) {
-  if (block.toString('latin1', 0, 4) !== 'PBZS' || block[4] !== 1) throw new Error('bad PBZS block header');
-  if (block[5] === 0) return block.subarray(8);
-  const decipher = crypto.createDecipheriv('aes-256-gcm', KEY, block.subarray(8, 20));
-  decipher.setAuthTag(block.subarray(20, 36));
-  return Buffer.concat([decipher.update(block.subarray(36)), decipher.final()]);
-}
-
-async function loadOodle() {
-  const dir = path.join(HERE, 'lib', 'ooz');
-  const wasm = fs.readFileSync(path.join(dir, 'oozextract_bg.wasm'));
-  if (crypto.createHash('sha256').update(wasm).digest('hex') !== OOZ_WASM_SHA256) {
-    throw new Error('lib/ooz/oozextract_bg.wasm SHA-256 mismatch');
-  }
-  const mod = await import(pathToFileURL(path.join(dir, 'oozextract.js')).href);
-  await mod.default({ module_or_path: wasm });
-  return (data, size) => {
-    const extractor = mod.Extractor.new();
-    try {
-      return Buffer.from(extractor.extract(data, size));
-    } finally {
-      extractor.free();
-    }
-  };
-}
-
-async function readSlots(savePath) {
-  const raw = fs.readFileSync(savePath);
-  if (raw.toString('latin1', 0, 4) !== 'PBZS' || raw[4] !== 3) throw new Error('not a PBZS v3 save');
-  const count = raw.readUInt16LE(6);
-  const dirLen = raw.readUInt32LE(8);
-  const dir = unseal(raw.subarray(12, 12 + dirLen));
-  const oodle = await loadOodle();
-  const slots = {};
-  let cur = 12;
-  for (let i = 0; i < count; i++) {
-    const nameLen = dir.readUInt16LE(cur);
-    const name = dir.toString('utf8', cur + 2, cur + 2 + nameLen);
-    cur += 2 + nameLen;
-    const compression = dir[cur];
-    const size = dir.readUInt32LE(cur + 2);
-    const offset = dir.readUInt32LE(cur + 6);
-    const length = dir.readUInt32LE(cur + 10);
-    cur += 14;
-    const start = 12 + dirLen + offset;
-    const payload = unseal(raw.subarray(start, start + length));
-    let plain;
-    if (compression === 0) plain = payload;
-    else if (compression === 1) plain = zlib.inflateSync(payload);
-    else if (compression === 2) plain = oodle(payload, size);
-    else throw new Error(`slot ${name}: unknown compression ${compression}`);
-    slots[name] = JSON.parse(plain.toString('utf8'));
-  }
-  return slots;
-}
 
 // Records are keyed "<cycle>_<difficulty>" in a save slot and "<difficulty>" (with a Cycle field)
 // in the account-wide __Advanced__ slot. Merge both into "<cycle>_<difficulty>".
@@ -167,12 +106,22 @@ for (const b of bosses) {
 const mapOrder = new Map(maps.map((m) => [m.id, m.order]));
 bosses.sort((a, b) => (mapOrder.get(a.map) ?? 99) - (mapOrder.get(b.map) ?? 99) || a.order - b.order);
 
+// Collection, equipment and quests come from the newest slot. Boss records above are account-wide.
+const game = JSON.parse(fs.readFileSync(path.join(HERE, 'catalog', 'gameData.json'), 'utf8'));
+const progress = slotInfos[0] ? buildProgress(slots[slotInfos[0].name], game) : {};
+// Names for every map id the page shows; the codex names win over the map table names.
+// The key order is the region order of the page: codex order first, then the rest of the map table.
+const mapNames = Object.fromEntries(maps.map((m) => [m.id, m.zh]));
+for (const [id, m] of Object.entries(game.maps)) mapNames[id] ??= m.zh;
+
 const data = {
   generatedAt: new Date().toISOString(),
   latest: slotInfos[0] ?? null,
   slots: slotInfos,
   maps: maps.filter((m) => bosses.some((b) => b.map === m.id)),
+  mapNames,
   bosses,
+  ...progress,
 };
 // Leave data.js untouched when only the timestamp would change, so a repeated run is a no-op.
 const dataPath = path.join(HERE, 'data.js');
@@ -184,4 +133,8 @@ if (!unchanged) fs.writeFileSync(dataPath, render(data));
 
 const counted = bosses.filter((b) => b.counted);
 const defeated = counted.filter((b) => b.noRecord || Object.values(b.records).some((r) => r.kills > 0)).length;
+const col = data.collection;
+const quests = data.quests;
+if (col) console.log(`Collection ${col.cur}/${col.total}: ${col.cats.map((x) => `${x.zh} ${x.cur}/${x.total}`).join(', ')}`);
+if (quests) console.log(`Quests: ${quests.done} done, ${quests.active} active, ${quests.failed} failed, ${quests.none} not started`);
 console.log(`OK: ${defeated}/${counted.length} bosses defeated. Latest save ${data.latest?.savedAt}. ${unchanged ? 'No change in data.js' : 'Wrote data.js'}`);

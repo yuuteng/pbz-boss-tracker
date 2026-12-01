@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-11-30T23:30:02.119Z",
+ "generatedAt": "2026-12-01T11:26:26.804Z",
  "latest": {
   "name": "AutoSave0",
   "savedAt": "2026.12.01-00.29.18",
@@ -252,6 +252,24 @@ window.PBZ_DATA = {
    "order": 12
   }
  ],
+ "mapNames": {
+  "ZhuLinGuWu": "序章",
+  "XiGu": "悲泣溪谷",
+  "FuJiZhiLin": "血色森林",
+  "LuJiaCun": "陆家村",
+  "PangZhen": "庞镇",
+  "HouJie": "后街",
+  "ZhengDaoDaYing": "正道大营",
+  "MeiGuHu": "梅谷湖",
+  "DengDingShanDao": "枷笼山",
+  "MeiGu_YiJi": "梅谷遗迹",
+  "XiMeng": "戏梦山庄",
+  "DuanHunYa": "断魂崖",
+  "DuanHunShan": "断魂山",
+  "BigMap": "悲泣溪谷",
+  "zhulinguwu": "序章",
+  "Test": "正道大营"
+ },
  "bosses": [
   {
    "id": "BP_Monster_ZuoShang_Young_Tutorial",
@@ -1019,5 +1037,3195 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {}
   }
- ]
+ ],
+ "collection": {
+  "cur": 188,
+  "total": 509,
+  "cats": [
+   {
+    "id": "weapons",
+    "zh": "主武器",
+    "cur": 11,
+    "total": 23,
+    "items": [
+     [
+      "红妆鬼斩",
+      "XiGu",
+      1,
+      "weapon__GuiTouBlade"
+     ],
+     [
+      "残钢刃",
+      "XiGu",
+      1,
+      "weapon__IronBlade"
+     ],
+     [
+      "长形黑伤",
+      "XiGu",
+      1,
+      "weapon__Long"
+     ],
+     [
+      "黑伤双刃",
+      "XiGu",
+      1,
+      "weapon__Double"
+     ],
+     [
+      "痴者残剑",
+      "FuJiZhiLin",
+      1,
+      "weapon__ChiZheCanJian"
+     ],
+     [
+      "亡命斩马刀",
+      "FuJiZhiLin",
+      1,
+      "weapon__ZhanMaBlade"
+     ],
+     [
+      "刺骨混沌",
+      "FuJiZhiLin",
+      0,
+      "weapon__CiGuHunDun"
+     ],
+     [
+      "白蟒赤练",
+      "FuJiZhiLin",
+      1,
+      "weapon__SnakeDual"
+     ],
+     [
+      "玉双环",
+      "DengDingShanDao",
+      0,
+      "weapon__JadeDualChakram"
+     ],
+     [
+      "荡寇凶刃",
+      "DengDingShanDao",
+      0,
+      "weapon__HorizontalBlade"
+     ],
+     [
+      "别离残钩",
+      "PangZhen",
+      0,
+      "weapon__DualHook"
+     ],
+     [
+      "破军",
+      "PangZhen",
+      1,
+      "weapon__PoJun"
+     ],
+     [
+      "天煞双钺",
+      "MeiGuHu",
+      0,
+      "weapon__TianShaShuangYue"
+     ],
+     [
+      "白影",
+      "MeiGuHu",
+      0,
+      "weapon__BaiYing"
+     ],
+     [
+      "圣母邪扇",
+      "DuanHunYa",
+      0,
+      "weapon__FangHuaXieShan"
+     ],
+     [
+      "断肢锯",
+      "DuanHunYa",
+      0,
+      "weapon__Jigsaw"
+     ],
+     [
+      "紫冥剑",
+      "DuanHunYa",
+      0,
+      "weapon__ZiMingJian"
+     ],
+     [
+      "偃月刀",
+      "XiMeng",
+      0,
+      "weapon__RenOuYanYueDao"
+     ],
+     [
+      "妖锯",
+      "LuJiaCun",
+      1,
+      "weapon__YuuBlade"
+     ],
+     [
+      "乱莺剑",
+      "LuJiaCun",
+      1,
+      "weapon__LuanYing"
+     ],
+     [
+      "天玄青铜剑",
+      "LuJiaCun",
+      1,
+      "weapon__RenOuQingTongJian"
+     ],
+     [
+      "灵蛇软剑",
+      "ZhengDaoDaYing",
+      0,
+      "weapon__SlitheringSword"
+     ],
+     [
+      "白山风雷剑",
+      "ZhengDaoDaYing",
+      0,
+      "weapon__BaiShanShuangJian"
+     ]
+    ]
+   },
+   {
+    "id": "shaqi",
+    "zh": "影之武装",
+    "cur": 9,
+    "total": 24,
+    "items": [
+     [
+      "追命锁镰",
+      "XiGu",
+      1,
+      "shaqi__ShachiHook"
+     ],
+     [
+      "巨凶斧",
+      "XiGu",
+      1,
+      "shaqi__BrutalAxe"
+     ],
+     [
+      "羽弓",
+      "XiGu",
+      1,
+      "shaqi__UnnamedBow"
+     ],
+     [
+      "妙手飞刀",
+      "FuJiZhiLin",
+      1,
+      "shaqi__MiaoShouFeiDao"
+     ],
+     [
+      "铁拳套",
+      "FuJiZhiLin",
+      1,
+      "shaqi__TieGongZhuQuanTao"
+     ],
+     [
+      "墨血无痕",
+      "DengDingShanDao",
+      0,
+      "shaqi__Mojian"
+     ],
+     [
+      "血滴子",
+      "DengDingShanDao",
+      0,
+      "shaqi__XueDiZi"
+     ],
+     [
+      "虚空华扇",
+      "DengDingShanDao",
+      0,
+      "shaqi__XuKongHuaShan"
+     ],
+     [
+      "火流星",
+      "PangZhen",
+      1,
+      "shaqi__HuoLiuXing"
+     ],
+     [
+      "烈焰狮头",
+      "PangZhen",
+      0,
+      "shaqi__LionHead"
+     ],
+     [
+      "泥头车",
+      "MeiGuHu",
+      0,
+      "shaqi__NiTouChe"
+     ],
+     [
+      "独眼弓",
+      "MeiGuHu",
+      0,
+      "shaqi__DuYanGong"
+     ],
+     [
+      "游龙叉",
+      "MeiGuHu",
+      0,
+      "shaqi__YouLongCha"
+     ],
+     [
+      "虎炮",
+      "XiMeng",
+      0,
+      "shaqi__TigerCannon"
+     ],
+     [
+      "雷霆枪",
+      "HouJie",
+      0,
+      "shaqi__ThunderSpear"
+     ],
+     [
+      "游龙头",
+      "HouJie",
+      0,
+      "shaqi__YouLongTou"
+     ],
+     [
+      "黄金火铳",
+      "HouJie",
+      0,
+      "shaqi__HuangJinHuoChong"
+     ],
+     [
+      "贪狼",
+      "HouJie",
+      0,
+      "shaqi__TanLang"
+     ],
+     [
+      "苦叶寺珠串",
+      "LuJiaCun",
+      1,
+      "shaqi__KuYeSiZhuChuan"
+     ],
+     [
+      "催心琵琶",
+      "LuJiaCun",
+      1,
+      "shaqi__CuiXinPiPa"
+     ],
+     [
+      "操偶铃铛",
+      "LuJiaCun",
+      0,
+      "shaqi__CaoOuSiXian"
+     ],
+     [
+      "拙壁盾",
+      "LuJiaCun",
+      1,
+      "shaqi__ZhuoBiDun"
+     ],
+     [
+      "长柄金瓜",
+      "ZhengDaoDaYing",
+      0,
+      "shaqi__JinGua"
+     ],
+     [
+      "剑客召集令",
+      "ZhengDaoDaYing",
+      0,
+      "shaqi__JianKeZhaoJiLing"
+     ]
+    ]
+   },
+   {
+    "id": "accessories",
+    "zh": "饰品",
+    "cur": 29,
+    "total": 62,
+    "items": [
+     [
+      "坚岩护腕",
+      "XiGu",
+      1,
+      "accessory__AC_ResistNonBreak"
+     ],
+     [
+      "香薰药盒",
+      "XiGu",
+      1,
+      "accessory__AC_Drink"
+     ],
+     [
+      "筋力绑带",
+      "XiGu",
+      1,
+      "accessory__AC_Attack"
+     ],
+     [
+      "神机指环",
+      "XiGu",
+      1,
+      "accessory__AC_Deflect"
+     ],
+     [
+      "影动猎杀仪",
+      "XiGu",
+      1,
+      "accessory__AC_ActHit"
+     ],
+     [
+      "浑源经脉仪",
+      "XiGu",
+      1,
+      "accessory__AC_PerfectFrame"
+     ],
+     [
+      "追杀令",
+      "XiGu",
+      1,
+      "accessory__AC_BreakAttack"
+     ],
+     [
+      "正气凌然",
+      "XiGu",
+      1,
+      "accessory__AC_HeavyAttackCost"
+     ],
+     [
+      "古甲残片",
+      "XiGu",
+      1,
+      "accessory__AC_HealthResistance"
+     ],
+     [
+      "屏息绑带",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_Stealth"
+     ],
+     [
+      "妙手在握",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_Tang"
+     ],
+     [
+      "静心小葫芦",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_BreakDrink"
+     ],
+     [
+      "独孤绝印",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_HeavyAttackShachi"
+     ],
+     [
+      "食物防腐罐",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_ResistPoison"
+     ],
+     [
+      "破盾符",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_BreakShield"
+     ],
+     [
+      "机簧护心镜",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_Stance"
+     ],
+     [
+      "混沌狂戒",
+      "FuJiZhiLin",
+      0,
+      "accessory__AC_Chaos"
+     ],
+     [
+      "斩骑符",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_Rider"
+     ],
+     [
+      "防冰符",
+      "FuJiZhiLin",
+      0,
+      "accessory__AC_ResistIce"
+     ],
+     [
+      "弦音护符",
+      "FuJiZhiLin",
+      1,
+      "accessory__AC_Shachi"
+     ],
+     [
+      "绝望护符",
+      "DengDingShanDao",
+      0,
+      "accessory__AC_BigHit"
+     ],
+     [
+      "粗糙煌心",
+      "DengDingShanDao",
+      0,
+      "accessory__AC_MartialWeapon"
+     ],
+     [
+      "绝地求生令",
+      "DengDingShanDao",
+      0,
+      "accessory__AC_LowHealth"
+     ],
+     [
+      "白山密令",
+      "DengDingShanDao",
+      0,
+      "accessory__AC_ShachiAttack"
+     ],
+     [
+      "绝技护符",
+      "PangZhen",
+      0,
+      "accessory__AC_UltimateBreak"
+     ],
+     [
+      "碧血云天",
+      "PangZhen",
+      0,
+      "accessory__AC_Combo"
+     ],
+     [
+      "深宅药罐",
+      "PangZhen",
+      1,
+      "accessory__AC_DrinkCost"
+     ],
+     [
+      "暗源方块",
+      "PangZhen",
+      0,
+      "accessory__AC_ShachiWeapon"
+     ],
+     [
+      "舞扇",
+      "PangZhen",
+      1,
+      "accessory__AC_AnimMovement"
+     ],
+     [
+      "杀气头巾",
+      "PangZhen",
+      0,
+      "accessory__AC_ShachiRegen"
+     ],
+     [
+      "辟火符",
+      "PangZhen",
+      1,
+      "accessory__AC_ResistFire"
+     ],
+     [
+      "胭脂盒",
+      "MeiGuHu",
+      0,
+      "accessory__AC_ShachiCool"
+     ],
+     [
+      "百战魔躯",
+      "MeiGuHu",
+      0,
+      "accessory__AC_TimerEndure"
+     ],
+     [
+      "万杀巧锁",
+      "MeiGuHu",
+      0,
+      "accessory__AC_Execution"
+     ],
+     [
+      "聚宝盆",
+      "MeiGuHu",
+      1,
+      "accessory__AC_Loot"
+     ],
+     [
+      "神射之眼",
+      "MeiGuHu",
+      0,
+      "accessory__AC_Ranged"
+     ],
+     [
+      "猛毒袋",
+      "MeiGuHu",
+      0,
+      "accessory__AC_Poison"
+     ],
+     [
+      "影魅面具",
+      "XiMeng",
+      0,
+      "accessory__AC_EvadePhantom"
+     ],
+     [
+      "百相傩面",
+      "XiMeng",
+      0,
+      "accessory__AC_MagicWeapon"
+     ],
+     [
+      "月雷华灯",
+      "XiMeng",
+      0,
+      "accessory__AC_Electrified"
+     ],
+     [
+      "羽扇残羽",
+      "XiMeng",
+      0,
+      "accessory__AC_Elemental"
+     ],
+     [
+      "刽子手头巾",
+      "XiMeng",
+      0,
+      "accessory__AC_ExecutionSwitchCool"
+     ],
+     [
+      "开光玉佩",
+      "HouJie",
+      0,
+      "accessory__AC_RandomDrink"
+     ],
+     [
+      "雪与血",
+      "HouJie",
+      0,
+      "accessory__AC_Bleed"
+     ],
+     [
+      "瑞狮火球",
+      "HouJie",
+      0,
+      "accessory__AC_Ignite"
+     ],
+     [
+      "避雷符",
+      "HouJie",
+      0,
+      "accessory__AC_ResistThunder"
+     ],
+     [
+      "无相神镜",
+      "HouJie",
+      0,
+      "accessory__AC_RangedWeapon"
+     ],
+     [
+      "凝血符",
+      "HouJie",
+      0,
+      "accessory__AC_ResistBleed"
+     ],
+     [
+      "慈母护符",
+      "LuJiaCun",
+      1,
+      "accessory__AC_BreakRegen"
+     ],
+     [
+      "细线球",
+      "LuJiaCun",
+      1,
+      "accessory__AC_Control"
+     ],
+     [
+      "避箭护符",
+      "LuJiaCun",
+      1,
+      "accessory__AC_ResistRanged"
+     ],
+     [
+      "沉香念珠",
+      "LuJiaCun",
+      1,
+      "accessory__AC_BreakRecover"
+     ],
+     [
+      "暗源小笼",
+      "LuJiaCun",
+      0,
+      "accessory__AC_SpiritShadow"
+     ],
+     [
+      "活木符",
+      "LuJiaCun",
+      1,
+      "accessory__AC_PoisonRegen"
+     ],
+     [
+      "人偶木心",
+      "LuJiaCun",
+      1,
+      "accessory__AC_SummonDuration"
+     ],
+     [
+      "珍玩妖织",
+      "LuJiaCun",
+      1,
+      "accessory__AC_Health"
+     ],
+     [
+      "力士神像",
+      "ZhengDaoDaYing",
+      0,
+      "accessory__AC_PowerWeapon"
+     ],
+     [
+      "同心双鱼佩",
+      "ZhengDaoDaYing",
+      0,
+      "accessory__AC_LowShachi"
+     ],
+     [
+      "残破容器",
+      "ZhengDaoDaYing",
+      0,
+      "accessory__AC_HeavyAttackDamage"
+     ],
+     [
+      "无名大师的扳指",
+      "ZhengDaoDaYing",
+      0,
+      "accessory__AC_UltimateCharge"
+     ],
+     [
+      "灭法冰棱",
+      "MeiGu_YiJi",
+      0,
+      "accessory__AC_Frost"
+     ],
+     [
+      "灭法拂尘丝",
+      "MeiGu_YiJi",
+      0,
+      "accessory__AC_ElementRegen"
+     ]
+    ]
+   },
+   {
+    "id": "medicines",
+    "zh": "药瓶",
+    "cur": 6,
+    "total": 16,
+    "items": [
+     [
+      "容器维护液体",
+      "XiGu",
+      1,
+      "medicine__RongQi"
+     ],
+     [
+      "凝锋丹",
+      "XiGu",
+      1,
+      "medicine__NingFengDan"
+     ],
+     [
+      "沸酒酿",
+      "FuJiZhiLin",
+      1,
+      "medicine__FeiJiu"
+     ],
+     [
+      "苦叶露",
+      "FuJiZhiLin",
+      1,
+      "medicine__KuYe"
+     ],
+     [
+      "济生神药",
+      "FuJiZhiLin",
+      0,
+      "medicine__Medicine_AdditionalRecover"
+     ],
+     [
+      "杀气溶血催化剂",
+      "MeiGuHu",
+      0,
+      "medicine__Medicine_ShachiAttack"
+     ],
+     [
+      "长生饮",
+      "MeiGuHu",
+      0,
+      "medicine__Medicine_UltimateCharge"
+     ],
+     [
+      "法事药酒",
+      "XiMeng",
+      0,
+      "medicine__Medicine_Element"
+     ],
+     [
+      "不尽水",
+      "HouJie",
+      0,
+      "medicine__Medicine_Recover"
+     ],
+     [
+      "慈花甘露",
+      "HouJie",
+      0,
+      "medicine__Medicine_Duration"
+     ],
+     [
+      "青蛇药剂",
+      "HouJie",
+      0,
+      "medicine__Medicine_ResistanceElement"
+     ],
+     [
+      "归神汤",
+      "LuJiaCun",
+      1,
+      "medicine__GuiShen"
+     ],
+     [
+      "禁忌合剂",
+      "LuJiaCun",
+      1,
+      "medicine__JinJiHeJi"
+     ],
+     [
+      "悲鸣药",
+      "ZhengDaoDaYing",
+      0,
+      "medicine__Medicine_Attack"
+     ],
+     [
+      "幽冥鬼药",
+      "ZhengDaoDaYing",
+      0,
+      "medicine__Medicine_Interrupt"
+     ],
+     [
+      "幻体灵药",
+      "MeiGu_YiJi",
+      0,
+      "medicine__Medicine_Ghost"
+     ]
+    ]
+   },
+   {
+    "id": "bells",
+    "zh": "铃铛",
+    "cur": 64,
+    "total": 161,
+    "items": [
+     [
+      "血肉花田",
+      "XiGu",
+      1
+     ],
+     [
+      "远眺龙柱处",
+      "XiGu",
+      1
+     ],
+     [
+      "开端之地",
+      "XiGu",
+      1
+     ],
+     [
+      "斧老大斩落处",
+      "XiGu",
+      1
+     ],
+     [
+      "圣母像裂缝",
+      "XiGu",
+      1
+     ],
+     [
+      "锈刃凉亭",
+      "XiGu",
+      1
+     ],
+     [
+      "溪谷平原入口",
+      "XiGu",
+      1
+     ],
+     [
+      "溪谷杀气塔顶",
+      "XiGu",
+      1
+     ],
+     [
+      "驿站前小院",
+      "XiGu",
+      1
+     ],
+     [
+      "溪谷杀气塔一层",
+      "XiGu",
+      1
+     ],
+     [
+      "恶弓手营地",
+      "XiGu",
+      1
+     ],
+     [
+      "无名铃铛",
+      "XiGu",
+      1
+     ],
+     [
+      "残偶谷底",
+      "XiGu",
+      1
+     ],
+     [
+      "溪谷杀气塔底",
+      "XiGu",
+      1
+     ],
+     [
+      "驿站",
+      "XiGu",
+      1
+     ],
+     [
+      "瀑布吊桥",
+      "XiGu",
+      1
+     ],
+     [
+      "初见玉儿处",
+      "XiGu",
+      1
+     ],
+     [
+      "大瀑布",
+      "XiGu",
+      1
+     ],
+     [
+      "斧老大关押处",
+      "XiGu",
+      1
+     ],
+     [
+      "圣母像山洞",
+      "XiGu",
+      1
+     ],
+     [
+      "红丝线障壁",
+      "XiGu",
+      1
+     ],
+     [
+      "红房子",
+      "XiGu",
+      1
+     ],
+     [
+      "清道夫豢养处",
+      "XiGu",
+      0
+     ],
+     [
+      "飞贼营地",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "血色森林",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "湖岸拱桥",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "亡命徒陷阱",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "挂笼小道",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "迷雾消散处",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "荒废官道",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "丝线缠绕的巨树",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "赤蛇屋",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "血色森林杀气塔大门",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "血色森林杀气塔底",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "镜林深处",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "远眺庞镇之桥",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "人偶思乡之崖",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "镜林入口",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "血色森林杀气塔六层",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "无名铃铛",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "遗冢地",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "悬崖山舍",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "铁杀营地",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "圣母娘娘宗祠",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "横刀平台",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "囚笼洞口",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "宗祠外山门",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "祭拜圣母之路",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "囚笼道",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "无名铃铛",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "秘密卸货处",
+      "PangZhen",
+      1
+     ],
+     [
+      "幻鬼酒馆",
+      "PangZhen",
+      1
+     ],
+     [
+      "黄家宅邸前路口",
+      "PangZhen",
+      1
+     ],
+     [
+      "戏梦山庄正门",
+      "PangZhen",
+      0
+     ],
+     [
+      "废弃酒窖",
+      "PangZhen",
+      1
+     ],
+     [
+      "镇南水塘",
+      "PangZhen",
+      0
+     ],
+     [
+      "市集",
+      "PangZhen",
+      1
+     ],
+     [
+      "景炀轩",
+      "PangZhen",
+      1
+     ],
+     [
+      "八卦阁前路口",
+      "PangZhen",
+      0
+     ],
+     [
+      "南门廊桥",
+      "PangZhen",
+      1
+     ],
+     [
+      "正道临时居所",
+      "PangZhen",
+      0
+     ],
+     [
+      "庞镇船坞",
+      "PangZhen",
+      0
+     ],
+     [
+      "码头货栈",
+      "PangZhen",
+      0
+     ],
+     [
+      "禁忌之径",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "白影陨落之处",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "庞镇杀气塔顶",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "护法四像镜",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "庞镇杀气塔上部一层",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "冰湖船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "庞镇杀气塔下部外侧",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "梅谷乐坊船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "陆家村浅滩船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "泣声传来的雾门",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "独眼之岛船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "庞镇杀气塔炉内",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "庞镇杀气塔底部船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "水行帮船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "梅谷村小张藏身处",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "梅谷村东岛船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "庞镇杀气塔下部通道",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "梅谷村西岛船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "湖中榕树船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "白蛇屋",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "白蛇屋船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "湖中龙柱船坞",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "寒崖冰窟",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "大梦倾颓处",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "最后的正道营地",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "山神庙",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "断魂崖",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "银白之路",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "巨物降服之地",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "巨物盘踞处",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "山庄后门",
+      "XiMeng",
+      0
+     ],
+     [
+      "心池水径",
+      "XiMeng",
+      0
+     ],
+     [
+      "无名铃铛",
+      "XiMeng",
+      0
+     ],
+     [
+      "无名铃铛",
+      "XiMeng",
+      0
+     ],
+     [
+      "傩面祭台",
+      "XiMeng",
+      0
+     ],
+     [
+      "演武场",
+      "XiMeng",
+      0
+     ],
+     [
+      "戏园",
+      "XiMeng",
+      0
+     ],
+     [
+      "戏梦山庄龙柱",
+      "XiMeng",
+      0
+     ],
+     [
+      "后山",
+      "XiMeng",
+      0
+     ],
+     [
+      "灵堂",
+      "XiMeng",
+      0
+     ],
+     [
+      "连廊",
+      "XiMeng",
+      0
+     ],
+     [
+      "冷荼书房",
+      "XiMeng",
+      0
+     ],
+     [
+      "无名铃铛",
+      "XiMeng",
+      0
+     ],
+     [
+      "圣躯心池",
+      "XiMeng",
+      0
+     ],
+     [
+      "戏梦山庄小张藏身处",
+      "XiMeng",
+      0
+     ],
+     [
+      "尊主封印地",
+      "HouJie",
+      0
+     ],
+     [
+      "后街乘凉处",
+      "HouJie",
+      0
+     ],
+     [
+      "后山凉亭",
+      "HouJie",
+      0
+     ],
+     [
+      "戏声缥缈的水塘",
+      "HouJie",
+      0
+     ],
+     [
+      "后街牌坊",
+      "HouJie",
+      0
+     ],
+     [
+      "青蛇屋",
+      "HouJie",
+      0
+     ],
+     [
+      "舞狮馆深处",
+      "HouJie",
+      0
+     ],
+     [
+      "舞狮馆大门",
+      "HouJie",
+      0
+     ],
+     [
+      "贫民窟",
+      "HouJie",
+      0
+     ],
+     [
+      "祠堂广场",
+      "HouJie",
+      0
+     ],
+     [
+      "老根头家",
+      "HouJie",
+      0
+     ],
+     [
+      "三船殉难井底",
+      "HouJie",
+      0
+     ],
+     [
+      "庞镇小张藏身处",
+      "HouJie",
+      0
+     ],
+     [
+      "窄巷民居二楼",
+      "HouJie",
+      0
+     ],
+     [
+      "梦醒之地",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "圣母雕像场",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "人偶试验场",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "残偶弃置坑口",
+      "LuJiaCun",
+      0
+     ],
+     [
+      "老根头藏身处",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "陆家村小张藏身处",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "三人偶水井",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "岔路口",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "雕像场前",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "通向庞镇的密道",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "残偶弃置坑底",
+      "LuJiaCun",
+      0
+     ],
+     [
+      "正道大营外门",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "大廊桥",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "飞贼密道入口",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "幸存者小院",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "幽蓝萤火之庙",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "黑蛇屋",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "兰公子藏身处",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "飞贼藏宝地窖",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "水井之下",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "机关巨怪残骸",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "梯田",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "高塔后方出口",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "大营正门",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "栈道眺望台",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "乱葬岗",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "栈道入口",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "夕阳小径",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "白山派的覆灭之路",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "校场",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "幽禁之地",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "校场深处",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "鸽舍",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "大营瀑布后方",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "箭塔之下",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "通往校场的路",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "战场遗迹",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "墨玑子衣冠冢",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "三高塔",
+      "ZhengDaoDaYing",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "challenges",
+    "zh": "挑战",
+    "cur": 2,
+    "total": 13,
+    "items": [
+     [
+      "龙柱",
+      "XiGu",
+      0
+     ],
+     [
+      "榕树之心",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "龙柱",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "榕树之心",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "榕树之心",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "龙柱",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "稻草人",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "龙柱",
+      "XiMeng",
+      0
+     ],
+     [
+      "榕树之心",
+      "HouJie",
+      0
+     ],
+     [
+      "稻草人",
+      "HouJie",
+      0
+     ],
+     [
+      "稻草人",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "榕树之心",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "龙柱",
+      "MeiGu_YiJi",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "hupo",
+    "zh": "琥珀",
+    "cur": 14,
+    "total": 40,
+    "items": [
+     [
+      "杀气琥珀",
+      "XiGu",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "XiGu",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "XiGu",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "XiGu",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "PangZhen",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "PangZhen",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "PangZhen",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "PangZhen",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "XiMeng",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "XiMeng",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "XiMeng",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "XiMeng",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "HouJie",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "HouJie",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "HouJie",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "HouJie",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "杀气琥珀",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "杀气琥珀",
+      "MeiGu_YiJi",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "heishi",
+    "zh": "黑石",
+    "cur": 15,
+    "total": 40,
+    "items": [
+     [
+      "黑石",
+      "XiGu",
+      1
+     ],
+     [
+      "黑石",
+      "XiGu",
+      1
+     ],
+     [
+      "黑石",
+      "XiGu",
+      1
+     ],
+     [
+      "黑石",
+      "XiGu",
+      1
+     ],
+     [
+      "黑石",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "黑石",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "黑石",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "黑石",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "黑石",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "黑石",
+      "FuJiZhiLin",
+      0
+     ],
+     [
+      "黑石",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "黑石",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "黑石",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "黑石",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "黑石",
+      "PangZhen",
+      1
+     ],
+     [
+      "黑石",
+      "PangZhen",
+      1
+     ],
+     [
+      "黑石",
+      "PangZhen",
+      0
+     ],
+     [
+      "黑石",
+      "PangZhen",
+      1
+     ],
+     [
+      "黑石",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "黑石",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "黑石",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "黑石",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "黑石",
+      "XiMeng",
+      0
+     ],
+     [
+      "黑石",
+      "XiMeng",
+      0
+     ],
+     [
+      "黑石",
+      "XiMeng",
+      0
+     ],
+     [
+      "黑石",
+      "XiMeng",
+      0
+     ],
+     [
+      "黑石",
+      "HouJie",
+      0
+     ],
+     [
+      "黑石",
+      "HouJie",
+      0
+     ],
+     [
+      "黑石",
+      "HouJie",
+      0
+     ],
+     [
+      "黑石",
+      "HouJie",
+      0
+     ],
+     [
+      "黑石",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "黑石",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "黑石",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "黑石",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "黑石",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "黑石",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "黑石",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "黑石",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "黑石",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "黑石",
+      "MeiGu_YiJi",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "flowers",
+    "zh": "记忆之花",
+    "cur": 38,
+    "total": 130,
+    "items": [
+     [
+      "其五：镜子和遗迹",
+      "XiGu",
+      0
+     ],
+     [
+      "其二：不同的道路",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其二：病重",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其一：衣钵",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其三：崭新的力量",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其三：绝不姑息",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其一：唯一的救赎",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "虚空留下的记忆之花",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其一：手谕",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其一：同门之谊",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其三：金玉阁",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其二：三令五申",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其一：弹奏",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其五：移魂秘典",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其二：圣母谶言",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其四：抗争之法",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其二：同流合污还是贪生怕死？",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其四：不速之客",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其六：新生",
+      "FuJiZhiLin",
+      1
+     ],
+     [
+      "其五：诛邪",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "其三：同道殊途",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "其六：崭新的道路",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "其一：守，守，守",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "其二：最后的支柱",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "其四：何以歼敌？",
+      "DengDingShanDao",
+      0
+     ],
+     [
+      "其三：虚实",
+      "PangZhen",
+      1
+     ],
+     [
+      "其一：断指",
+      "PangZhen",
+      1
+     ],
+     [
+      "其一：贺年",
+      "PangZhen",
+      1
+     ],
+     [
+      "其二：引荐",
+      "PangZhen",
+      1
+     ],
+     [
+      "其一：失踪",
+      "PangZhen",
+      0
+     ],
+     [
+      "其二：游龙帮主",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其一：浮华引",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其一：捕鱼",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其二：血脉",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其三：自愿改造",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其四：捕旱鱼",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其三：无限煌心",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其四：烟千岁",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其五：供奉",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其二：歧途",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其六：物是人非",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其一：紫色碎片",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其二：连枝",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "老根头的记忆之花",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其二：分享",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其三：投湖",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其一：外围突破",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其二：探寻",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其六：封印",
+      "MeiGuHu",
+      0
+     ],
+     [
+      "其五：融于“浊”者",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "其二：内讧",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "其四：梦华",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "其三：主谋",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "其一：细腿",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "其六：掌控",
+      "DuanHunYa",
+      0
+     ],
+     [
+      "其二：煌心实验",
+      "XiMeng",
+      0
+     ],
+     [
+      "其三：独占",
+      "XiMeng",
+      0
+     ],
+     [
+      "其六：枯骨裂缝",
+      "XiMeng",
+      0
+     ],
+     [
+      "其一：挣扎",
+      "XiMeng",
+      0
+     ],
+     [
+      "其二：失踪",
+      "XiMeng",
+      0
+     ],
+     [
+      "其一：异常",
+      "XiMeng",
+      0
+     ],
+     [
+      "其四：梦差真身！",
+      "XiMeng",
+      0
+     ],
+     [
+      "其二：寒冰与混沌",
+      "XiMeng",
+      0
+     ],
+     [
+      "其四：装载煌心之躯",
+      "XiMeng",
+      0
+     ],
+     [
+      "其一：囚命",
+      "XiMeng",
+      0
+     ],
+     [
+      "其三：三魂合一",
+      "XiMeng",
+      0
+     ],
+     [
+      "其三：梦差真身？",
+      "XiMeng",
+      0
+     ],
+     [
+      "其一：游医",
+      "XiMeng",
+      0
+     ],
+     [
+      "其二：非议",
+      "XiMeng",
+      0
+     ],
+     [
+      "其三：圣躯",
+      "XiMeng",
+      0
+     ],
+     [
+      "其六：木人",
+      "HouJie",
+      0
+     ],
+     [
+      "其一：离家游子",
+      "HouJie",
+      0
+     ],
+     [
+      "其四：妙法",
+      "HouJie",
+      0
+     ],
+     [
+      "其一：爱人的呼唤",
+      "HouJie",
+      0
+     ],
+     [
+      "其二：同赴",
+      "HouJie",
+      0
+     ],
+     [
+      "其二：非常之法",
+      "HouJie",
+      0
+     ],
+     [
+      "其二：暗道",
+      "HouJie",
+      0
+     ],
+     [
+      "其二：大好前程",
+      "HouJie",
+      0
+     ],
+     [
+      "其一：儿时的老树",
+      "HouJie",
+      0
+     ],
+     [
+      "其三：消失的暗道",
+      "HouJie",
+      0
+     ],
+     [
+      "其一：辜负",
+      "HouJie",
+      0
+     ],
+     [
+      "其二：用心悔过",
+      "HouJie",
+      0
+     ],
+     [
+      "其六：最好的时候",
+      "HouJie",
+      0
+     ],
+     [
+      "其五：变故",
+      "HouJie",
+      0
+     ],
+     [
+      "其二：同生死！",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其六：灭法之法",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其三：使者",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其一：湖心",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其二：求愿",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其一：希望何在？",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其一：正邪",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其四：那不是我爹！",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其一：爱人重逢",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其四：祸端",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其二：幻术师聚落",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其二：分道扬镳",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其二：是我儿吗？",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其三：孑然一身的解脱",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其三：阴谋",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其五：杳无音信",
+      "LuJiaCun",
+      1
+     ],
+     [
+      "其二：空壳",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其六：“公子”",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其五：百利无弊",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其一：正道的决定",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其四：绝境",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其一：生离",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其一：追杀",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其二：杀……杀！",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其一：往事",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其一：有谁来……救救我？",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其三：师父",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其三：舍己",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其五：末路",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其二：外壳",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其三：谁会在意？",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其四：遥遥无期",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其一：毒药还是解药？",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其三：求生？求死？",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其二：自己的决定",
+      "ZhengDaoDaYing",
+      0
+     ],
+     [
+      "其二：天外之物",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其三：归于覆没",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其二：无上力量",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其一：玄家后人",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其三：“龙”与“浊”",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其一：危机",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其四：中计",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其五：狂乱",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其三：深入",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其二：追凶",
+      "MeiGu_YiJi",
+      0
+     ],
+     [
+      "其一：开启之日",
+      "MeiGu_YiJi",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "equipment": {
+  "weapons": [
+   {
+    "zh": "破军",
+    "level": 13,
+    "icon": "weapon__PoJun"
+   },
+   {
+    "zh": "乱莺剑",
+    "level": 13,
+    "icon": "weapon__LuanYing",
+    "inHand": true
+   }
+  ],
+  "shaqi": [
+   {
+    "zh": "妙手飞刀",
+    "level": 14,
+    "icon": "shaqi__MiaoShouFeiDao"
+   },
+   {
+    "zh": "火流星",
+    "level": 13,
+    "icon": "shaqi__HuoLiuXing"
+   }
+  ],
+  "medicines": [
+   {
+    "zh": "苦叶露",
+    "level": 0,
+    "icon": "medicine__KuYe",
+    "uses": 3
+   },
+   {
+    "zh": "药葫芦",
+    "level": 0,
+    "icon": "medicine__Hulu",
+    "uses": 2
+   }
+  ],
+  "accessories": [
+   {
+    "zh": "妙手在握",
+    "level": 1,
+    "icon": "accessory__AC_Tang"
+   },
+   {
+    "zh": "筋力绑带",
+    "level": 1,
+    "icon": "accessory__AC_Attack"
+   },
+   {
+    "zh": "坚岩护腕",
+    "level": 1,
+    "icon": "accessory__AC_ResistNonBreak"
+   },
+   {
+    "zh": "聚宝盆",
+    "level": 1,
+    "icon": "accessory__AC_Loot"
+   },
+   null,
+   null
+  ]
+ },
+ "quests": {
+  "done": 16,
+  "active": 25,
+  "failed": 0,
+  "none": 23,
+  "total": 64,
+  "list": [
+   {
+    "zh": "死镇",
+    "type": "故事",
+    "state": "active",
+    "goal": "穿过酒馆的通道，进入后街",
+    "done": 2
+   },
+   {
+    "zh": "红房子",
+    "type": "迷局",
+    "state": "active",
+    "goal": "“红房子”中有梦差的秘密",
+    "done": 0
+   },
+   {
+    "zh": "幻术琵琶",
+    "type": "迷局",
+    "state": "active",
+    "goal": "开船前往梅谷湖以北进行探查",
+    "done": 1
+   },
+   {
+    "zh": "湖心秘密",
+    "type": "迷局",
+    "state": "active",
+    "goal": "进入荡秽的藏身之处",
+    "done": 1
+   },
+   {
+    "zh": "机关船",
+    "type": "迷局",
+    "state": "active",
+    "done": 0
+   },
+   {
+    "zh": "昆仑三杰",
+    "type": "迷局",
+    "state": "active",
+    "goal": "前往昆仑三杰带领群雄抗击怪面的正道大营",
+    "done": 0
+   },
+   {
+    "zh": "泣声何来",
+    "type": "迷局",
+    "state": "active",
+    "goal": "弦者在北边的山中？",
+    "done": 2
+   },
+   {
+    "zh": "梦差幻境",
+    "type": "迷局",
+    "state": "active",
+    "goal": "打开通往梦差幻境的全部三扇门",
+    "done": 0
+   },
+   {
+    "zh": "三面混沌",
+    "type": "迷局",
+    "state": "active",
+    "goal": "那有三张面孔的人偶究竟是什么东西？",
+    "done": 0
+   },
+   {
+    "zh": "血脉觉醒",
+    "type": "迷局",
+    "state": "active",
+    "goal": "找到五处龙柱，并完成所有试炼",
+    "done": 0
+   },
+   {
+    "zh": "血肉花",
+    "type": "迷局",
+    "state": "active",
+    "goal": "前往查看玉儿父亲的状况",
+    "done": 3
+   },
+   {
+    "zh": "兰家大少",
+    "type": "异闻",
+    "state": "active",
+    "goal": "在庞镇找到兰氏大宅，与兰少狄见面",
+    "done": 2,
+    "tracked": true
+   },
+   {
+    "zh": "白山秘闻",
+    "type": "异闻",
+    "state": "active",
+    "goal": "前往正道大营寻找白山派掌门的下落",
+    "done": 1
+   },
+   {
+    "zh": "不灭侠胆",
+    "type": "异闻",
+    "state": "active",
+    "goal": "见过剑阵的领头人后，回到“组织”酒馆与狼头领一叙",
+    "done": 0
+   },
+   {
+    "zh": "大黄",
+    "type": "异闻",
+    "state": "active",
+    "goal": "找到走失的猎犬",
+    "done": 0
+   },
+   {
+    "zh": "道剑佛心",
+    "type": "异闻",
+    "state": "active",
+    "goal": "前往庞镇后街的铁匠铺中寻找青铜精华",
+    "done": 0
+   },
+   {
+    "zh": "方块",
+    "type": "异闻",
+    "state": "active",
+    "goal": "在梅谷湖上找到渔夫失踪的两个同伴",
+    "done": 0
+   },
+   {
+    "zh": "隔绝楔子",
+    "type": "异闻",
+    "state": "active",
+    "done": 2
+   },
+   {
+    "zh": "归途",
+    "type": "异闻",
+    "state": "active",
+    "goal": "在庞镇后街找到老根头的故屋，查看老太婆的下落",
+    "done": 2
+   },
+   {
+    "zh": "小翠",
+    "type": "异闻",
+    "state": "active",
+    "goal": "找到小翠的爷爷",
+    "done": 0
+   },
+   {
+    "zh": "再会兄长",
+    "type": "异闻",
+    "state": "active",
+    "goal": "阿袖的兄长阿瑾游荡在梅谷湖畔的陆家村浅滩上",
+    "done": 0
+   },
+   {
+    "zh": "狡兔三窟",
+    "type": "收集",
+    "state": "active",
+    "goal": "找到小张藏匿于各地的分身",
+    "done": 1
+   },
+   {
+    "zh": "妙手空空",
+    "type": "收集",
+    "state": "active",
+    "done": 4
+   },
+   {
+    "zh": "榕树之心",
+    "type": "收集",
+    "state": "active",
+    "goal": "找到并调查各地的人面大榕树",
+    "done": 0
+   },
+   {
+    "zh": "舞狮馆深处",
+    "type": "收集",
+    "state": "active",
+    "goal": "收集舞狮尊主的记忆之花",
+    "done": 0
+   },
+   {
+    "zh": "钢铁巨塔",
+    "type": "故事",
+    "state": "done"
+   },
+   {
+    "zh": "林中血，镜中蛇",
+    "type": "故事",
+    "state": "done"
+   },
+   {
+    "zh": "逆流而上",
+    "type": "故事",
+    "state": "done"
+   },
+   {
+    "zh": "失心村",
+    "type": "故事",
+    "state": "done"
+   },
+   {
+    "zh": "虚空幻象",
+    "type": "迷局",
+    "state": "done"
+   },
+   {
+    "zh": "盗亦有道",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "见习医师",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "救死扶伤",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "难言之隐",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "清理门户",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "人偶木心",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "头牌花旦",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "凶斧",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "一个不留",
+    "type": "异闻",
+    "state": "done"
+   },
+   {
+    "zh": "少主",
+    "type": "收集",
+    "state": "done"
+   },
+   {
+    "zh": "弦音",
+    "type": "收集",
+    "state": "done"
+   },
+   {
+    "zh": "心之踪迹",
+    "type": "故事",
+    "state": "none"
+   },
+   {
+    "zh": "断魂",
+    "type": "故事",
+    "state": "none"
+   },
+   {
+    "zh": "破局",
+    "type": "故事",
+    "state": "none"
+   },
+   {
+    "zh": "浮华引",
+    "type": "迷局",
+    "state": "none"
+   },
+   {
+    "zh": "白雪儿",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "残存之物",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "慈母心",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "断指",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "风车",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "横刀",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "英雄悲歌",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "魔教之女",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "拳心",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "入梦祈子",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "勿相忘",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "相煎何急",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "崇拜大侠的小雪",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "以彼之道",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "赎罪名单",
+    "type": "异闻",
+    "state": "none"
+   },
+   {
+    "zh": "白影",
+    "type": "收集",
+    "state": "none"
+   },
+   {
+    "zh": "龙柱",
+    "type": "收集",
+    "state": "none"
+   },
+   {
+    "zh": "七星剑阵",
+    "type": "收集",
+    "state": "none"
+   },
+   {
+    "zh": "正义蒙尘",
+    "type": "收集",
+    "state": "none"
+   }
+  ]
+ }
 };

@@ -24,6 +24,7 @@ copy /y data.js dist\ >nul
 copy /y favicon.png dist\ >nul
 copy /y apple-touch-icon.png dist\ >nul
 if exist portraits xcopy /e /i /q /y portraits dist\portraits >nul
+if exist icons xcopy /e /i /q /y icons dist\icons >nul
 call npx --yes wrangler deploy
 if errorlevel 1 goto failed
 

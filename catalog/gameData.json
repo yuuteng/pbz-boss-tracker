@@ -1,0 +1,3995 @@
+{
+ "buildNote": "Derived from the game data tables of the local install (see tools/build-catalog.mjs).",
+ "maps": {
+  "BigMap": {
+   "zh": "悲泣溪谷",
+   "order": 0
+  },
+  "zhulinguwu": {
+   "zh": "序章",
+   "order": 0
+  },
+  "XiGu": {
+   "zh": "悲泣溪谷",
+   "order": 0
+  },
+  "FuJiZhiLin": {
+   "zh": "血色森林",
+   "order": 1
+  },
+  "LuJiaCun": {
+   "zh": "陆家村地区",
+   "order": 2
+  },
+  "PangZhen": {
+   "zh": "庞镇地区",
+   "order": 3
+  },
+  "HouJie": {
+   "zh": "庞镇地区",
+   "order": 4
+  },
+  "ZhengDaoDaYing": {
+   "zh": "正道大营",
+   "order": 5
+  },
+  "MeiGuHu": {
+   "zh": "梅谷湖",
+   "order": 6
+  },
+  "DengDingShanDao": {
+   "zh": "枷笼山",
+   "order": 7
+  },
+  "MeiGu_YiJi": {
+   "zh": "梅谷湖",
+   "order": 12
+  },
+  "XiMeng": {
+   "zh": "戏梦山庄",
+   "order": 10
+  },
+  "DuanHunYa": {
+   "zh": "断魂山",
+   "order": 13
+  },
+  "DuanHunShan": {
+   "zh": "断魂山",
+   "order": 11
+  },
+  "Test": {
+   "zh": "正道大营",
+   "order": 14
+  }
+ },
+ "items": {
+  "weapon": {
+   "WoodenSword": {
+    "zh": "木制黑伤",
+    "icon": true
+   },
+   "WoodenSwordHun": {
+    "zh": "木制黑伤",
+    "icon": true
+   },
+   "Tang": {
+    "zh": "黑伤",
+    "icon": true
+   },
+   "Tang_HorseCartCombat": {
+    "zh": "黑伤",
+    "icon": true
+   },
+   "TangPrologue": {
+    "zh": "黑伤",
+    "icon": true
+   },
+   "IronBlade": {
+    "zh": "残钢刃",
+    "icon": true
+   },
+   "Double": {
+    "zh": "黑伤双刃",
+    "icon": true
+   },
+   "Long": {
+    "zh": "长形黑伤",
+    "icon": true
+   },
+   "GuiTouBlade": {
+    "zh": "红妆鬼斩",
+    "icon": true
+   },
+   "ChiZheCanJian": {
+    "zh": "痴者残剑",
+    "icon": true
+   },
+   "ZhanMaBlade": {
+    "zh": "亡命斩马刀",
+    "icon": true
+   },
+   "SnakeDual": {
+    "zh": "白蟒赤练",
+    "icon": true
+   },
+   "RenOuQingTongJian": {
+    "zh": "天玄青铜剑",
+    "icon": true
+   },
+   "DualHook": {
+    "zh": "别离残钩",
+    "icon": true
+   },
+   "TianShaShuangYue": {
+    "zh": "天煞双钺",
+    "icon": true
+   },
+   "PoJun": {
+    "zh": "破军",
+    "icon": true
+   },
+   "SlitheringSword": {
+    "zh": "灵蛇软剑",
+    "icon": true
+   },
+   "BaiShanShuangJian": {
+    "zh": "白山风雷剑",
+    "icon": true
+   },
+   "HorizontalBlade": {
+    "zh": "荡寇凶刃",
+    "icon": true
+   },
+   "JadeDualChakram": {
+    "zh": "玉双环",
+    "icon": true
+   },
+   "ZhuGuangBaoQi": {
+    "zh": "",
+    "icon": true
+   },
+   "XieHuo": {
+    "zh": "炽刃",
+    "icon": true
+   },
+   "YuuBlade": {
+    "zh": "妖锯",
+    "icon": true
+   },
+   "Jigsaw": {
+    "zh": "断肢锯",
+    "icon": true
+   },
+   "RenOuYanYueDao": {
+    "zh": "偃月刀",
+    "icon": true
+   },
+   "CiGuHunDun": {
+    "zh": "刺骨混沌",
+    "icon": true
+   },
+   "BaiYing": {
+    "zh": "白影",
+    "icon": true
+   },
+   "FangHuaXieShan": {
+    "zh": "圣母邪扇",
+    "icon": true
+   },
+   "ZiMingJian": {
+    "zh": "紫冥剑",
+    "icon": true
+   },
+   "MoQie": {
+    "zh": "",
+    "icon": true
+   },
+   "LuanYing": {
+    "zh": "乱莺剑",
+    "icon": true
+   },
+   "HeiMoShang": {
+    "zh": "黑魔伤",
+    "icon": true
+   },
+   "HeiMoShangPrologue": {
+    "zh": "黑伤",
+    "icon": true
+   }
+  },
+  "shaqi": {
+   "BrutalAxe": {
+    "zh": "巨凶斧",
+    "icon": true
+   },
+   "UnnamedBow": {
+    "zh": "羽弓",
+    "icon": true
+   },
+   "ShachiHook": {
+    "zh": "追命锁镰",
+    "icon": true
+   },
+   "MiaoShouFeiDao": {
+    "zh": "妙手飞刀",
+    "icon": true
+   },
+   "TieGongZhuQuanTao": {
+    "zh": "铁拳套",
+    "icon": true
+   },
+   "ZhuoBiDun": {
+    "zh": "拙壁盾",
+    "icon": true
+   },
+   "KuYeSiZhuChuan": {
+    "zh": "苦叶寺珠串",
+    "icon": true
+   },
+   "CaoOuSiXian": {
+    "zh": "操偶铃铛",
+    "icon": true
+   },
+   "CuiXinPiPa": {
+    "zh": "催心琵琶",
+    "icon": true
+   },
+   "HuoLiuXing": {
+    "zh": "火流星",
+    "icon": true
+   },
+   "LionHead": {
+    "zh": "烈焰狮头",
+    "icon": true
+   },
+   "XuKongHuaShan": {
+    "zh": "虚空华扇",
+    "icon": true
+   },
+   "JinGua": {
+    "zh": "长柄金瓜",
+    "icon": true
+   },
+   "JianKeZhaoJiLing": {
+    "zh": "剑客召集令",
+    "icon": true
+   },
+   "DuYanGong": {
+    "zh": "独眼弓",
+    "icon": true
+   },
+   "YouLongCha": {
+    "zh": "游龙叉",
+    "icon": true
+   },
+   "YouLongTou": {
+    "zh": "游龙头",
+    "icon": true
+   },
+   "HuangJinHuoChong": {
+    "zh": "黄金火铳",
+    "icon": true
+   },
+   "Mojian": {
+    "zh": "墨血无痕",
+    "icon": true
+   },
+   "TanLang": {
+    "zh": "贪狼",
+    "icon": true
+   },
+   "XueDiZi": {
+    "zh": "血滴子",
+    "icon": true
+   },
+   "ThunderSpear": {
+    "zh": "雷霆枪",
+    "icon": true
+   },
+   "XueSeLingDang": {
+    "zh": "",
+    "icon": true
+   },
+   "BaWangLianQiu": {
+    "zh": "",
+    "icon": true
+   },
+   "TigerCannon": {
+    "zh": "虎炮",
+    "icon": true
+   },
+   "NiTouChe": {
+    "zh": "泥头车",
+    "icon": true
+   },
+   "MoShou": {
+    "zh": "",
+    "icon": true
+   }
+  },
+  "accessory": {
+   "AC_Loot": {
+    "zh": "聚宝盆",
+    "icon": true
+   },
+   "AC_SummonDuration": {
+    "zh": "人偶木心",
+    "icon": true
+   },
+   "AC_PerfectFrame": {
+    "zh": "浑源经脉仪",
+    "icon": true
+   },
+   "AC_BreakRegen": {
+    "zh": "慈母护符",
+    "icon": true
+   },
+   "AC_Execution": {
+    "zh": "万杀巧锁",
+    "icon": true
+   },
+   "AC_Health": {
+    "zh": "珍玩妖织",
+    "icon": true
+   },
+   "AC_Shachi": {
+    "zh": "弦音护符",
+    "icon": true
+   },
+   "AC_ShachiRegen": {
+    "zh": "杀气头巾",
+    "icon": true
+   },
+   "AC_ShachiCool": {
+    "zh": "胭脂盒",
+    "icon": true
+   },
+   "AC_BreakRecover": {
+    "zh": "沉香念珠",
+    "icon": true
+   },
+   "AC_UltimateCharge": {
+    "zh": "无名大师的扳指",
+    "icon": true
+   },
+   "AC_SpiritShadow": {
+    "zh": "暗源小笼",
+    "icon": true
+   },
+   "AC_Attack": {
+    "zh": "筋力绑带",
+    "icon": true
+   },
+   "AC_ShachiAttack": {
+    "zh": "白山密令",
+    "icon": true
+   },
+   "AC_Stealth": {
+    "zh": "屏息绑带",
+    "icon": true
+   },
+   "AC_ExecutionSwitchCool": {
+    "zh": "刽子手头巾",
+    "icon": true
+   },
+   "AC_Stance": {
+    "zh": "机簧护心镜",
+    "icon": true
+   },
+   "AC_Deflect": {
+    "zh": "神机指环",
+    "icon": true
+   },
+   "AC_HeavyAttackCost": {
+    "zh": "正气凌然",
+    "icon": true
+   },
+   "AC_HeavyAttackDamage": {
+    "zh": "残破容器",
+    "icon": true
+   },
+   "AC_HeavyAttackShachi": {
+    "zh": "独孤绝印",
+    "icon": true
+   },
+   "AC_EvadePhantom": {
+    "zh": "影魅面具",
+    "icon": true
+   },
+   "AC_SwitchEndure": {
+    "zh": "神奇刀鞘",
+    "icon": true
+   },
+   "AC_UltimateBreak": {
+    "zh": "绝技护符",
+    "icon": true
+   },
+   "AC_Double": {
+    "zh": "妙手连环",
+    "icon": true
+   },
+   "AC_Long": {
+    "zh": "妙手千钧",
+    "icon": true
+   },
+   "AC_Tang": {
+    "zh": "妙手在握",
+    "icon": true
+   },
+   "AC_LowShachi": {
+    "zh": "同心双鱼佩",
+    "icon": true
+   },
+   "AC_LowHealth": {
+    "zh": "绝地求生令",
+    "icon": true
+   },
+   "AC_Combo": {
+    "zh": "碧血云天",
+    "icon": true
+   },
+   "AC_AnimMovement": {
+    "zh": "舞扇",
+    "icon": true
+   },
+   "AC_ActHit": {
+    "zh": "影动猎杀仪",
+    "icon": true
+   },
+   "AC_Counter": {
+    "zh": "反击护腕",
+    "icon": true
+   },
+   "AC_Ranged": {
+    "zh": "神射之眼",
+    "icon": true
+   },
+   "AC_Elemental": {
+    "zh": "羽扇残羽",
+    "icon": true
+   },
+   "AC_Control": {
+    "zh": "细线球",
+    "icon": true
+   },
+   "AC_HealthResistance": {
+    "zh": "古甲残片",
+    "icon": true
+   },
+   "AC_TimerEndure": {
+    "zh": "百战魔躯",
+    "icon": true
+   },
+   "AC_BigHit": {
+    "zh": "绝望护符",
+    "icon": true
+   },
+   "AC_ActHitShachi": {
+    "zh": "",
+    "icon": true
+   },
+   "AC_BreakAttack": {
+    "zh": "追杀令",
+    "icon": true
+   },
+   "AC_ResistNonBreak": {
+    "zh": "坚岩护腕",
+    "icon": true
+   },
+   "AC_Rider": {
+    "zh": "斩骑符",
+    "icon": true
+   },
+   "AC_BreakShield": {
+    "zh": "破盾符",
+    "icon": true
+   },
+   "AC_ResistRanged": {
+    "zh": "避箭护符",
+    "icon": true
+   },
+   "AC_ShachiWeapon": {
+    "zh": "暗源方块",
+    "icon": true
+   },
+   "AC_MagicWeapon": {
+    "zh": "百相傩面",
+    "icon": true
+   },
+   "AC_PowerWeapon": {
+    "zh": "力士神像",
+    "icon": true
+   },
+   "AC_RangedWeapon": {
+    "zh": "无相神镜",
+    "icon": true
+   },
+   "AC_MartialWeapon": {
+    "zh": "粗糙煌心",
+    "icon": true
+   },
+   "AC_ElementRegen": {
+    "zh": "灭法拂尘丝",
+    "icon": true
+   },
+   "AC_Ignite": {
+    "zh": "瑞狮火球",
+    "icon": true
+   },
+   "AC_Electrified": {
+    "zh": "月雷华灯",
+    "icon": true
+   },
+   "AC_Frost": {
+    "zh": "灭法冰棱",
+    "icon": true
+   },
+   "AC_Bleed": {
+    "zh": "雪与血",
+    "icon": true
+   },
+   "AC_Poison": {
+    "zh": "猛毒袋",
+    "icon": true
+   },
+   "AC_ResistFire": {
+    "zh": "辟火符",
+    "icon": true
+   },
+   "AC_ResistThunder": {
+    "zh": "避雷符",
+    "icon": true
+   },
+   "AC_ResistIce": {
+    "zh": "防冰符",
+    "icon": true
+   },
+   "AC_ResistBleed": {
+    "zh": "凝血符",
+    "icon": true
+   },
+   "AC_ResistPoison": {
+    "zh": "食物防腐罐",
+    "icon": true
+   },
+   "AC_Chaos": {
+    "zh": "混沌狂戒",
+    "icon": true
+   },
+   "AC_Drink": {
+    "zh": "香薰药盒",
+    "icon": true
+   },
+   "AC_RandomDrink": {
+    "zh": "开光玉佩",
+    "icon": true
+   },
+   "AC_DrinkCost": {
+    "zh": "深宅药罐",
+    "icon": true
+   },
+   "AC_BreakDrink": {
+    "zh": "静心小葫芦",
+    "icon": true
+   },
+   "AC_PoisonRegen": {
+    "zh": "活木符",
+    "icon": true
+   },
+   "AC_Summon": {
+    "zh": "",
+    "icon": true
+   },
+   "AC_Regen": {
+    "zh": "",
+    "icon": true
+   },
+   "AC_Resistance": {
+    "zh": "",
+    "icon": true
+   },
+   "AC_PhysicalResistance": {
+    "zh": "",
+    "icon": true
+   },
+   "AC_ElementalResistance": {
+    "zh": "",
+    "icon": true
+   },
+   "AC_EasyExecution": {
+    "zh": "",
+    "icon": true
+   }
+  },
+  "medicine": {
+   "Hulu": {
+    "zh": "药葫芦",
+    "icon": true
+   },
+   "GuiShen": {
+    "zh": "归神汤",
+    "icon": true
+   },
+   "RongQi": {
+    "zh": "容器维护液体",
+    "icon": true
+   },
+   "NingFengDan": {
+    "zh": "凝锋丹",
+    "icon": true
+   },
+   "Medicine_Duration": {
+    "zh": "慈花甘露",
+    "icon": true
+   },
+   "Medicine_Recover": {
+    "zh": "不尽水",
+    "icon": true
+   },
+   "Medicine_ResistanceElement": {
+    "zh": "青蛇药剂",
+    "icon": true
+   },
+   "Medicine_Interrupt": {
+    "zh": "幽冥鬼药",
+    "icon": true
+   },
+   "Medicine_ShachiAttack": {
+    "zh": "杀气溶血催化剂",
+    "icon": true
+   },
+   "Medicine_AdditionalRecover": {
+    "zh": "济生神药",
+    "icon": true
+   },
+   "KuYe": {
+    "zh": "苦叶露",
+    "icon": true
+   },
+   "FeiJiu": {
+    "zh": "沸酒酿",
+    "icon": true
+   },
+   "Medicine_Ghost": {
+    "zh": "幻体灵药",
+    "icon": true
+   },
+   "Medicine_Element": {
+    "zh": "法事药酒",
+    "icon": true
+   },
+   "Medicine_UltimateCharge": {
+    "zh": "长生饮",
+    "icon": true
+   },
+   "JinJiHeJi": {
+    "zh": "禁忌合剂",
+    "icon": true
+   },
+   "Medicine_Attack": {
+    "zh": "悲鸣药",
+    "icon": true
+   }
+  },
+  "flower": {
+   "F_12001": {
+    "zh": "其五：镜子和遗迹"
+   },
+   "F_02064": {
+    "zh": "其二：不同的道路"
+   },
+   "F_02052": {
+    "zh": "其二：病重"
+   },
+   "F_02063": {
+    "zh": "其一：衣钵"
+   },
+   "F_02023": {
+    "zh": "其三：崭新的力量"
+   },
+   "F_02033": {
+    "zh": "其三：绝不姑息"
+   },
+   "F_02011": {
+    "zh": "其一：唯一的救赎"
+   },
+   "F_02001": {
+    "zh": "虚空留下的记忆之花"
+   },
+   "F_02021": {
+    "zh": "其一：手谕"
+   },
+   "F_02031": {
+    "zh": "其一：同门之谊"
+   },
+   "F_02053": {
+    "zh": "其三：金玉阁"
+   },
+   "F_02032": {
+    "zh": "其二：三令五申"
+   },
+   "F_02051": {
+    "zh": "其一：弹奏"
+   },
+   "F_02055": {
+    "zh": "其五：移魂秘典"
+   },
+   "F_02012": {
+    "zh": "其二：圣母谶言"
+   },
+   "F_02041": {
+    "zh": "其四：抗争之法"
+   },
+   "F_02022": {
+    "zh": "其二：同流合污还是贪生怕死？"
+   },
+   "F_02054": {
+    "zh": "其四：不速之客"
+   },
+   "F_02056": {
+    "zh": "其六：新生"
+   },
+   "F_70005": {
+    "zh": "其五：诛邪"
+   },
+   "F_70003": {
+    "zh": "其三：同道殊途"
+   },
+   "F_70006": {
+    "zh": "其六：崭新的道路"
+   },
+   "F_70001": {
+    "zh": "其一：守，守，守"
+   },
+   "F_70002": {
+    "zh": "其二：最后的支柱"
+   },
+   "F_70004": {
+    "zh": "其四：何以歼敌？"
+   },
+   "F_06036": {
+    "zh": "其三：虚实"
+   },
+   "F_06003": {
+    "zh": "其一：断指"
+   },
+   "F_06031": {
+    "zh": "其一：贺年"
+   },
+   "F_06032": {
+    "zh": "其二：引荐"
+   },
+   "F_06011": {
+    "zh": "其一：失踪"
+   },
+   "F_12012": {
+    "zh": "其二：游龙帮主"
+   },
+   "F_08011": {
+    "zh": "其一：浮华引"
+   },
+   "F_12011": {
+    "zh": "其一：捕鱼"
+   },
+   "F_08012": {
+    "zh": "其二：血脉"
+   },
+   "F_12013": {
+    "zh": "其三：自愿改造"
+   },
+   "F_12014": {
+    "zh": "其四：捕旱鱼"
+   },
+   "FS_12003": {
+    "zh": "其三：无限煌心"
+   },
+   "F_08014": {
+    "zh": "其四：烟千岁"
+   },
+   "F_08015": {
+    "zh": "其五：供奉"
+   },
+   "F_11001": {
+    "zh": "其二：歧途"
+   },
+   "F_08016": {
+    "zh": "其六：物是人非"
+   },
+   "FS_12001": {
+    "zh": "其一：紫色碎片"
+   },
+   "F_13001": {
+    "zh": "其二：连枝"
+   },
+   "F_13020": {
+    "zh": "老根头的记忆之花"
+   },
+   "FS_12002": {
+    "zh": "其二：分享"
+   },
+   "F_08013": {
+    "zh": "其三：投湖"
+   },
+   "F_18041": {
+    "zh": "其一：外围突破"
+   },
+   "F_18042": {
+    "zh": "其二：探寻"
+   },
+   "F_18026": {
+    "zh": "其六：封印"
+   },
+   "FS_18005": {
+    "zh": "其五：融于“浊”者"
+   },
+   "F_13012": {
+    "zh": "其二：内讧"
+   },
+   "FS_18002": {
+    "zh": "其四：梦华"
+   },
+   "F_13013": {
+    "zh": "其三：主谋"
+   },
+   "F_13011": {
+    "zh": "其一：细腿"
+   },
+   "FS_18006": {
+    "zh": "其六：掌控"
+   },
+   "F_07042": {
+    "zh": "其二：煌心实验"
+   },
+   "F_07013": {
+    "zh": "其三：独占"
+   },
+   "FS_14001": {
+    "zh": "其六：枯骨裂缝"
+   },
+   "F_07041": {
+    "zh": "其一：挣扎"
+   },
+   "F_07022": {
+    "zh": "其二：失踪"
+   },
+   "F_07021": {
+    "zh": "其一：异常"
+   },
+   "F_07024": {
+    "zh": "其四：梦差真身！"
+   },
+   "F_08042": {
+    "zh": "其二：寒冰与混沌"
+   },
+   "FS_12004": {
+    "zh": "其四：装载煌心之躯"
+   },
+   "F_07011": {
+    "zh": "其一：囚命"
+   },
+   "F_08043": {
+    "zh": "其三：三魂合一"
+   },
+   "F_07023": {
+    "zh": "其三：梦差真身？"
+   },
+   "F_08041": {
+    "zh": "其一：游医"
+   },
+   "F_07012": {
+    "zh": "其二：非议"
+   },
+   "F_07043": {
+    "zh": "其三：圣躯"
+   },
+   "F_06035": {
+    "zh": "其六：木人"
+   },
+   "F_06001": {
+    "zh": "其一：离家游子"
+   },
+   "F_06033": {
+    "zh": "其四：妙法"
+   },
+   "F_03043": {
+    "zh": "其一：爱人的呼唤"
+   },
+   "F_03042": {
+    "zh": "其二：同赴"
+   },
+   "F_06042": {
+    "zh": "其二：非常之法"
+   },
+   "F_06012": {
+    "zh": "其二：暗道"
+   },
+   "F_06005": {
+    "zh": "其二：大好前程"
+   },
+   "F_06004": {
+    "zh": "其一：儿时的老树"
+   },
+   "F_06013": {
+    "zh": "其三：消失的暗道"
+   },
+   "F_06002": {
+    "zh": "其一：辜负"
+   },
+   "F_06022": {
+    "zh": "其二：用心悔过"
+   },
+   "F_06046": {
+    "zh": "其六：最好的时候"
+   },
+   "F_06034": {
+    "zh": "其五：变故"
+   },
+   "F_05041": {
+    "zh": "其二：同生死！"
+   },
+   "F_05016": {
+    "zh": "其六：灭法之法"
+   },
+   "F_05013": {
+    "zh": "其三：使者"
+   },
+   "F_05011": {
+    "zh": "其一：湖心"
+   },
+   "F_05052": {
+    "zh": "其二：求愿"
+   },
+   "F_05021": {
+    "zh": "其一：希望何在？"
+   },
+   "F_05051": {
+    "zh": "其一：正邪"
+   },
+   "F_05034": {
+    "zh": "其四：那不是我爹！"
+   },
+   "F_05031": {
+    "zh": "其一：爱人重逢"
+   },
+   "F_05014": {
+    "zh": "其四：祸端"
+   },
+   "F_05012": {
+    "zh": "其二：幻术师聚落"
+   },
+   "F_03041": {
+    "zh": "其二：分道扬镳"
+   },
+   "F_05032": {
+    "zh": "其二：是我儿吗？"
+   },
+   "F_05033": {
+    "zh": "其三：孑然一身的解脱"
+   },
+   "F_05053": {
+    "zh": "其三：阴谋"
+   },
+   "F_05015": {
+    "zh": "其五：杳无音信"
+   },
+   "F_03003": {
+    "zh": "其二：空壳"
+   },
+   "F_03007": {
+    "zh": "其六：“公子”"
+   },
+   "F_03006": {
+    "zh": "其五：百利无弊"
+   },
+   "F_03008": {
+    "zh": "其一：正道的决定"
+   },
+   "F_06044": {
+    "zh": "其四：绝境"
+   },
+   "F_06041": {
+    "zh": "其一：生离"
+   },
+   "F_03031": {
+    "zh": "其一：追杀"
+   },
+   "F_04012": {
+    "zh": "其二：杀……杀！"
+   },
+   "F_03011": {
+    "zh": "其一：往事"
+   },
+   "F_04011": {
+    "zh": "其一：有谁来……救救我？"
+   },
+   "F_03013": {
+    "zh": "其三：师父"
+   },
+   "F_06043": {
+    "zh": "其三：舍己"
+   },
+   "F_06045": {
+    "zh": "其五：末路"
+   },
+   "F_03012": {
+    "zh": "其二：外壳"
+   },
+   "F_03004": {
+    "zh": "其三：谁会在意？"
+   },
+   "F_03005": {
+    "zh": "其四：遥遥无期"
+   },
+   "F_03002": {
+    "zh": "其一：毒药还是解药？"
+   },
+   "F_04013": {
+    "zh": "其三：求生？求死？"
+   },
+   "F_03001": {
+    "zh": "其二：自己的决定"
+   },
+   "FS_18003": {
+    "zh": "其二：天外之物"
+   },
+   "F_18033": {
+    "zh": "其三：归于覆没"
+   },
+   "F_18032": {
+    "zh": "其二：无上力量"
+   },
+   "FS_18001": {
+    "zh": "其一：玄家后人"
+   },
+   "FS_18004": {
+    "zh": "其三：“龙”与“浊”"
+   },
+   "F_18021": {
+    "zh": "其一：危机"
+   },
+   "F_18024": {
+    "zh": "其四：中计"
+   },
+   "F_18025": {
+    "zh": "其五：狂乱"
+   },
+   "F_18023": {
+    "zh": "其三：深入"
+   },
+   "F_18022": {
+    "zh": "其二：追凶"
+   },
+   "F_18031": {
+    "zh": "其一：开启之日"
+   }
+  }
+ },
+ "collect": {
+  "bells": [
+   {
+    "id": "Bell_NLES_017",
+    "map": "XiGu",
+    "zh": "血肉花田"
+   },
+   {
+    "id": "Bell_NLES_006",
+    "map": "XiGu",
+    "zh": "远眺龙柱处"
+   },
+   {
+    "id": "Bell_NLES_001",
+    "map": "XiGu",
+    "zh": "开端之地"
+   },
+   {
+    "id": "Bell_NLES_023",
+    "map": "XiGu",
+    "zh": "斧老大斩落处"
+   },
+   {
+    "id": "Bell_NLES_014",
+    "map": "XiGu",
+    "zh": "圣母像裂缝"
+   },
+   {
+    "id": "Bell_NLES_002",
+    "map": "XiGu",
+    "zh": "锈刃凉亭"
+   },
+   {
+    "id": "Bell_NLES_004",
+    "map": "XiGu",
+    "zh": "溪谷平原入口"
+   },
+   {
+    "id": "Bell_NLES_012",
+    "map": "XiGu",
+    "zh": "溪谷杀气塔顶"
+   },
+   {
+    "id": "Bell_NLES_020",
+    "map": "XiGu",
+    "zh": "驿站前小院"
+   },
+   {
+    "id": "Bell_NLES_005",
+    "map": "XiGu",
+    "zh": "溪谷杀气塔一层"
+   },
+   {
+    "id": "Bell_NLES_019",
+    "map": "XiGu",
+    "zh": "恶弓手营地"
+   },
+   {
+    "id": "Bell_NLES_009",
+    "map": "XiGu"
+   },
+   {
+    "id": "Bell_NLES_015",
+    "map": "XiGu",
+    "zh": "残偶谷底"
+   },
+   {
+    "id": "Bell_NLES_016",
+    "map": "XiGu",
+    "zh": "溪谷杀气塔底"
+   },
+   {
+    "id": "Bell_NLES_003",
+    "map": "XiGu",
+    "zh": "驿站"
+   },
+   {
+    "id": "Bell_NLES_018",
+    "map": "XiGu",
+    "zh": "瀑布吊桥"
+   },
+   {
+    "id": "Bell_NLES_022",
+    "map": "XiGu",
+    "zh": "初见玉儿处"
+   },
+   {
+    "id": "Bell_NLES_007",
+    "map": "XiGu",
+    "zh": "大瀑布"
+   },
+   {
+    "id": "Bell_NLES_011",
+    "map": "XiGu",
+    "zh": "斧老大关押处"
+   },
+   {
+    "id": "Bell_NLES_010",
+    "map": "XiGu",
+    "zh": "圣母像山洞"
+   },
+   {
+    "id": "Bell_NLES_013",
+    "map": "XiGu",
+    "zh": "红丝线障壁"
+   },
+   {
+    "id": "Bell_NLES_021",
+    "map": "XiGu",
+    "zh": "红房子"
+   },
+   {
+    "id": "Bell_QingDaoFu",
+    "map": "XiGu",
+    "zh": "清道夫豢养处"
+   },
+   {
+    "id": "Bell_LZSJ_005",
+    "map": "FuJiZhiLin",
+    "zh": "飞贼营地"
+   },
+   {
+    "id": "Bell_LZSJ_001",
+    "map": "FuJiZhiLin",
+    "zh": "血色森林"
+   },
+   {
+    "id": "Bell_LZSJ_015",
+    "map": "FuJiZhiLin",
+    "zh": "湖岸拱桥"
+   },
+   {
+    "id": "Bell_LZSJ_004",
+    "map": "FuJiZhiLin",
+    "zh": "亡命徒陷阱"
+   },
+   {
+    "id": "Bell_LZSJ_013",
+    "map": "FuJiZhiLin",
+    "zh": "挂笼小道"
+   },
+   {
+    "id": "Bell_LZSJ_008",
+    "map": "FuJiZhiLin",
+    "zh": "迷雾消散处"
+   },
+   {
+    "id": "Bell_LZSJ_002",
+    "map": "FuJiZhiLin",
+    "zh": "荒废官道"
+   },
+   {
+    "id": "Bell_LZSJ_010",
+    "map": "FuJiZhiLin",
+    "zh": "丝线缠绕的巨树"
+   },
+   {
+    "id": "Bell_LZSJ_016",
+    "map": "FuJiZhiLin",
+    "zh": "赤蛇屋"
+   },
+   {
+    "id": "Bell_LZSJ_017",
+    "map": "FuJiZhiLin",
+    "zh": "血色森林杀气塔大门"
+   },
+   {
+    "id": "Bell_LZSJ_018",
+    "map": "FuJiZhiLin",
+    "zh": "血色森林杀气塔底"
+   },
+   {
+    "id": "Bell_LZSJ_009",
+    "map": "FuJiZhiLin",
+    "zh": "镜林深处"
+   },
+   {
+    "id": "Bell_LZSJ_003",
+    "map": "FuJiZhiLin",
+    "zh": "远眺庞镇之桥"
+   },
+   {
+    "id": "Bell_LZSJ_006",
+    "map": "FuJiZhiLin",
+    "zh": "人偶思乡之崖"
+   },
+   {
+    "id": "Bell_LZSJ_007",
+    "map": "FuJiZhiLin",
+    "zh": "镜林入口"
+   },
+   {
+    "id": "Bell_LZSJ_019",
+    "map": "FuJiZhiLin",
+    "zh": "血色森林杀气塔六层"
+   },
+   {
+    "id": "Bell_FJZL_GP_002",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "Bell_LZSJ_021",
+    "map": "FuJiZhiLin",
+    "zh": "遗冢地"
+   },
+   {
+    "id": "Bell_LZSJ_020",
+    "map": "FuJiZhiLin",
+    "zh": "悬崖山舍"
+   },
+   {
+    "id": "Bell_DDSD_002",
+    "map": "DengDingShanDao",
+    "zh": "铁杀营地"
+   },
+   {
+    "id": "Bell_DDSD_007",
+    "map": "DengDingShanDao",
+    "zh": "圣母娘娘宗祠"
+   },
+   {
+    "id": "Bell_DDSD_005",
+    "map": "DengDingShanDao",
+    "zh": "横刀平台"
+   },
+   {
+    "id": "Bell_DDSD_003",
+    "map": "DengDingShanDao",
+    "zh": "囚笼洞口"
+   },
+   {
+    "id": "Bell_DDSD_006",
+    "map": "DengDingShanDao",
+    "zh": "宗祠外山门"
+   },
+   {
+    "id": "Bell_DDSD_001",
+    "map": "DengDingShanDao",
+    "zh": "祭拜圣母之路"
+   },
+   {
+    "id": "Bell_DDSD_004",
+    "map": "DengDingShanDao",
+    "zh": "囚笼道"
+   },
+   {
+    "id": "Bell_DDSD_008",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "Bell_SZ_026",
+    "map": "PangZhen",
+    "zh": "秘密卸货处"
+   },
+   {
+    "id": "Bell_SZ_004",
+    "map": "PangZhen",
+    "zh": "幻鬼酒馆"
+   },
+   {
+    "id": "Bell_SZ_016",
+    "map": "PangZhen",
+    "zh": "黄家宅邸前路口"
+   },
+   {
+    "id": "Bell_XM_015",
+    "map": "PangZhen",
+    "zh": "戏梦山庄正门"
+   },
+   {
+    "id": "Bell_SZ_001",
+    "map": "PangZhen",
+    "zh": "废弃酒窖"
+   },
+   {
+    "id": "Bell_SZ_015",
+    "map": "PangZhen",
+    "zh": "镇南水塘"
+   },
+   {
+    "id": "Bell_SZ_003",
+    "map": "PangZhen",
+    "zh": "市集"
+   },
+   {
+    "id": "Bell_SZ_019",
+    "map": "PangZhen",
+    "zh": "景炀轩"
+   },
+   {
+    "id": "Bell_SZ_017",
+    "map": "PangZhen",
+    "zh": "八卦阁前路口"
+   },
+   {
+    "id": "Bell_SZ_002",
+    "map": "PangZhen",
+    "zh": "南门廊桥"
+   },
+   {
+    "id": "Bell_SZ_018",
+    "map": "PangZhen",
+    "zh": "正道临时居所"
+   },
+   {
+    "id": "Bell_SZ_013",
+    "map": "PangZhen",
+    "zh": "庞镇船坞"
+   },
+   {
+    "id": "Bell_SZ_032",
+    "map": "PangZhen",
+    "zh": "码头货栈"
+   },
+   {
+    "id": "Bell_LYZ_013",
+    "map": "MeiGuHu",
+    "zh": "禁忌之径"
+   },
+   {
+    "id": "Bell_LYZ_014",
+    "map": "MeiGuHu",
+    "zh": "白影陨落之处"
+   },
+   {
+    "id": "Bell_SZ_029",
+    "map": "MeiGuHu",
+    "zh": "庞镇杀气塔顶"
+   },
+   {
+    "id": "Bell_LYZ_011",
+    "map": "MeiGuHu",
+    "zh": "护法四像镜"
+   },
+   {
+    "id": "Bell_SZ_020",
+    "map": "MeiGuHu",
+    "zh": "庞镇杀气塔上部一层"
+   },
+   {
+    "id": "Bell_LYZ_010",
+    "map": "MeiGuHu",
+    "zh": "冰湖船坞"
+   },
+   {
+    "id": "Bell_SZ_028",
+    "map": "MeiGuHu",
+    "zh": "庞镇杀气塔下部外侧"
+   },
+   {
+    "id": "Bell_MGH_004",
+    "map": "MeiGuHu",
+    "zh": "梅谷乐坊船坞"
+   },
+   {
+    "id": "Bell_MGH_008",
+    "map": "MeiGuHu",
+    "zh": "陆家村浅滩船坞"
+   },
+   {
+    "id": "Bell_MGH_001",
+    "map": "MeiGuHu",
+    "zh": "泣声传来的雾门"
+   },
+   {
+    "id": "Bell_MGH_003",
+    "map": "MeiGuHu",
+    "zh": "独眼之岛船坞"
+   },
+   {
+    "id": "Bell_SZ_030",
+    "map": "MeiGuHu",
+    "zh": "庞镇杀气塔炉内"
+   },
+   {
+    "id": "Bell_SZ_022",
+    "map": "MeiGuHu",
+    "zh": "庞镇杀气塔底部船坞"
+   },
+   {
+    "id": "Bell_MGH_007",
+    "map": "MeiGuHu",
+    "zh": "水行帮船坞"
+   },
+   {
+    "id": "Bell_MGXL_XiaoZhang_004",
+    "map": "MeiGuHu",
+    "zh": "梅谷村小张藏身处"
+   },
+   {
+    "id": "Bell_MGH_012",
+    "map": "MeiGuHu",
+    "zh": "梅谷村东岛船坞"
+   },
+   {
+    "id": "Bell_SZ_027",
+    "map": "MeiGuHu",
+    "zh": "庞镇杀气塔下部通道"
+   },
+   {
+    "id": "Bell_MGH_014",
+    "map": "MeiGuHu",
+    "zh": "梅谷村西岛船坞"
+   },
+   {
+    "id": "Bell_MGH_005",
+    "map": "MeiGuHu",
+    "zh": "湖中榕树船坞"
+   },
+   {
+    "id": "Bell_MGH_011",
+    "map": "MeiGuHu",
+    "zh": "白蛇屋"
+   },
+   {
+    "id": "Bell_MGH_013",
+    "map": "MeiGuHu",
+    "zh": "白蛇屋船坞"
+   },
+   {
+    "id": "Bell_MGH_DP_004",
+    "map": "MeiGuHu",
+    "zh": "湖中龙柱船坞"
+   },
+   {
+    "id": "Bell_DH_006",
+    "map": "DuanHunYa",
+    "zh": "寒崖冰窟"
+   },
+   {
+    "id": "Bell_DH_007",
+    "map": "DuanHunYa",
+    "zh": "大梦倾颓处"
+   },
+   {
+    "id": "Bell_DH_002",
+    "map": "DuanHunYa",
+    "zh": "最后的正道营地"
+   },
+   {
+    "id": "Bell_LYZ_008",
+    "map": "DuanHunYa",
+    "zh": "山神庙"
+   },
+   {
+    "id": "Bell_DH_004",
+    "map": "DuanHunYa",
+    "zh": "断魂崖"
+   },
+   {
+    "id": "Bell_DH_001",
+    "map": "DuanHunYa",
+    "zh": "银白之路"
+   },
+   {
+    "id": "Bell_DH_003",
+    "map": "DuanHunYa",
+    "zh": "巨物降服之地"
+   },
+   {
+    "id": "Bell_DH_010",
+    "map": "DuanHunYa",
+    "zh": "巨物盘踞处"
+   },
+   {
+    "id": "Bell_XM_001",
+    "map": "XiMeng",
+    "zh": "山庄后门"
+   },
+   {
+    "id": "Bell_XM_006",
+    "map": "XiMeng",
+    "zh": "心池水径"
+   },
+   {
+    "id": "Bell_XM_018",
+    "map": "XiMeng"
+   },
+   {
+    "id": "Bell_XM_016",
+    "map": "XiMeng"
+   },
+   {
+    "id": "Bell_XM_019",
+    "map": "XiMeng",
+    "zh": "傩面祭台"
+   },
+   {
+    "id": "Bell_XM_012",
+    "map": "XiMeng",
+    "zh": "演武场"
+   },
+   {
+    "id": "Bell_XM_011",
+    "map": "XiMeng",
+    "zh": "戏园"
+   },
+   {
+    "id": "Bell_XM_DP_005",
+    "map": "XiMeng",
+    "zh": "戏梦山庄龙柱"
+   },
+   {
+    "id": "Bell_XM_010",
+    "map": "XiMeng",
+    "zh": "后山"
+   },
+   {
+    "id": "Bell_XM_003",
+    "map": "XiMeng",
+    "zh": "灵堂"
+   },
+   {
+    "id": "Bell_XM_013",
+    "map": "XiMeng",
+    "zh": "连廊"
+   },
+   {
+    "id": "Bell_XM_004",
+    "map": "XiMeng",
+    "zh": "冷荼书房"
+   },
+   {
+    "id": "Bell_XM_017",
+    "map": "XiMeng"
+   },
+   {
+    "id": "Bell_XM_007",
+    "map": "XiMeng",
+    "zh": "圣躯心池"
+   },
+   {
+    "id": "Bell_XM_XiaoZhang_005",
+    "map": "XiMeng",
+    "zh": "戏梦山庄小张藏身处"
+   },
+   {
+    "id": "Bell_SZ_021",
+    "map": "HouJie",
+    "zh": "尊主封印地"
+   },
+   {
+    "id": "Bell_SZ_006",
+    "map": "HouJie",
+    "zh": "后街乘凉处"
+   },
+   {
+    "id": "Bell_SZ_014",
+    "map": "HouJie",
+    "zh": "后山凉亭"
+   },
+   {
+    "id": "Bell_SZ_007",
+    "map": "HouJie",
+    "zh": "戏声缥缈的水塘"
+   },
+   {
+    "id": "Bell_SZ_005",
+    "map": "HouJie",
+    "zh": "后街牌坊"
+   },
+   {
+    "id": "Bell_SZ_010",
+    "map": "HouJie",
+    "zh": "青蛇屋"
+   },
+   {
+    "id": "Bell_SZ_025",
+    "map": "HouJie",
+    "zh": "舞狮馆深处"
+   },
+   {
+    "id": "Bell_SZ_011",
+    "map": "HouJie",
+    "zh": "舞狮馆大门"
+   },
+   {
+    "id": "Bell_SZ_008",
+    "map": "HouJie",
+    "zh": "贫民窟"
+   },
+   {
+    "id": "Bell_SZ_023",
+    "map": "HouJie",
+    "zh": "祠堂广场"
+   },
+   {
+    "id": "Bell_SZ_024",
+    "map": "HouJie",
+    "zh": "老根头家"
+   },
+   {
+    "id": "Bell_SZ_009",
+    "map": "HouJie",
+    "zh": "三船殉难井底"
+   },
+   {
+    "id": "Bell_PZ_XiaoZhang_003",
+    "map": "HouJie",
+    "zh": "庞镇小张藏身处"
+   },
+   {
+    "id": "Bell_SZ_031",
+    "map": "HouJie",
+    "zh": "窄巷民居二楼"
+   },
+   {
+    "id": "Bell_LZSJ_012",
+    "map": "LuJiaCun",
+    "zh": "梦醒之地"
+   },
+   {
+    "id": "Bell_SXC_01_06",
+    "map": "LuJiaCun",
+    "zh": "圣母雕像场"
+   },
+   {
+    "id": "Bell_SXC_02_03",
+    "map": "LuJiaCun",
+    "zh": "人偶试验场"
+   },
+   {
+    "id": "Bell_SXC_01_03",
+    "map": "LuJiaCun",
+    "zh": "残偶弃置坑口"
+   },
+   {
+    "id": "Bell_SXC_01_08",
+    "map": "LuJiaCun",
+    "zh": "老根头藏身处"
+   },
+   {
+    "id": "Bell_LJC_XiaoZhang_002",
+    "map": "LuJiaCun",
+    "zh": "陆家村小张藏身处"
+   },
+   {
+    "id": "Bell_SXC_01_01",
+    "map": "LuJiaCun",
+    "zh": "三人偶水井"
+   },
+   {
+    "id": "Bell_LZSJ_011",
+    "map": "LuJiaCun",
+    "zh": "岔路口"
+   },
+   {
+    "id": "Bell_SXC_02_04",
+    "map": "LuJiaCun",
+    "zh": "雕像场前"
+   },
+   {
+    "id": "Bell_SXC_02_02",
+    "map": "LuJiaCun",
+    "zh": "通向庞镇的密道"
+   },
+   {
+    "id": "Bell_SXC_01_04",
+    "map": "LuJiaCun",
+    "zh": "残偶弃置坑底"
+   },
+   {
+    "id": "Bell_YXZR_018",
+    "map": "LuJiaCun",
+    "zh": "正道大营外门"
+   },
+   {
+    "id": "Bell_SXC_01_11",
+    "map": "LuJiaCun",
+    "zh": "大廊桥"
+   },
+   {
+    "id": "Bell_SXC_02_01",
+    "map": "LuJiaCun",
+    "zh": "飞贼密道入口"
+   },
+   {
+    "id": "Bell_SXC_01_13",
+    "map": "LuJiaCun",
+    "zh": "幸存者小院"
+   },
+   {
+    "id": "Bell_SXC_01_14",
+    "map": "LuJiaCun",
+    "zh": "幽蓝萤火之庙"
+   },
+   {
+    "id": "Bell_SXC_01_02",
+    "map": "LuJiaCun",
+    "zh": "黑蛇屋"
+   },
+   {
+    "id": "Bell_SXC_01_07",
+    "map": "LuJiaCun",
+    "zh": "兰公子藏身处"
+   },
+   {
+    "id": "Bell_SXC_01_12",
+    "map": "LuJiaCun",
+    "zh": "飞贼藏宝地窖"
+   },
+   {
+    "id": "Bell_SXC_01_17",
+    "map": "LuJiaCun",
+    "zh": "水井之下"
+   },
+   {
+    "id": "Bell_SXC_01_09",
+    "map": "LuJiaCun",
+    "zh": "机关巨怪残骸"
+   },
+   {
+    "id": "Bell_SXC_01_10",
+    "map": "LuJiaCun",
+    "zh": "梯田"
+   },
+   {
+    "id": "Bell_YXZR_006",
+    "map": "ZhengDaoDaYing",
+    "zh": "高塔后方出口"
+   },
+   {
+    "id": "Bell_YXZR_005",
+    "map": "ZhengDaoDaYing",
+    "zh": "大营正门"
+   },
+   {
+    "id": "Bell_YXZR_013",
+    "map": "ZhengDaoDaYing",
+    "zh": "栈道眺望台"
+   },
+   {
+    "id": "Bell_YXZR_003",
+    "map": "ZhengDaoDaYing",
+    "zh": "乱葬岗"
+   },
+   {
+    "id": "Bell_YXZR_002",
+    "map": "ZhengDaoDaYing",
+    "zh": "栈道入口"
+   },
+   {
+    "id": "Bell_YXZR_001",
+    "map": "ZhengDaoDaYing",
+    "zh": "夕阳小径"
+   },
+   {
+    "id": "Bell_YXZR_010",
+    "map": "ZhengDaoDaYing",
+    "zh": "白山派的覆灭之路"
+   },
+   {
+    "id": "Bell_YXZR_008",
+    "map": "ZhengDaoDaYing",
+    "zh": "校场"
+   },
+   {
+    "id": "Bell_YXZR_019",
+    "map": "ZhengDaoDaYing",
+    "zh": "幽禁之地"
+   },
+   {
+    "id": "Bell_YXZR_017",
+    "map": "ZhengDaoDaYing",
+    "zh": "校场深处"
+   },
+   {
+    "id": "Bell_YXZR_011",
+    "map": "ZhengDaoDaYing",
+    "zh": "鸽舍"
+   },
+   {
+    "id": "Bell_YXZR_007",
+    "map": "ZhengDaoDaYing",
+    "zh": "大营瀑布后方"
+   },
+   {
+    "id": "Bell_YXZR_016",
+    "map": "ZhengDaoDaYing",
+    "zh": "箭塔之下"
+   },
+   {
+    "id": "Bell_YXZR_009",
+    "map": "ZhengDaoDaYing",
+    "zh": "通往校场的路"
+   },
+   {
+    "id": "Bell_YXZR_015",
+    "map": "ZhengDaoDaYing",
+    "zh": "战场遗迹"
+   },
+   {
+    "id": "Bell_YXZR_004",
+    "map": "ZhengDaoDaYing",
+    "zh": "墨玑子衣冠冢"
+   },
+   {
+    "id": "Bell_YXZR_012",
+    "map": "ZhengDaoDaYing",
+    "zh": "三高塔"
+   }
+  ],
+  "weapons": [
+   {
+    "id": "GuiTouBlade",
+    "map": "XiGu"
+   },
+   {
+    "id": "IronBlade",
+    "map": "XiGu"
+   },
+   {
+    "id": "Long",
+    "map": "XiGu"
+   },
+   {
+    "id": "Double",
+    "map": "XiGu"
+   },
+   {
+    "id": "ChiZheCanJian",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "ZhanMaBlade",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "CiGuHunDun",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "SnakeDual",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "JadeDualChakram",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "HorizontalBlade",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "DualHook",
+    "map": "PangZhen"
+   },
+   {
+    "id": "PoJun",
+    "map": "PangZhen"
+   },
+   {
+    "id": "TianShaShuangYue",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "BaiYing",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "FangHuaXieShan",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "Jigsaw",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "ZiMingJian",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "RenOuYanYueDao",
+    "map": "XiMeng"
+   },
+   {
+    "id": "YuuBlade",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "LuanYing",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "RenOuQingTongJian",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "SlitheringSword",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "BaiShanShuangJian",
+    "map": "ZhengDaoDaYing"
+   }
+  ],
+  "shaqi": [
+   {
+    "id": "ShachiHook",
+    "map": "XiGu"
+   },
+   {
+    "id": "BrutalAxe",
+    "map": "XiGu"
+   },
+   {
+    "id": "UnnamedBow",
+    "map": "XiGu"
+   },
+   {
+    "id": "MiaoShouFeiDao",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "TieGongZhuQuanTao",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "Mojian",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "XueDiZi",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "XuKongHuaShan",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "HuoLiuXing",
+    "map": "PangZhen"
+   },
+   {
+    "id": "LionHead",
+    "map": "PangZhen"
+   },
+   {
+    "id": "NiTouChe",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "DuYanGong",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "YouLongCha",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "TigerCannon",
+    "map": "XiMeng"
+   },
+   {
+    "id": "ThunderSpear",
+    "map": "HouJie"
+   },
+   {
+    "id": "YouLongTou",
+    "map": "HouJie"
+   },
+   {
+    "id": "HuangJinHuoChong",
+    "map": "HouJie"
+   },
+   {
+    "id": "TanLang",
+    "map": "HouJie"
+   },
+   {
+    "id": "KuYeSiZhuChuan",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "CuiXinPiPa",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "CaoOuSiXian",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "ZhuoBiDun",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "JinGua",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "JianKeZhaoJiLing",
+    "map": "ZhengDaoDaYing"
+   }
+  ],
+  "accessories": [
+   {
+    "id": "AC_ResistNonBreak",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_Drink",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_Attack",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_Deflect",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_ActHit",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_PerfectFrame",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_BreakAttack",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_HeavyAttackCost",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_HealthResistance",
+    "map": "XiGu"
+   },
+   {
+    "id": "AC_Stealth",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_Tang",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_BreakDrink",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_HeavyAttackShachi",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_ResistPoison",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_BreakShield",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_Stance",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_Chaos",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_Rider",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_ResistIce",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_Shachi",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "AC_BigHit",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "AC_MartialWeapon",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "AC_LowHealth",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "AC_ShachiAttack",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "AC_UltimateBreak",
+    "map": "PangZhen"
+   },
+   {
+    "id": "AC_Combo",
+    "map": "PangZhen"
+   },
+   {
+    "id": "AC_DrinkCost",
+    "map": "PangZhen"
+   },
+   {
+    "id": "AC_ShachiWeapon",
+    "map": "PangZhen"
+   },
+   {
+    "id": "AC_AnimMovement",
+    "map": "PangZhen"
+   },
+   {
+    "id": "AC_ShachiRegen",
+    "map": "PangZhen"
+   },
+   {
+    "id": "AC_ResistFire",
+    "map": "PangZhen"
+   },
+   {
+    "id": "AC_ShachiCool",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "AC_TimerEndure",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "AC_Execution",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "AC_Loot",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "AC_Ranged",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "AC_Poison",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "AC_EvadePhantom",
+    "map": "XiMeng"
+   },
+   {
+    "id": "AC_MagicWeapon",
+    "map": "XiMeng"
+   },
+   {
+    "id": "AC_Electrified",
+    "map": "XiMeng"
+   },
+   {
+    "id": "AC_Elemental",
+    "map": "XiMeng"
+   },
+   {
+    "id": "AC_ExecutionSwitchCool",
+    "map": "XiMeng"
+   },
+   {
+    "id": "AC_RandomDrink",
+    "map": "HouJie"
+   },
+   {
+    "id": "AC_Bleed",
+    "map": "HouJie"
+   },
+   {
+    "id": "AC_Ignite",
+    "map": "HouJie"
+   },
+   {
+    "id": "AC_ResistThunder",
+    "map": "HouJie"
+   },
+   {
+    "id": "AC_RangedWeapon",
+    "map": "HouJie"
+   },
+   {
+    "id": "AC_ResistBleed",
+    "map": "HouJie"
+   },
+   {
+    "id": "AC_BreakRegen",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "AC_Control",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "AC_ResistRanged",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "AC_BreakRecover",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "AC_SpiritShadow",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "AC_PoisonRegen",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "AC_SummonDuration",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "AC_Health",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "AC_PowerWeapon",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "AC_LowShachi",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "AC_HeavyAttackDamage",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "AC_UltimateCharge",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "AC_Frost",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "AC_ElementRegen",
+    "map": "MeiGu_YiJi"
+   }
+  ],
+  "medicines": [
+   {
+    "id": "RongQi",
+    "map": "XiGu"
+   },
+   {
+    "id": "NingFengDan",
+    "map": "XiGu"
+   },
+   {
+    "id": "FeiJiu",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "KuYe",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "Medicine_AdditionalRecover",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "Medicine_ShachiAttack",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "Medicine_UltimateCharge",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "Medicine_Element",
+    "map": "XiMeng"
+   },
+   {
+    "id": "Medicine_Recover",
+    "map": "HouJie"
+   },
+   {
+    "id": "Medicine_Duration",
+    "map": "HouJie"
+   },
+   {
+    "id": "Medicine_ResistanceElement",
+    "map": "HouJie"
+   },
+   {
+    "id": "GuiShen",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "JinJiHeJi",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "Medicine_Attack",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "Medicine_Interrupt",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "Medicine_Ghost",
+    "map": "MeiGu_YiJi"
+   }
+  ],
+  "challenges": [
+   {
+    "kind": "龙柱",
+    "map": "XiGu",
+    "guids": [
+     "PBZ_Xigu_WP-BP_FlowInteractActor_DragonPillar_C_UAID_E89C25A75434048702_1179494639_A7083A784313E645C807068230065CE3",
+     "PBZ_Xigu_WP-BP_FlowInteractActor_DragonPillar_C_UAID_E89C25A75434048702_1179494639_D2989C7143236BDD30C514865851B74C"
+    ]
+   },
+   {
+    "kind": "榕树之心",
+    "map": "FuJiZhiLin",
+    "guids": [
+     "PBZ_Fujizhilin_WP-BP_FlowInteractActor_VisageTreeA_C_UAID_3497F631E475B4AC02_1903872216_4E4D19D1400142CC16DDE6A1624E214C"
+    ]
+   },
+   {
+    "kind": "龙柱",
+    "map": "FuJiZhiLin",
+    "guids": [
+     "PBZ_Fujizhilin_WP-BP_FlowInteractActor_DragonPillar_C_UAID_E89C25A75434088702_1513232144_4D0E96F541AA005F8D430BAA11A32091",
+     "PBZ_Fujizhilin_WP-BP_FlowInteractActor_DragonPillar_C_UAID_E89C25A75434088702_1513232144_49E2696D4FA6B117C3BF37BD9F6E2113"
+    ]
+   },
+   {
+    "kind": "榕树之心",
+    "map": "DengDingShanDao",
+    "guids": [
+     "PBZ_DengDingShanDao_WP-StaticMeshActor_UAID_74563CC57EE2683A02_1443109179_6043E3634B9D6D27BFADCC998C53A16A"
+    ]
+   },
+   {
+    "kind": "榕树之心",
+    "map": "MeiGuHu",
+    "guids": [
+     "PBZ_Pangzhen_WP-BP_FlowInteractActor_VisageTreeA_C_UAID_E89C25A750C7AFCB02_1669554159_97A8C5944AAB5F3E59FE6797FACEEF9B"
+    ]
+   },
+   {
+    "kind": "龙柱",
+    "map": "MeiGuHu",
+    "guids": [
+     "PBZ_Pangzhen_WP-BP_FlowInteractActor_DragonPillar_C_UAID_E89C25A75434208702_2095532168_D6BADC194DC31BC4391527920406CDF6",
+     "PBZ_Pangzhen_WP-BP_FlowInteractActor_DragonPillar_C_UAID_E89C25A75434208702_2095532168_70CB2D4E4EB74DC15A38A4A4EA1BCDD1"
+    ]
+   },
+   {
+    "kind": "稻草人",
+    "map": "MeiGuHu",
+    "guids": [
+     "PBZ_Pangzhen_WP-BP_FlowInteractActor_Male_ScareCrow1_C_UAID_E89C25A750C7F6CB02_1369995369_3D67C31243A8580BBDE4978E4F42AAB6"
+    ]
+   },
+   {
+    "kind": "龙柱",
+    "map": "XiMeng",
+    "guids": [
+     "PBZ_Ximeng_WP-BP_FlowInteractActor_DragonPillar_C_UAID_60CF848A91CA9B9E02_1410757962_C7EF952D4892F8117FABB0BF66E77DE0",
+     "PBZ_Ximeng_WP-BP_FlowInteractActor_DragonPillar_C_UAID_60CF848A91CA9B9E02_1410757962_8E18730141395E6B8386F7AD0DD3D275"
+    ]
+   },
+   {
+    "kind": "榕树之心",
+    "map": "HouJie",
+    "guids": [
+     "PBZ_Houjie_WP-StaticMeshActor_UAID_E89C25A7512023B302_1167014368_0BC885C844F31670A925F2909DB9D94C"
+    ]
+   },
+   {
+    "kind": "稻草人",
+    "map": "HouJie",
+    "guids": [
+     "PBZ_Houjie_WP-BP_FlowInteractActor_Female_ScareCrow2_C_UAID_74563CC58290640703_1520151843_C16985E94E84E41436D120877B42941F"
+    ]
+   },
+   {
+    "kind": "稻草人",
+    "map": "LuJiaCun",
+    "guids": [
+     "PBZ_Zhengdaodaying_WP-BP_FlowInteractActor_Female_ScareCrow1_C_UAID_74563C6BC2BDB9AA02_1285495577_2C1E2F444EFABBE448C0BD9ABF576663"
+    ]
+   },
+   {
+    "kind": "榕树之心",
+    "map": "ZhengDaoDaYing",
+    "guids": [
+     "PBZ_Zhengdaodaying_WP-StaticMeshActor_UAID_E89C25A75120FF6102_1816631886_B23DC78F4B64C6454A02519B6762D24C"
+    ]
+   },
+   {
+    "kind": "龙柱",
+    "map": "MeiGu_YiJi",
+    "guids": [
+     "PBZ_Huanshuyiji2_WP-BP_FlowInteractActor_DragonPillar_Snow_C_UAID_E89C25A751209DCB02_1794778009_E8647C5641C19DB7725C408BDCBBDD92",
+     "PBZ_Huanshuyiji2_WP-BP_FlowInteractActor_DragonPillar_Snow_C_UAID_E89C25A751209DCB02_1794778009_AD88ABB449CFE58E3512EE9B00850909"
+    ]
+   }
+  ],
+  "hupo": [
+   {
+    "map": "XiGu",
+    "mobDomain": "BP_MobDomain_C_UAID_60CF8480990928D202_1483805360+MobGroupScript_AddItemAfterCombat_C_1"
+   },
+   {
+    "map": "XiGu",
+    "mobDomain": "BP_MobDomain_C_UAID_BCFCE7058A8B5FA302_1231594402+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "XiGu",
+    "guids": [
+     "PBZ_Xigu_WP-BP_FlowActor_C_UAID_E89C25A754343DBB02_1631969225_C20AB50F4C05D129EE524FBF389F8F0A"
+    ]
+   },
+   {
+    "map": "XiGu",
+    "saveGuid": "PBZ_Xigu_WP-BP_Chest_C_UAID_60CF8480990963A302_1103301003"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_00FF6172C59CBC4502_2031344725"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Rubbish_C_UAID_74563CC57EE2F73B02_1325229398"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_74563CC57EE2F73B02_1318471958"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_60CF848217CA78D602_1259667620"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_74563CC57EE2F73B02_1335494134"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_60CF848217CA78D602_1172917619"
+   },
+   {
+    "map": "DengDingShanDao",
+    "guids": [
+     "PBZ_DengDingShanDao_WP-BP_NPCSpawner_C_UAID_BCFCE707895E70E102_1595521842_9D1C9B6143A4D8A39C538F83860C5388",
+     "PBZ_DengDingShanDao_WP-BP_NPCSpawner_C_UAID_BCFCE707895E70E102_1595521842_12EE60784F47DF7A321F38A1528FFAF6"
+    ]
+   },
+   {
+    "map": "DengDingShanDao",
+    "guids": [
+     "PBZ_DengDingShanDao_WP-BP_FogDoor_C_UAID_74563CC57EE2514C02_1635131168_5FD3405A48224AD2DF4AECAF3CB99904"
+    ]
+   },
+   {
+    "map": "DengDingShanDao",
+    "saveGuid": "PBZ_DengDingShanDao_WP-BP_Rubbish_C_UAID_74563CC57EE2693A02_1910962817"
+   },
+   {
+    "map": "DengDingShanDao",
+    "saveGuid": "PBZ_DengDingShanDao_WP-BP_Chest_C_UAID_E89C25A75120C2B302_2027322127"
+   },
+   {
+    "map": "PangZhen",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Rubbish_C_UAID_60CF848217CA117D02_1505139631"
+   },
+   {
+    "map": "PangZhen",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Rubbish_C_UAID_60CF848217CA65B302_1332726331"
+   },
+   {
+    "map": "PangZhen",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Rubbish_C_UAID_60CF848217CA117D02_1505190670"
+   },
+   {
+    "map": "PangZhen",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Rubbish_C_UAID_60CF848217CA117D02_1505130627"
+   },
+   {
+    "map": "MeiGuHu",
+    "mobDomain": "BP_MobDomain_C_UAID_BCFCE7078B5A12B302_2102061952+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "MeiGuHu",
+    "mobDomain": "PBZ_MobDomain_C_UAID_E89C25A750C7F8D502_1989729101+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "MeiGuHu",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Chest_C_UAID_E89C25A750C75CE602_1277570673"
+   },
+   {
+    "map": "MeiGuHu",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Chest_C_UAID_E89C25A750C7AFE502_1373329154"
+   },
+   {
+    "map": "XiMeng",
+    "saveGuid": "PBZ_Ximeng_WP-BP_Chest_C_UAID_74563C6BC2BD1B0003_1192641920"
+   },
+   {
+    "map": "XiMeng",
+    "saveGuid": "PBZ_Ximeng_WP-BP_Chest_C_UAID_74563C6BC2BD190003_1373911563"
+   },
+   {
+    "map": "XiMeng",
+    "saveGuid": "PBZ_Ximeng_WP-BP_Chest_C_UAID_74563C6BC2BD1A0003_2017367741"
+   },
+   {
+    "map": "XiMeng",
+    "saveGuid": "PBZ_Ximeng_WP-BP_Chest_C_UAID_74563C6BC2BD1A0003_2113456742"
+   },
+   {
+    "map": "HouJie",
+    "saveGuid": "PBZ_Houjie_WP-BP_Chest_C_UAID_60CF8480990904D602_2027519269"
+   },
+   {
+    "map": "HouJie",
+    "saveGuid": "PBZ_Houjie_WP-BP_Rubbish_C_UAID_60CF848099091EB302_1621967958"
+   },
+   {
+    "map": "HouJie",
+    "saveGuid": "PBZ_Houjie_WP-BP_Chest_C_UAID_60CF8480990904D602_1147173263"
+   },
+   {
+    "map": "HouJie",
+    "saveGuid": "PBZ_Houjie_WP-BP_Rubbish_C_UAID_E89C25A7512647AF02_1747114467"
+   },
+   {
+    "map": "LuJiaCun",
+    "guids": [
+     "PBZ_Zhengdaodaying_WP-BP_NPCSpawner_C_UAID_60CF84DCBBBEC5AE02_1705148581_29CD5CDD40D8ADD295FB5B95BF3F2534"
+    ]
+   },
+   {
+    "map": "LuJiaCun",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Chest_C_UAID_74563C6BC2BD4DF202_2136491929"
+   },
+   {
+    "map": "LuJiaCun",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Chest_C_UAID_74563C6BC2BDA9F102_2059426998"
+   },
+   {
+    "map": "LuJiaCun",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Chest_C_UAID_74563C6BC2BD4DF202_1816511928"
+   },
+   {
+    "map": "ZhengDaoDaYing",
+    "mobDomain": "BP_MobDomain_C_UAID_E89C25A75120FD6102_1396426280+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "ZhengDaoDaYing",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Rubbish_C_UAID_E89C25A751200D8D02_1919965085"
+   },
+   {
+    "map": "ZhengDaoDaYing",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Chest_C_UAID_E89C25A751208BC702_1317593899"
+   },
+   {
+    "map": "ZhengDaoDaYing",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Chest_C_UAID_E89C25A7512067B202_1895630278"
+   },
+   {
+    "map": "MeiGu_YiJi",
+    "mobDomain": "BP_MobDomain_C_UAID_E89C25A751200E6102_1535094269+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "MeiGu_YiJi",
+    "guids": [
+     "PBZ_Huanshuyiji2_WP-BP_FlowActor_C_UAID_BCFCE704F725A1FB02_2031806897_E49568914759CF927E30E3A72CBB89D9"
+    ]
+   }
+  ],
+  "heishi": [
+   {
+    "map": "XiGu",
+    "guids": [
+     "PBZ_Xigu_WP-BP_FlowActor_C_UAID_E89C25A7543426C302_1163327624_37CD855E45EEACCA628B3D8292AD5A9E",
+     "PBZ_Xigu_WP-BP_FlowActor_C_UAID_E89C25A7543426C302_1163327624_918589224260DF507A24DE91D51874D5"
+    ]
+   },
+   {
+    "map": "XiGu",
+    "mobDomain": "BP_MobDomain_C_UAID_BCFCE7078B5A3EA502_1141715531+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "XiGu",
+    "saveGuid": "PBZ_Xigu_WP-BP_Chest_C_UAID_60CF84809909370903_1957505052"
+   },
+   {
+    "map": "XiGu",
+    "saveGuid": "PBZ_Xigu_WP-BP_Rubbish_C_UAID_74563CC57EE2E73C02_1952197414"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Rubbish_C_UAID_74563CC57EE2F73B02_1333480627"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_60CF848217CA4ABC02_1154810433"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_74563CC57EE2F73B02_1314324532"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_74563CC57EE2F73B02_1325251446"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_60CF848217CA6FD902_1553450251"
+   },
+   {
+    "map": "FuJiZhiLin",
+    "saveGuid": "PBZ_Fujizhilin_WP-BP_Chest_C_UAID_BCFCE7058ACC9DCB02_1223218265"
+   },
+   {
+    "map": "DengDingShanDao",
+    "guids": [
+     "PBZ_DengDingShanDao_WP-BP_FlowActor_C_UAID_60CF848A668926D902_1219425526_49BE37E64540036091AE8FA2E9B636CC"
+    ]
+   },
+   {
+    "map": "DengDingShanDao",
+    "mobDomain": "BP_MobDomain_C_UAID_74563CC57EE2514C02_1635210245+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "DengDingShanDao",
+    "saveGuid": "PBZ_DengDingShanDao_WP-BP_Rubbish_C_UAID_74563CC57EE2693A02_1911035852"
+   },
+   {
+    "map": "DengDingShanDao",
+    "saveGuid": "PBZ_DengDingShanDao_WP-BP_Chest_C_UAID_E89C25A75120ADB302_1184534983"
+   },
+   {
+    "map": "PangZhen",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Rubbish_C_UAID_60CF848217CA117D02_1505134629"
+   },
+   {
+    "map": "PangZhen",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Rubbish_C_UAID_60CF848217CADD8D02_1170696784"
+   },
+   {
+    "map": "PangZhen",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Rubbish_C_UAID_60CF848217CA909302_1604663733"
+   },
+   {
+    "map": "PangZhen",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Rubbish_C_UAID_60CF848217CADA8D02_2105051639"
+   },
+   {
+    "map": "MeiGuHu",
+    "mobDomain": "BP_MobDomain_C_UAID_BCFCE7078B5A739C02_1947058523+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "MeiGuHu",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Chest_C_UAID_E89C25A750C7D4D802_1550696423"
+   },
+   {
+    "map": "MeiGuHu",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Chest_C_UAID_E89C25A750C7A6D602_1819463728"
+   },
+   {
+    "map": "MeiGuHu",
+    "saveGuid": "PBZ_Pangzhen_WP-BP_Chest_C_UAID_E89C25A750C753D602_2127498594"
+   },
+   {
+    "map": "XiMeng",
+    "saveGuid": "PBZ_Ximeng_WP-BP_Chest_C_UAID_74563C6BC2BD1B0003_1111035919"
+   },
+   {
+    "map": "XiMeng",
+    "saveGuid": "PBZ_Ximeng_WP-BP_Chest_C_UAID_74563C6BC2BDD7FF02_1160523931"
+   },
+   {
+    "map": "XiMeng",
+    "saveGuid": "PBZ_Ximeng_WP-BP_Rubbish_C_UAID_74563C6BC2BD160003_1756046033"
+   },
+   {
+    "map": "XiMeng",
+    "saveGuid": "PBZ_Ximeng_WP-BP_Chest_C_UAID_74563C6BC2BDD6FF02_1700267753"
+   },
+   {
+    "map": "HouJie",
+    "mobDomain": "BP_MobDomain_C_UAID_EC9161CFEDC0CFB202_1882326906+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "HouJie",
+    "mobDomain": "BP_MobDomain_C_UAID_E89C25A7512647AF02_1746132295+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "HouJie",
+    "mobDomain": "BP_MobDomain_C_UAID_EC9161CFEDC076B202_2058518336+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "HouJie",
+    "mobDomain": "BP_MobDomain_C_UAID_E89C25A7512642AF02_1937602491+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "LuJiaCun",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Rubbish_C_UAID_74563C6BC2BD7EC902_1660271777"
+   },
+   {
+    "map": "LuJiaCun",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Rubbish_C_UAID_74563C6BC2BDB9F502_2031630963"
+   },
+   {
+    "map": "LuJiaCun",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Chest_C_UAID_74563C6BC2BD7CF402_1801325181"
+   },
+   {
+    "map": "LuJiaCun",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Chest_C_UAID_74563C6BC2BD78F402_1496811455"
+   },
+   {
+    "map": "ZhengDaoDaYing",
+    "mobDomain": "BP_MobDomain_C_UAID_60CF848A66898DCB02_1209517714+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "ZhengDaoDaYing",
+    "guids": [
+     "PBZ_Zhengdaodaying_WP-BP_FlowActor_C_UAID_E89C25A75434F9CA02_1624396199_79AA8BDE4690FC09250A79968BC82DC2",
+     "PBZ_Zhengdaodaying_WP-BP_FlowActor_C_UAID_E89C25A75434F9CA02_1624396199_0C7409C6431DB137C3206AA8FDE89234"
+    ]
+   },
+   {
+    "map": "ZhengDaoDaYing",
+    "mobDomain": "BP_MobDomain_C_UAID_BCFCE7058A8B697102_1779316097+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "ZhengDaoDaYing",
+    "saveGuid": "PBZ_Zhengdaodaying_WP-BP_Rubbish_C_UAID_74563CC57EE2FD3B02_1153457056"
+   },
+   {
+    "map": "MeiGu_YiJi",
+    "mobDomain": "PBZ_MobDomain_C_UAID_60CF848A6689A2E502_2142022884+MobGroupScript_AddItemAfterCombat_C_0"
+   },
+   {
+    "map": "MeiGu_YiJi",
+    "saveGuid": "PBZ_Huanshuyiji2_WP-BP_Rubbish_C_UAID_E89C25A75120B7D502_1570152826"
+   }
+  ],
+  "flowers": [
+   {
+    "id": "F_12001",
+    "map": "XiGu"
+   },
+   {
+    "id": "F_02064",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02052",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02063",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02023",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02033",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02011",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02001",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02021",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02031",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02053",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02032",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02051",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02055",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02012",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02041",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02022",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02054",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_02056",
+    "map": "FuJiZhiLin"
+   },
+   {
+    "id": "F_70005",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "F_70003",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "F_70006",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "F_70001",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "F_70002",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "F_70004",
+    "map": "DengDingShanDao"
+   },
+   {
+    "id": "F_06036",
+    "map": "PangZhen"
+   },
+   {
+    "id": "F_06003",
+    "map": "PangZhen"
+   },
+   {
+    "id": "F_06031",
+    "map": "PangZhen"
+   },
+   {
+    "id": "F_06032",
+    "map": "PangZhen"
+   },
+   {
+    "id": "F_06011",
+    "map": "PangZhen"
+   },
+   {
+    "id": "F_12012",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_08011",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_12011",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_08012",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_12013",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_12014",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "FS_12003",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_08014",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_08015",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_11001",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_08016",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "FS_12001",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_13001",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_13020",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "FS_12002",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_08013",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_18041",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_18042",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "F_18026",
+    "map": "MeiGuHu"
+   },
+   {
+    "id": "FS_18005",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "F_13012",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "FS_18002",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "F_13013",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "F_13011",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "FS_18006",
+    "map": "DuanHunYa"
+   },
+   {
+    "id": "F_07042",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07013",
+    "map": "XiMeng"
+   },
+   {
+    "id": "FS_14001",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07041",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07022",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07021",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07024",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_08042",
+    "map": "XiMeng"
+   },
+   {
+    "id": "FS_12004",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07011",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_08043",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07023",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_08041",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07012",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_07043",
+    "map": "XiMeng"
+   },
+   {
+    "id": "F_06035",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06001",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06033",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_03043",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_03042",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06042",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06012",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06005",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06004",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06013",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06002",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06022",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06046",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_06034",
+    "map": "HouJie"
+   },
+   {
+    "id": "F_05041",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05016",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05013",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05011",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05052",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05021",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05051",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05034",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05031",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05014",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05012",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_03041",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05032",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05033",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05053",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_05015",
+    "map": "LuJiaCun"
+   },
+   {
+    "id": "F_03003",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03007",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03006",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03008",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_06044",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_06041",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03031",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_04012",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03011",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_04011",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03013",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_06043",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_06045",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03012",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03004",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03005",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03002",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_04013",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "F_03001",
+    "map": "ZhengDaoDaYing"
+   },
+   {
+    "id": "FS_18003",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "F_18033",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "F_18032",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "FS_18001",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "FS_18004",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "F_18021",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "F_18024",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "F_18025",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "F_18023",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "F_18022",
+    "map": "MeiGu_YiJi"
+   },
+   {
+    "id": "F_18031",
+    "map": "MeiGu_YiJi"
+   }
+  ]
+ },
+ "quests": [
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/LanJiaGongZi.LanJiaGongZi_C",
+   "type": "异闻",
+   "zh": "兰家大少",
+   "branches": {
+    "1": "打通飞贼密道后，再回来与兰少狄见面",
+    "2": "返回村口与兰少狄见面，告知其密道已通",
+    "3": "在庞镇找到兰氏大宅，与兰少狄见面",
+    "4": "触碰任意铃铛后，回到兰宅调查",
+    "5": "前往兰宅与兰少狄详谈"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/HongFangZi.HongFangZi_C",
+   "type": "迷局",
+   "zh": "红房子",
+   "branches": {
+    "1": "使用人偶舌头进入红房子",
+    "S1": "“红房子”中有梦差的秘密",
+    "S2": "在未来探索中留意进入红房子的办法"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/HuanShuPiPa.HuanShuPiPa_C",
+   "type": "迷局",
+   "zh": "幻术琵琶",
+   "branches": {
+    "1": "找到弦者琵琶的琴头，琴弦和背板",
+    "2": "让幻鬼修复幻术琵琶",
+    "3": "在梅谷湖的幻境之门弹奏琵琶",
+    "S2": "开船前往梅谷湖以北进行探查",
+    "S1": "在庞镇找到幻鬼"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/HuXinMiMi.HuXinMiMi_C",
+   "type": "迷局",
+   "zh": "湖心秘密",
+   "branches": {
+    "1": "找到幻术师萤火的记忆之花",
+    "2": "进入荡秽的藏身之处",
+    "3": "找到进入湖心的方法",
+    "4": "搜索湖心仪式的位置！",
+    "S2": "在红房子寻找水晶人偶眼珠【阳】",
+    "S1": "收集四个“灭法之法”面具并进入“禁忌遗迹”",
+    "S3": "寻找九十九号人偶并镶入水晶眼珠",
+    "2-1": "深入峡谷，找到荡秽的所在"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/JiGuanChuan.JiGuanChuan_C",
+   "type": "迷局",
+   "zh": "机关船",
+   "branches": {
+    "1": "收集两个杀气改造核心",
+    "2": "将杀气核心装在机关船上"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/KunLunSanJie.KunLunSanJie_C",
+   "type": "迷局",
+   "zh": "昆仑三杰",
+   "branches": {
+    "1": "打开正道大营的外门并进入",
+    "2": "前往正道大营深处的校场",
+    "3": "登上山顶寻找荒行子",
+    "4": "进入宗祠面对荒行子",
+    "5": "使用血滴子打开娘娘像基座上的机关",
+    "S1": "昆仑三杰究竟发生了什么？",
+    "S2": "前往昆仑三杰带领群雄抗击怪面的正道大营",
+    "S3": "在庞镇找到魏三船",
+    "S4": "进入枷笼山寻找荒行子"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/QiShengHeLai.QiShengHeLai_C",
+   "type": "迷局",
+   "zh": "泣声何来",
+   "branches": {
+    "1": "找到哭声的来历",
+    "2": "哭泣声似乎来自这片森林的最深处",
+    "3": "登上顶峰的“宗祠”寻找哭声的来源",
+    "4": "进入“宗祠”的地下",
+    "S1": "弦者在北边的山中？"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/RenOuZhongShu.RenOuZhongShu_C",
+   "type": "迷局",
+   "zh": "梦差幻境",
+   "branches": {
+    "1": "打开通往梦差幻境的全部三扇门"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/SanMianHunDun.SanMianHunDun_C",
+   "type": "迷局",
+   "zh": "三面混沌",
+   "branches": {
+    "1": "查出三面魔偶的信息，未来再击败她",
+    "S1": "那有三张面孔的人偶究竟是什么东西？",
+    "S2": "穿行到“镜林入口”",
+    "S3": "在戏梦山庄内搜寻魔偶其他的记忆之花",
+    "S4": "装备铸魂后的长形黑伤，用于对战混沌魔偶",
+    "S5": "往镜林深处进发"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/XiLouFeiXu.XiLouFeiXu_C",
+   "type": "迷局",
+   "zh": "浮华引",
+   "branches": {
+    "1": "收集湖面上全部的记忆之花",
+    "2": "找到隐匿在梅谷湖湖中岛屿上的烟千岁"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/XueMaiJueXing.XueMaiJueXing_C",
+   "type": "迷局",
+   "zh": "血脉觉醒",
+   "branches": {
+    "1": "找到五处龙柱，并完成所有试炼",
+    "S1": "有进一步发现后再回到龙柱",
+    "S2": "回到龙柱处查探一番"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/XueRouHua.XueRouHua_C",
+   "type": "迷局",
+   "zh": "血肉花",
+   "branches": {
+    "1": "帮助玉儿找到“血肉之花”",
+    "2": "前往查看玉儿父亲的状况",
+    "S1": "如果到达了庞镇，就回来接玉儿回家吧",
+    "S2": "将血肉花交给玉儿"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Branch/XuKongHuanXiang.XuKongHuanXiang_C",
+   "type": "迷局",
+   "zh": "虚空幻象",
+   "branches": {
+    "1": "在森林深处找到虚空幻象"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/BaiYing.BaiYing_C",
+   "type": "收集",
+   "zh": "白影",
+   "branches": {
+    "1": "收集关于风雪刀客的记忆之花"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/JiaoTuSanKu.JiaoTuSanKu_C",
+   "type": "收集",
+   "zh": "狡兔三窟",
+   "branches": {
+    "1": "找到小张在血色森林的藏宝据点",
+    "2": "找到小张藏匿于各地的分身"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/LongZhu.LongZhu_C",
+   "type": "收集",
+   "zh": "龙柱",
+   "branches": {
+    "1": "找到并触碰隐藏在各处的龙柱"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/MiaoShouKongKong.MiaoShouKongKong_C",
+   "type": "收集",
+   "zh": "妙手空空",
+   "branches": {
+    "1": "集齐血色森林中的奇珍异宝",
+    "3": "集齐陆家村中的奇珍异宝",
+    "4": "集齐庞镇中的奇珍异宝",
+    "5": "集齐梅谷湖一带的奇珍异宝",
+    "6": "集齐戏梦山庄中的奇珍异宝",
+    "1-1": "将血色森林的奇珍异宝带给妙手小张",
+    "3-1": "将陆家村的奇珍异宝带给妙手小张",
+    "4-1": "将庞镇的奇珍异宝带给妙手小张",
+    "5-1": "将梅谷湖一带的奇珍异宝带给妙手小张",
+    "6-1": "将戏梦山庄的奇珍异宝带给妙手小张"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/QiXingJianZhen.QiXingJianZhen_C",
+   "type": "收集",
+   "zh": "七星剑阵",
+   "branches": {
+    "1": "收集七星弟子的记忆之花"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/RongShuZhiXin.RongShuZhiXin_C",
+   "type": "收集",
+   "zh": "榕树之心",
+   "branches": {
+    "1": "找到并调查各地的人面大榕树"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/ShaoZhu.ShaoZhu_C",
+   "type": "收集",
+   "zh": "少主",
+   "branches": {
+    "1": "调查沐小葵留下的绸带"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/WuShiZunZhu.WuShiZunZhu_C",
+   "type": "收集",
+   "zh": "舞狮馆深处",
+   "branches": {
+    "1": "收集舞狮尊主的记忆之花"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/XianYin.XianYin_C",
+   "type": "收集",
+   "zh": "弦音",
+   "branches": {
+    "1": "收集虚空与弦者的记忆之花"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Collect/ZhengYiMengChen.ZhengYiMengChen_C",
+   "type": "收集",
+   "zh": "正义蒙尘",
+   "branches": {
+    "1": "收集荒行子的记忆之花"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Main/MainCh1-2-GangTieJuTa.MainCh1-2-GangTieJuTa_C",
+   "type": "故事",
+   "zh": "钢铁巨塔",
+   "branches": {
+    "1": "穿过瀑布后方的山洞",
+    "S1": "在钢铁巨塔的顶层寻找丢失的钥匙",
+    "S2": "打开塔底营地外门"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Main/MainCh1-LinZhongShaJi.MainCh1-LinZhongShaJi_C",
+   "type": "故事",
+   "zh": "林中血，镜中蛇",
+   "branches": {
+    "1": "沿着密林中的官道前往庞镇",
+    "2": "继续寻找别的进入庞镇的方法",
+    "3": "穿过血色森林，到达陆家村"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Main/MainCh1-NiLiuErShang.MainCh1-NiLiuErShang_C",
+   "type": "故事",
+   "zh": "逆流而上",
+   "branches": {
+    "1": "沿着溪流而上",
+    "2": "找到大瀑布的所在",
+    "3": "继续寻找大瀑布",
+    "S1": "向断墙前的守备队员通报",
+    "S3": "用巨斧劈开铁链障碍继续前进",
+    "S2": "进入正道小队固守的驿站中"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Main/MainCh1-ShiXinCun.MainCh1-ShiXinCun_C",
+   "type": "故事",
+   "zh": "失心村",
+   "branches": {
+    "1": "在陆家村中找到通往庞镇的路",
+    "2": "进入陆家村水井",
+    "3": "从升降机上去一探究竟",
+    "4": "使用眼珠打开四十四号人偶锁",
+    "5": "进入庞镇",
+    "S1": "找到三名大师的肉身并让他们安息"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Main/MainCh2-SiZhen.MainCh2-SiZhen_C",
+   "type": "故事",
+   "zh": "死镇",
+   "branches": {
+    "1": "前往庞镇后街玉儿的家",
+    "2": "进入“组织”的地下酒馆",
+    "3": "穿过酒馆的通道，进入后街",
+    "1B": "前往庞镇后街玉儿的家"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Main/MainCh2-XinZhiZongJi.MainCh2-XinZhiZongJi_C",
+   "type": "故事",
+   "zh": "心之踪迹",
+   "branches": {
+    "1": "在后街继续寻找“心”的下落",
+    "2": "寻找蛇眼、蛇信、蛇牙",
+    "3": "前往景炀轩拜访雷当",
+    "4": "找雷当修复烈焰狮头",
+    "5": "打开青蛇屋内的蛇形机关",
+    "6": "打开舞狮馆的大门",
+    "S1": "找到能烧开荆棘的喷火武器",
+    "S2": "找到进入戏梦山庄的路",
+    "S3": "在青蛇屋中寻找另外几间蛇屋的线索",
+    "S4": "用龙形令牌打开白蛇屋"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Main/MainCh3-LongYuZuo.MainCh3-LongYuZuo_C",
+   "type": "故事",
+   "zh": "断魂",
+   "branches": {
+    "1": "登上断魂崖"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Main/MainCh3-PoJu.MainCh3-PoJu_C",
+   "type": "故事",
+   "zh": "破局",
+   "branches": {
+    "1": "进入戏梦山庄",
+    "2": "寻找装载着“煌心”的“圣躯”所在地",
+    "3": "前往断魂山",
+    "S3": "继续前进，找到可以轰开的墙壁",
+    "S4": "以虎炮轰开墙壁",
+    "S1": "找到“戏票”",
+    "S2": "用戏票打开戏楼的大门"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/BaiShanMiWen.BaiShanMiWen_C",
+   "type": "异闻",
+   "zh": "白山秘闻",
+   "branches": {
+    "1": "前往正道大营寻找白山派掌门的下落",
+    "2": "查看山道尽头毕桃桃的肉身",
+    "3": "找到并击败毕桃桃的人偶",
+    "S1": "到山间小屋中调查孟小师妹的踪迹"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/BaiXue.BaiXue_C",
+   "type": "异闻",
+   "zh": "白雪儿",
+   "branches": {
+    "1": "与陈柱身边的女性人偶对话",
+    "2": "到庞镇后街找到白雪儿的肉身",
+    "3": "到白雪儿所说的后街水井旁的大树下查探"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/BuMieXiaDan.BuMieXiaDan_C",
+   "type": "异闻",
+   "zh": "不灭侠胆",
+   "branches": {
+    "1": "助尚在挣扎的正道高手解脱，铭记他们不灭的“侠胆”",
+    "S1": "见过剑阵的领头人后，回到“组织”酒馆与狼头领一叙"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/CanCunZhiWu.CanCunZhiWu_C",
+   "type": "异闻",
+   "zh": "残存之物",
+   "branches": {
+    "1": "击杀里武林中的上官斩"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/CiMuXin.CiMuXin_C",
+   "type": "异闻",
+   "zh": "慈母心",
+   "branches": {
+    "1": "找到妇人的儿子下落"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/DaHuang.DaHuang_C",
+   "type": "异闻",
+   "zh": "大黄",
+   "branches": {
+    "1": "找到走失的猎犬"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/DaoJianFoXin.DaoJianFoXin_C",
+   "type": "异闻",
+   "zh": "道剑佛心",
+   "branches": {
+    "1": "前往庞镇后街的铁匠铺中寻找青铜精华",
+    "2": "使用青铜精华给天玄青铜剑铸魂",
+    "3": "前往“组织”酒馆与毕狄道长一叙"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/DaoYiYouDao.DaoYiYouDao_C",
+   "type": "异闻",
+   "zh": "盗亦有道",
+   "branches": {
+    "1": "将“滑溜手”血书交给他的兄弟“梁上君”"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/DuanZhi.DuanZhi_C",
+   "type": "异闻",
+   "zh": "断指",
+   "branches": {
+    "1": "在地图标注的冰窟中用虎炮轰开墙壁",
+    "2": "在石壁后寻找无名大师的遗骨",
+    "3": "将断指带回无名的双痕剑处"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/FangKuai.FangKuai_C",
+   "type": "异闻",
+   "zh": "方块",
+   "branches": {
+    "1": "询问幻鬼获得关于方块的更多信息",
+    "S1": "在梅谷湖上找到渔夫失踪的两个同伴",
+    "S2": "回到酒馆告知渔夫其同伴的境况"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/FengChe.FengChe_C",
+   "type": "异闻",
+   "zh": "风车",
+   "branches": {
+    "1": "帮货郎找回要带给女儿的风车。",
+    "2": "将风车带给驿站中的货郎。"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/GeJueXieZi.GeJueXieZi_C",
+   "type": "异闻",
+   "zh": "隔绝楔子",
+   "branches": {
+    "1": "帮助友善的鬼差找到浑源石（悲泣溪谷）",
+    "2": "帮助友善鬼差找到浑源石（庞镇）",
+    "3": "帮助友善鬼差找到浑源石（血色森林）",
+    "1-1": "将找到的浑源石交给鬼差（悲泣溪谷）",
+    "2-1": "将找到的浑源石交给友善的鬼差（庞镇）",
+    "3-1": "将找到的浑源石交给友善的鬼差（血色森林）"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/GuiTu.GuiTu_C",
+   "type": "异闻",
+   "zh": "归途",
+   "branches": {
+    "1": "打通飞贼密道后，再回来与老根头见面",
+    "2": "返回村口与老根头见面，告知其密道已通",
+    "4": "将木梳子拿给陆家村村口的老根头",
+    "3-A": "在庞镇后街找到老根头的故屋，查看老太婆的下落",
+    "3-B": "老根头自行进入了庞镇，他会遭遇危险吗？"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/JiangHuRenShi.JiangHuRenShi_C",
+   "type": "异闻",
+   "zh": "横刀",
+   "branches": {
+    "1": "击杀横刀队长后，回来告知江湖豪杰"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/JianXiYiShi.JianXiYiShi_C",
+   "type": "异闻",
+   "zh": "见习医师",
+   "branches": {
+    "1": "在悲泣溪谷中，找到玉儿药方上的三味药材",
+    "2": "将三味药材带给玉儿"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/JiuSiFuShang.JiuSiFuShang_C",
+   "type": "异闻",
+   "zh": "救死扶伤",
+   "branches": {
+    "1": "前往《失散贼兄记录》所记地点，救治飞贼",
+    "2": "已救治所有伤员飞贼，回到飞贼聚集的营地告知玉儿"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/LiuYi.LiuYi_C",
+   "type": "异闻",
+   "zh": "英雄悲歌",
+   "branches": {
+    "1": "找到墨玑子的遗物",
+    "2": "将墨玑子的染血剑带给柳义",
+    "3": "拔出墨玑子的剑"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/MoJiaoZhiNv.MoJiaoZhiNv_C",
+   "type": "异闻",
+   "zh": "魔教之女",
+   "branches": {
+    "1": "还会遇到红衣女剑客吗？",
+    "S1": "女弟子口中的女子是谁？"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/NanYanZhiYin.NanYanZhiYin_C",
+   "type": "异闻",
+   "zh": "难言之隐",
+   "branches": {
+    "1": "驿站被铁链封锁的院落中，藏着什么秘密？",
+    "2": "调查驿站被铁链封锁的院落",
+    "3": "探究正道弟子沦为怪面的真相",
+    "4": "前往杀气塔外围，把队长的手令交给他的副官",
+    "5": "向队长揭示顾凌然的罪行",
+    "S1": "质询队长，探究正道弟子涉嫌杀气改造的真相"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/QingLiMenHu.QingLiMenHu_C",
+   "type": "异闻",
+   "zh": "清理门户",
+   "branches": {
+    "1": "代老弓手斩除恶弓手营地中的不肖弟子",
+    "2": "将断弦的羽弓交给驿站的老弓手"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/QuanXin.QuanXin_C",
+   "type": "异闻",
+   "zh": "拳心",
+   "branches": {
+    "1": "在冰雪覆盖的镜林中寻找铁拳门主的墓碑"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/RenOuMuXin.RenOuMuXin_C",
+   "type": "异闻",
+   "zh": "人偶木心",
+   "branches": {
+    "1": "将歌女人偶的书信交给她的沛郎",
+    "2": "歌女人偶与“沛郎”二人会终成眷属吗？",
+    "3": "回报幽蓝萤火之庙前的歌女人偶",
+    "S1": "找到“沛郎”的肉身"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/RuMengQiZi.RuMengQiZi_C",
+   "type": "异闻",
+   "zh": "入梦祈子",
+   "branches": {
+    "1": "找到那具装有女织意识的人偶",
+    "2": "回到被移魂的女织处，查看她的状况"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/TouPaiHuaDan.TouPaiHuaDan_C",
+   "type": "异闻",
+   "zh": "头牌花旦",
+   "branches": {
+    "1": "到庞镇戏台旁的小巷中，引出天香阁门童",
+    "2": "进入天香阁",
+    "3": "找到头牌花旦的舞扇",
+    "4": "将舞扇交给酒馆中的头牌花旦人偶"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/WuXiangWang.WuXiangWang_C",
+   "type": "异闻",
+   "zh": "勿相忘",
+   "branches": {
+    "1": "将周平子遗书交给庞镇中一名叫“雨玲”的女子",
+    "S1": "庞镇酒楼楼顶，那不断念叨着“周师兄”的女子是被移魂了吗？"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/XiangJianHeJi.XiangJianHeJi_C",
+   "type": "异闻",
+   "zh": "相煎何急",
+   "branches": {
+    "1": "找到农户的弟弟下落"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/XiaoCui.XiaoCui_C",
+   "type": "异闻",
+   "zh": "小翠",
+   "branches": {
+    "1": "找到小翠的爷爷",
+    "2": "打开上山的门",
+    "3": "救出牢笼中的陆三迁",
+    "5": "找到小翠的父母",
+    "4-A": "陆三迁喝下了无根仙露，以后会再遇见他吗？",
+    "4-B": "陆三迁命不久矣，以后会再遇见他吗？",
+    "2-ex": "陆三迁会到达宗祠吗？"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/XiaoXue.XiaoXue_C",
+   "type": "异闻",
+   "zh": "崇拜大侠的小雪",
+   "branches": {
+    "1": "收集小雪保管的大侠信物",
+    "2": "将小雪留下的大侠信物交给庞镇中的八卦童子"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/XiongFu.XiongFu_C",
+   "type": "异闻",
+   "zh": "凶斧",
+   "branches": {
+    "1": "收集正道高层污蔑四斧兄弟的罪证",
+    "2": "将正道高层的罪证交给庞镇中的八卦童子",
+    "S1": "查明关于“四凶斧”的来龙去脉",
+    "S2": "斩杀已成为怪面的“斧老大”彭猛"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/YiBiZhiDao.YiBiZhiDao_C",
+   "type": "异闻",
+   "zh": "以彼之道",
+   "branches": {
+    "1": "只装备主武器“妖锯”和影之武装“铁拳套”挑战玉妖铁鬼"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/YiGeBuLiu.YiGeBuLiu_C",
+   "type": "异闻",
+   "zh": "一个不留",
+   "branches": {
+    "1": "回到悲泣溪谷驿站和血色森林营地查看情况",
+    "2": "回到溪谷找到苦叶寺僧人慧觉",
+    "3": "回到血色森林的营地查看飞贼们的状况",
+    "2-1": "将慧觉的遗物交予他的同门保管",
+    "3-1": "将飞贼的遗物交予他的同道保管"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/YongShengDaoZhu.YongShengDaoZhu_C",
+   "type": "异闻",
+   "zh": "赎罪名单",
+   "branches": {
+    "1": "帮头痛欲裂的怪面找到赎罪名单",
+    "2": "将名单交还给头痛欲裂的怪面"
+   }
+  },
+  {
+   "cls": "/Game/PBZstory/PBZQuest/Simple/ZaiHuiXiongZhang.ZaiHuiXiongZhang_C",
+   "type": "异闻",
+   "zh": "再会兄长",
+   "branches": {
+    "1": "找到阿袖的兄长阿瑾的下落",
+    "S1": "阿袖的兄长阿瑾游荡在梅谷湖畔的陆家村浅滩上"
+   }
+  }
+ ]
+}

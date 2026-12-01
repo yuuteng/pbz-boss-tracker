@@ -1,5 +1,6 @@
 save-path.txt
 portraits/
+icons/
 dist/
 .wrangler/
 node_modules/
