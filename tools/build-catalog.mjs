@@ -219,6 +219,14 @@ for (const b of collect.bells) if (loc[b.id]) b.zh = clean(loc[b.id]);
 // A quest is a graph: a state offers branches, a finished branch leads to the next state.
 // `depth` is the distance of a branch from the start state, which gives the stage number.
 const QUEST_TYPES = { Main: '故事', Branch: '迷局', Simple: '异闻', Collect: '收集', Quest_Branchline: '异闻' };
+// A step with FailedTags is lost when one of these event tags is set. The wording is this page's own
+// reading of the tag names; a tag that is not listed here is shown by its name.
+const FAIL_REASONS = {
+  'pz.后街.进入': '进入庞镇后街',
+  'ljc.水井.进入': '进入陆家村的水井',
+  'quest.一个不留.营地变怪': '血色森林的飞贼营地变成怪物（任务「一个不留」的后续）',
+  'pz.不灭侠胆.任务失败': '触发条件不明（游戏数据里只有一个失败标记）',
+};
 const objectName = (ref) => (ref?.ObjectName ?? '').replace(/'$/, '').split('.').pop();
 function questSteps(dir, name) {
   const file = fs.readdirSync(questDir).find((f) => f.endsWith(`_PBZQuest_${dir}_${name}.json`));
@@ -250,6 +258,9 @@ function questSteps(dir, name) {
       target: text(p.FlowLocTarget),
       desc: richText(p.FlowLocDesc),
       tasks: p.bNeedCount ? (p.QuestTasks ?? []).length : 0,
+      fail: (p.FailedTags ?? []).length
+        ? { tags: p.FailedTags, why: p.FailedTags.map((t) => FAIL_REASONS[t] ?? `事件「${t}」`).join('，或'), quest: Boolean(p.bBranchFailedDueToQuestFailed) }
+        : undefined,
     }))
     .filter((s) => s.target)
     .sort((a, b) => a.depth - b.depth);
@@ -264,7 +275,7 @@ for (const r of Object.values(table('DT_QuestText').Rows)) {
   // A quest without a name in the text table is unused content.
   if (!text(r.QuestName)) continue;
   const graph = questSteps(m[1], m[2]);
-  let steps = (graph?.steps ?? []).map(({ id, depth, target, tasks }) => ({ id, depth, target, tasks }));
+  let steps = (graph?.steps ?? []).map(({ id, depth, target, tasks, fail }) => ({ id, depth, target, tasks, fail }));
   if (!steps.length) {
     // No blueprint export: fall back to the goal texts of the text table, in table order.
     steps = r.BranchTargetTexts.map((b, i) => ({ id: b.Key, depth: i, target: text(b.Value), tasks: 0 })).filter((s) => s.target);

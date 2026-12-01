@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-01T11:45:07.119Z",
+ "generatedAt": "2026-12-01T11:59:40.451Z",
  "latest": {
   "name": "AutoSave0",
   "savedAt": "2026.12.01-00.29.18",
@@ -4551,6 +4551,14 @@ window.PBZ_DATA = {
       "助尚在挣扎的正道高手解脱，铭记他们不灭的“侠胆”",
       0
      ]
+    ],
+    "risks": [
+     {
+      "id": "1",
+      "why": "触发条件不明（游戏数据里只有一个失败标记）",
+      "quest": false,
+      "hit": false
+     }
     ],
     "goal": "见过剑阵的领头人后，回到“组织”酒馆与狼头领一叙",
     "stage": 1

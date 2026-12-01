@@ -271,6 +271,13 @@
     display: inline-block; vertical-align: 2px; margin-left: 8px; padding: 0 7px; border: 1px solid var(--gold-dim);
     border-radius: 9px; line-height: 1.5; white-space: nowrap;
   }
+  .quests .q em.risk { border-color: rgba(194, 70, 62, 0.6); background: rgba(194, 70, 62, 0.14); color: #ff8a80; }
+  .q-detail .warn {
+    margin: 0 0 12px; padding: 8px 12px; border: 1px solid rgba(194, 70, 62, 0.5); border-left-width: 3px; border-radius: 0 6px 6px 0;
+    background: rgba(194, 70, 62, 0.1); color: #f0b4ae; font-size: 13px; line-height: 1.6;
+  }
+  .q-detail .warn b { color: #ff8a80; font-weight: 500; }
+  .steps .r { margin-top: 3px; color: #ff8a80; font-size: 12.5px; }
   .quests .q em.stage {
     border-color: color-mix(in srgb, var(--kind, var(--gold)) 55%, transparent);
     background: color-mix(in srgb, var(--kind, var(--gold)) 14%, transparent); color: var(--kind, var(--gold));
@@ -755,21 +762,41 @@
   function questDetail(q, reveal) {
     const d = DETAIL.quests[q.key] ?? { steps: {} };
     const MARK = ['', '▸', '✓'];
+    const risks = new Map((q.risks ?? []).map((r) => [r.id, r]));
+    // One notice for the whole quest, so the warning is there even when the step itself is hidden.
+    const open = (q.risks ?? []).filter((r) => !r.hit);
+    const lost = (q.risks ?? []).filter((r) => r.hit);
+    const reasons = (list) => [...new Set(list.map((r) => r.why))].join('；');
+    const unknown = (r) => r.why.startsWith('触发条件不明');
+    const warn =
+      (open.length ? `<p class="warn"><b>⚠ 有会失败的阶段。</b>` +
+        // A reason this page cannot name reads as a plain statement, not as a deadline.
+        (open.every(unknown) ? esc(reasons(open)) + '。'
+          : `在这件事发生前完成：${esc(reasons(open))}。` + (open.some((r) => r.quest) ? '发生后整个任务失败。' : '发生后对应的阶段作废。')) +
+        '</p>' : '') +
+      (lost.length ? `<p class="warn"><b>⚠ 有阶段已经作废。</b>原因：${esc(reasons(lost))}。</p>` : '');
     const steps = (q.steps ?? []).map(([id, target, state, done, total]) => {
       // A step that was not reached stays hidden, so the page gives nothing away.
       const shown = state > 0 || reveal;
+      const risk = risks.get(id);
       const count = state === 1 && total ? `<small>${done}/${total}</small>` : '';
       const note = state === 1 ? '<small>当前</small>' : '';
       return `<li class="s${state}"><span class="mark">${MARK[state]}</span>` +
         `<div class="t">${shown ? esc(target) : '？？？'}${note}${count}</div>` +
-        (shown && d.steps[id] ? `<div class="d">${d.steps[id]}</div>` : '') + '</li>';
+        (shown && d.steps[id] ? `<div class="d">${d.steps[id]}</div>` : '') +
+        (risk ? `<div class="r">⚠ ${risk.hit ? '已作废：' : '会失败：'}${esc(risk.why)}${risk.hit || unknown(risk) ? '' : '之后，这个阶段作废'}</div>` : '') + '</li>';
     }).join('');
     const hiddenCount = (q.steps ?? []).filter((x) => x[2] === 0).length;
-    return `<div class="q-detail">${d.sub ? `<p class="sub-title">${esc(d.sub)}</p>` : ''}` +
+    return `<div class="q-detail">${d.sub ? `<p class="sub-title">${esc(d.sub)}</p>` : ''}${warn}` +
       (steps ? `<ol class="steps">${steps}</ol>` : '<p class="more">这个任务还没有记录。</p>') +
       (hiddenCount && !reveal ? `<p class="more">未到达的 ${hiddenCount} 个阶段已隐藏${q.state === 'done' ? '（任务已完成，这些是没有走的分支）' : ''}。勾选剧透开关后显示。</p>` : '') +
       '</div>';
   }
+  // The red tag of a quest that has a step an event can end.
+  const risky = (q) => {
+    if (!q.risks?.length) return '';
+    return q.risks.some((r) => !r.hit) ? '<em class="risk">会失败</em>' : '<em class="risk">有阶段已作废</em>';
+  };
   function renderQuests() {
     if (!quests) { $('view-quest').innerHTML = '<p class="empty">没有任务数据。</p>'; return; }
     const reveal = $('reveal').checked;
@@ -777,7 +804,7 @@
       const open = openQuests.has(q.key);
       const stage = q.state === 'active' && q.stage ? `<em class="stage">阶段 ${q.stage}</em>` : '';
       return `<li class="${q.state}${open ? ' open' : ''}"><button class="head" type="button" data-q="${esc(q.key)}" aria-expanded="${open}">` +
-        `<span class="q">${esc(q.zh)}${stage}${q.tracked ? '<em>追踪中</em>' : ''}</span>` +
+        `<span class="q">${esc(q.zh)}${stage}${q.tracked ? '<em>追踪中</em>' : ''}${risky(q)}</span>` +
         (q.goal ? `<span class="goal">${esc(q.goal)}</span>` : '') + '<span class="chev" aria-hidden="true">›</span></button>' +
         (open ? questDetail(q, reveal) : '') + '</li>';
     };
