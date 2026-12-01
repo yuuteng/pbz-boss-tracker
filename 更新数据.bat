@@ -21,6 +21,7 @@ if exist dist rmdir /s /q dist
 mkdir dist
 copy /y index.html dist\ >nul
 copy /y data.js dist\ >nul
+if exist details.js copy /y details.js dist\ >nul
 copy /y favicon.png dist\ >nul
 copy /y apple-touch-icon.png dist\ >nul
 if exist portraits xcopy /e /i /q /y portraits dist\portraits >nul

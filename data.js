@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-01T11:26:26.804Z",
+ "generatedAt": "2026-12-01T11:45:07.119Z",
  "latest": {
   "name": "AutoSave0",
   "savedAt": "2026.12.01-00.29.18",
@@ -1052,37 +1052,43 @@ window.PBZ_DATA = {
       "红妆鬼斩",
       "XiGu",
       1,
-      "weapon__GuiTouBlade"
+      "weapon__GuiTouBlade",
+      0
      ],
      [
       "残钢刃",
       "XiGu",
       1,
-      "weapon__IronBlade"
+      "weapon__IronBlade",
+      0
      ],
      [
       "长形黑伤",
       "XiGu",
       1,
-      "weapon__Long"
+      "weapon__Long",
+      0
      ],
      [
       "黑伤双刃",
       "XiGu",
       1,
-      "weapon__Double"
+      "weapon__Double",
+      0
      ],
      [
       "痴者残剑",
       "FuJiZhiLin",
       1,
-      "weapon__ChiZheCanJian"
+      "weapon__ChiZheCanJian",
+      0
      ],
      [
       "亡命斩马刀",
       "FuJiZhiLin",
       1,
-      "weapon__ZhanMaBlade"
+      "weapon__ZhanMaBlade",
+      0
      ],
      [
       "刺骨混沌",
@@ -1094,7 +1100,8 @@ window.PBZ_DATA = {
       "白蟒赤练",
       "FuJiZhiLin",
       1,
-      "weapon__SnakeDual"
+      "weapon__SnakeDual",
+      0
      ],
      [
       "玉双环",
@@ -1118,7 +1125,8 @@ window.PBZ_DATA = {
       "破军",
       "PangZhen",
       1,
-      "weapon__PoJun"
+      "weapon__PoJun",
+      13
      ],
      [
       "天煞双钺",
@@ -1160,19 +1168,22 @@ window.PBZ_DATA = {
       "妖锯",
       "LuJiaCun",
       1,
-      "weapon__YuuBlade"
+      "weapon__YuuBlade",
+      0
      ],
      [
       "乱莺剑",
       "LuJiaCun",
       1,
-      "weapon__LuanYing"
+      "weapon__LuanYing",
+      13
      ],
      [
       "天玄青铜剑",
       "LuJiaCun",
       1,
-      "weapon__RenOuQingTongJian"
+      "weapon__RenOuQingTongJian",
+      0
      ],
      [
       "灵蛇软剑",
@@ -1198,31 +1209,36 @@ window.PBZ_DATA = {
       "追命锁镰",
       "XiGu",
       1,
-      "shaqi__ShachiHook"
+      "shaqi__ShachiHook",
+      0
      ],
      [
       "巨凶斧",
       "XiGu",
       1,
-      "shaqi__BrutalAxe"
+      "shaqi__BrutalAxe",
+      13
      ],
      [
       "羽弓",
       "XiGu",
       1,
-      "shaqi__UnnamedBow"
+      "shaqi__UnnamedBow",
+      0
      ],
      [
       "妙手飞刀",
       "FuJiZhiLin",
       1,
-      "shaqi__MiaoShouFeiDao"
+      "shaqi__MiaoShouFeiDao",
+      14
      ],
      [
       "铁拳套",
       "FuJiZhiLin",
       1,
-      "shaqi__TieGongZhuQuanTao"
+      "shaqi__TieGongZhuQuanTao",
+      0
      ],
      [
       "墨血无痕",
@@ -1246,7 +1262,8 @@ window.PBZ_DATA = {
       "火流星",
       "PangZhen",
       1,
-      "shaqi__HuoLiuXing"
+      "shaqi__HuoLiuXing",
+      13
      ],
      [
       "烈焰狮头",
@@ -1306,13 +1323,15 @@ window.PBZ_DATA = {
       "苦叶寺珠串",
       "LuJiaCun",
       1,
-      "shaqi__KuYeSiZhuChuan"
+      "shaqi__KuYeSiZhuChuan",
+      0
      ],
      [
       "催心琵琶",
       "LuJiaCun",
       1,
-      "shaqi__CuiXinPiPa"
+      "shaqi__CuiXinPiPa",
+      0
      ],
      [
       "操偶铃铛",
@@ -1324,7 +1343,8 @@ window.PBZ_DATA = {
       "拙壁盾",
       "LuJiaCun",
       1,
-      "shaqi__ZhuoBiDun"
+      "shaqi__ZhuoBiDun",
+      0
      ],
      [
       "长柄金瓜",
@@ -1350,97 +1370,113 @@ window.PBZ_DATA = {
       "坚岩护腕",
       "XiGu",
       1,
-      "accessory__AC_ResistNonBreak"
+      "accessory__AC_ResistNonBreak",
+      1
      ],
      [
       "香薰药盒",
       "XiGu",
       1,
-      "accessory__AC_Drink"
+      "accessory__AC_Drink",
+      1
      ],
      [
       "筋力绑带",
       "XiGu",
       1,
-      "accessory__AC_Attack"
+      "accessory__AC_Attack",
+      1
      ],
      [
       "神机指环",
       "XiGu",
       1,
-      "accessory__AC_Deflect"
+      "accessory__AC_Deflect",
+      0
      ],
      [
       "影动猎杀仪",
       "XiGu",
       1,
-      "accessory__AC_ActHit"
+      "accessory__AC_ActHit",
+      1
      ],
      [
       "浑源经脉仪",
       "XiGu",
       1,
-      "accessory__AC_PerfectFrame"
+      "accessory__AC_PerfectFrame",
+      2
      ],
      [
       "追杀令",
       "XiGu",
       1,
-      "accessory__AC_BreakAttack"
+      "accessory__AC_BreakAttack",
+      1
      ],
      [
       "正气凌然",
       "XiGu",
       1,
-      "accessory__AC_HeavyAttackCost"
+      "accessory__AC_HeavyAttackCost",
+      0
      ],
      [
       "古甲残片",
       "XiGu",
       1,
-      "accessory__AC_HealthResistance"
+      "accessory__AC_HealthResistance",
+      0
      ],
      [
       "屏息绑带",
       "FuJiZhiLin",
       1,
-      "accessory__AC_Stealth"
+      "accessory__AC_Stealth",
+      0
      ],
      [
       "妙手在握",
       "FuJiZhiLin",
       1,
-      "accessory__AC_Tang"
+      "accessory__AC_Tang",
+      1
      ],
      [
       "静心小葫芦",
       "FuJiZhiLin",
       1,
-      "accessory__AC_BreakDrink"
+      "accessory__AC_BreakDrink",
+      0
      ],
      [
       "独孤绝印",
       "FuJiZhiLin",
       1,
-      "accessory__AC_HeavyAttackShachi"
+      "accessory__AC_HeavyAttackShachi",
+      0
      ],
      [
       "食物防腐罐",
       "FuJiZhiLin",
       1,
-      "accessory__AC_ResistPoison"
+      "accessory__AC_ResistPoison",
+      0
      ],
      [
       "破盾符",
       "FuJiZhiLin",
       1,
-      "accessory__AC_BreakShield"
+      "accessory__AC_BreakShield",
+      0
      ],
      [
       "机簧护心镜",
       "FuJiZhiLin",
       1,
-      "accessory__AC_Stance"
+      "accessory__AC_Stance",
+      0
      ],
      [
       "混沌狂戒",
@@ -1452,7 +1488,8 @@ window.PBZ_DATA = {
       "斩骑符",
       "FuJiZhiLin",
       1,
-      "accessory__AC_Rider"
+      "accessory__AC_Rider",
+      0
      ],
      [
       "防冰符",
@@ -1464,7 +1501,8 @@ window.PBZ_DATA = {
       "弦音护符",
       "FuJiZhiLin",
       1,
-      "accessory__AC_Shachi"
+      "accessory__AC_Shachi",
+      0
      ],
      [
       "绝望护符",
@@ -1506,7 +1544,8 @@ window.PBZ_DATA = {
       "深宅药罐",
       "PangZhen",
       1,
-      "accessory__AC_DrinkCost"
+      "accessory__AC_DrinkCost",
+      0
      ],
      [
       "暗源方块",
@@ -1518,7 +1557,8 @@ window.PBZ_DATA = {
       "舞扇",
       "PangZhen",
       1,
-      "accessory__AC_AnimMovement"
+      "accessory__AC_AnimMovement",
+      0
      ],
      [
       "杀气头巾",
@@ -1530,7 +1570,8 @@ window.PBZ_DATA = {
       "辟火符",
       "PangZhen",
       1,
-      "accessory__AC_ResistFire"
+      "accessory__AC_ResistFire",
+      0
      ],
      [
       "胭脂盒",
@@ -1554,7 +1595,8 @@ window.PBZ_DATA = {
       "聚宝盆",
       "MeiGuHu",
       1,
-      "accessory__AC_Loot"
+      "accessory__AC_Loot",
+      1
      ],
      [
       "神射之眼",
@@ -1638,25 +1680,29 @@ window.PBZ_DATA = {
       "慈母护符",
       "LuJiaCun",
       1,
-      "accessory__AC_BreakRegen"
+      "accessory__AC_BreakRegen",
+      0
      ],
      [
       "细线球",
       "LuJiaCun",
       1,
-      "accessory__AC_Control"
+      "accessory__AC_Control",
+      1
      ],
      [
       "避箭护符",
       "LuJiaCun",
       1,
-      "accessory__AC_ResistRanged"
+      "accessory__AC_ResistRanged",
+      0
      ],
      [
       "沉香念珠",
       "LuJiaCun",
       1,
-      "accessory__AC_BreakRecover"
+      "accessory__AC_BreakRecover",
+      0
      ],
      [
       "暗源小笼",
@@ -1668,19 +1714,22 @@ window.PBZ_DATA = {
       "活木符",
       "LuJiaCun",
       1,
-      "accessory__AC_PoisonRegen"
+      "accessory__AC_PoisonRegen",
+      0
      ],
      [
       "人偶木心",
       "LuJiaCun",
       1,
-      "accessory__AC_SummonDuration"
+      "accessory__AC_SummonDuration",
+      1
      ],
      [
       "珍玩妖织",
       "LuJiaCun",
       1,
-      "accessory__AC_Health"
+      "accessory__AC_Health",
+      1
      ],
      [
       "力士神像",
@@ -1730,25 +1779,29 @@ window.PBZ_DATA = {
       "容器维护液体",
       "XiGu",
       1,
-      "medicine__RongQi"
+      "medicine__RongQi",
+      0
      ],
      [
       "凝锋丹",
       "XiGu",
       1,
-      "medicine__NingFengDan"
+      "medicine__NingFengDan",
+      0
      ],
      [
       "沸酒酿",
       "FuJiZhiLin",
       1,
-      "medicine__FeiJiu"
+      "medicine__FeiJiu",
+      0
      ],
      [
       "苦叶露",
       "FuJiZhiLin",
       1,
-      "medicine__KuYe"
+      "medicine__KuYe",
+      0
      ],
      [
       "济生神药",
@@ -1796,13 +1849,15 @@ window.PBZ_DATA = {
       "归神汤",
       "LuJiaCun",
       1,
-      "medicine__GuiShen"
+      "medicine__GuiShen",
+      0
      ],
      [
       "禁忌合剂",
       "LuJiaCun",
       1,
-      "medicine__JinJiHeJi"
+      "medicine__JinJiHeJi",
+      0
      ],
      [
       "悲鸣药",
@@ -3133,37 +3188,37 @@ window.PBZ_DATA = {
     "total": 130,
     "items": [
      [
-      "其五：镜子和遗迹",
+      "冷荼的记忆之花 · 其五：镜子和遗迹",
       "XiGu",
       0
      ],
      [
-      "其二：不同的道路",
+      "拳痴铁狂的记忆之花 · 其二：不同的道路",
       "FuJiZhiLin",
       1
      ],
      [
-      "其二：病重",
+      "虚空的记忆之花 · 其二：病重",
       "FuJiZhiLin",
       1
      ],
      [
-      "其一：衣钵",
+      "拳痴铁狂的记忆之花 · 其一：衣钵",
       "FuJiZhiLin",
       1
      ],
      [
-      "其三：崭新的力量",
+      "有关“龙体之术”的记忆之花 · 其三：崭新的力量",
       "FuJiZhiLin",
       1
      ],
      [
-      "其三：绝不姑息",
+      "有关“同门”的记忆之花 · 其三：绝不姑息",
       "FuJiZhiLin",
       1
      ],
      [
-      "其一：唯一的救赎",
+      "白赤练的记忆之花 · 其一：唯一的救赎",
       "FuJiZhiLin",
       1
      ],
@@ -3173,177 +3228,177 @@ window.PBZ_DATA = {
       1
      ],
      [
-      "其一：手谕",
+      "有关“龙体之术”的记忆之花 · 其一：手谕",
       "FuJiZhiLin",
       1
      ],
      [
-      "其一：同门之谊",
+      "有关“同门”的记忆之花 · 其一：同门之谊",
       "FuJiZhiLin",
       1
      ],
      [
-      "其三：金玉阁",
+      "虚空的记忆之花 · 其三：金玉阁",
       "FuJiZhiLin",
       1
      ],
      [
-      "其二：三令五申",
+      "有关“同门”的记忆之花 · 其二：三令五申",
       "FuJiZhiLin",
       1
      ],
      [
-      "其一：弹奏",
+      "虚空的记忆之花 · 其一：弹奏",
       "FuJiZhiLin",
       1
      ],
      [
-      "其五：移魂秘典",
+      "虚空的记忆之花 · 其五：移魂秘典",
       "FuJiZhiLin",
       1
      ],
      [
-      "其二：圣母谶言",
+      "白赤练的记忆之花 · 其二：圣母谶言",
       "FuJiZhiLin",
       1
      ],
      [
-      "其四：抗争之法",
+      "有关“龙体之术”的记忆之花 · 其四：抗争之法",
       "FuJiZhiLin",
       1
      ],
      [
-      "其二：同流合污还是贪生怕死？",
+      "有关“龙体之术”的记忆之花 · 其二：同流合污还是贪生怕死？",
       "FuJiZhiLin",
       1
      ],
      [
-      "其四：不速之客",
+      "虚空的记忆之花 · 其四：不速之客",
       "FuJiZhiLin",
       1
      ],
      [
-      "其六：新生",
+      "虚空的记忆之花 · 其六：新生",
       "FuJiZhiLin",
       1
      ],
      [
-      "其五：诛邪",
+      "关于“荒行子”的记忆之花 · 其五：诛邪",
       "DengDingShanDao",
       0
      ],
      [
-      "其三：同道殊途",
+      "关于“荒行子”的记忆之花 · 其三：同道殊途",
       "DengDingShanDao",
       0
      ],
      [
-      "其六：崭新的道路",
+      "关于“荒行子”的记忆之花 · 其六：崭新的道路",
       "DengDingShanDao",
       0
      ],
      [
-      "其一：守，守，守",
+      "关于“荒行子”的记忆之花 · 其一：守，守，守",
       "DengDingShanDao",
       0
      ],
      [
-      "其二：最后的支柱",
+      "关于“荒行子”的记忆之花 · 其二：最后的支柱",
       "DengDingShanDao",
       0
      ],
      [
-      "其四：何以歼敌？",
+      "关于“荒行子”的记忆之花 · 其四：何以歼敌？",
       "DengDingShanDao",
       0
      ],
      [
-      "其三：虚实",
+      "舞狮尊主的记忆之花 · 其三：虚实",
       "PangZhen",
       1
      ],
      [
-      "其一：断指",
+      "再会兄长·记忆之花 · 其一：断指",
       "PangZhen",
       1
      ],
      [
-      "其一：贺年",
+      "舞狮尊主的记忆之花 · 其一：贺年",
       "PangZhen",
       1
      ],
      [
-      "其二：引荐",
+      "舞狮尊主的记忆之花 · 其二：引荐",
       "PangZhen",
       1
      ],
      [
-      "其一：失踪",
+      "关于“山庄实验”的记忆之花 · 其一：失踪",
       "PangZhen",
       0
      ],
      [
-      "其二：游龙帮主",
+      "水行帮众的记忆之花 · 其二：游龙帮主",
       "MeiGuHu",
       0
      ],
      [
-      "其一：浮华引",
+      "烟儿的记忆之花 · 其一：浮华引",
       "MeiGuHu",
       0
      ],
      [
-      "其一：捕鱼",
+      "水行帮众的记忆之花 · 其一：捕鱼",
       "MeiGuHu",
       0
      ],
      [
-      "其二：血脉",
+      "烟儿的记忆之花 · 其二：血脉",
       "MeiGuHu",
       0
      ],
      [
-      "其三：自愿改造",
+      "水行帮众的记忆之花 · 其三：自愿改造",
       "MeiGuHu",
       0
      ],
      [
-      "其四：捕旱鱼",
+      "水行帮众的记忆之花 · 其四：捕旱鱼",
       "MeiGuHu",
       0
      ],
      [
-      "其三：无限煌心",
+      "冷荼的记忆之花 · 其三：无限煌心",
       "MeiGuHu",
       0
      ],
      [
-      "其四：烟千岁",
+      "烟儿的记忆之花 · 其四：烟千岁",
       "MeiGuHu",
       0
      ],
      [
-      "其五：供奉",
+      "烟儿的记忆之花 · 其五：供奉",
       "MeiGuHu",
       0
      ],
      [
-      "其二：歧途",
+      "相煎何急·记忆之花 · 其二：歧途",
       "MeiGuHu",
       0
      ],
      [
-      "其六：物是人非",
+      "烟儿的记忆之花 · 其六：物是人非",
       "MeiGuHu",
       0
      ],
      [
-      "其一：紫色碎片",
+      "冷荼的记忆之花 · 其一：紫色碎片",
       "MeiGuHu",
       0
      ],
      [
-      "其二：连枝",
+      "再会兄长·记忆之花 · 其二：连枝",
       "MeiGuHu",
       0
      ],
@@ -3353,432 +3408,432 @@ window.PBZ_DATA = {
       0
      ],
      [
-      "其二：分享",
+      "冷荼的记忆之花 · 其二：分享",
       "MeiGuHu",
       0
      ],
      [
-      "其三：投湖",
+      "烟儿的记忆之花 · 其三：投湖",
       "MeiGuHu",
       0
      ],
      [
-      "其一：外围突破",
+      "有关“闯入者”的记忆之花 · 其一：外围突破",
       "MeiGuHu",
       0
      ],
      [
-      "其二：探寻",
+      "有关“闯入者”的记忆之花 · 其二：探寻",
       "MeiGuHu",
       0
      ],
      [
-      "其六：封印",
+      "风雪刀客的记忆之花 · 其六：封印",
       "MeiGuHu",
       0
      ],
      [
-      "其五：融于“浊”者",
+      "玄礼的记忆之花 · 其五：融于“浊”者",
       "DuanHunYa",
       0
      ],
      [
-      "其二：内讧",
+      "关于“怪物”的记忆之花 · 其二：内讧",
       "DuanHunYa",
       0
      ],
      [
-      "其四：梦华",
+      "玄礼的记忆之花 · 其四：梦华",
       "DuanHunYa",
       0
      ],
      [
-      "其三：主谋",
+      "关于“怪物”的记忆之花 · 其三：主谋",
       "DuanHunYa",
       0
      ],
      [
-      "其一：细腿",
+      "关于“怪物”的记忆之花 · 其一：细腿",
       "DuanHunYa",
       0
      ],
      [
-      "其六：掌控",
+      "玄礼的记忆之花 · 其六：掌控",
       "DuanHunYa",
       0
      ],
      [
-      "其二：煌心实验",
+      "玉儿的记忆之花 · 其二：煌心实验",
       "XiMeng",
       0
      ],
      [
-      "其三：独占",
+      "高员外的记忆之花 · 其三：独占",
       "XiMeng",
       0
      ],
      [
-      "其六：枯骨裂缝",
+      "冷荼的记忆之花 · 其六：枯骨裂缝",
       "XiMeng",
       0
      ],
      [
-      "其一：挣扎",
+      "玉儿的记忆之花 · 其一：挣扎",
       "XiMeng",
       0
      ],
      [
-      "其二：失踪",
+      "囚命弟子的记忆之花 · 其二：失踪",
       "XiMeng",
       0
      ],
      [
-      "其一：异常",
+      "囚命弟子的记忆之花 · 其一：异常",
       "XiMeng",
       0
      ],
      [
-      "其四：梦差真身！",
+      "囚命弟子的记忆之花 · 其四：梦差真身！",
       "XiMeng",
       0
      ],
      [
-      "其二：寒冰与混沌",
+      "三面魔偶的记忆之花 · 其二：寒冰与混沌",
       "XiMeng",
       0
      ],
      [
-      "其四：装载煌心之躯",
+      "冷荼的记忆之花 · 其四：装载煌心之躯",
       "XiMeng",
       0
      ],
      [
-      "其一：囚命",
+      "高员外的记忆之花 · 其一：囚命",
       "XiMeng",
       0
      ],
      [
-      "其三：三魂合一",
+      "三面魔偶的记忆之花 · 其三：三魂合一",
       "XiMeng",
       0
      ],
      [
-      "其三：梦差真身？",
+      "囚命弟子的记忆之花 · 其三：梦差真身？",
       "XiMeng",
       0
      ],
      [
-      "其一：游医",
+      "三面魔偶的记忆之花 · 其一：游医",
       "XiMeng",
       0
      ],
      [
-      "其二：非议",
+      "高员外的记忆之花 · 其二：非议",
       "XiMeng",
       0
      ],
      [
-      "其三：圣躯",
+      "玉儿的记忆之花 · 其三：圣躯",
       "XiMeng",
       0
      ],
      [
-      "其六：木人",
+      "舞狮尊主的记忆之花 · 其六：木人",
       "HouJie",
       0
      ],
      [
-      "其一：离家游子",
+      "慈母心·记忆之花 · 其一：离家游子",
       "HouJie",
       0
      ],
      [
-      "其四：妙法",
+      "舞狮尊主的记忆之花 · 其四：妙法",
       "HouJie",
       0
      ],
      [
-      "其一：爱人的呼唤",
+      "寻觅·记忆之花 · 其一：爱人的呼唤",
       "HouJie",
       0
      ],
      [
-      "其二：同赴",
+      "寻觅·记忆之花 · 其二：同赴",
       "HouJie",
       0
      ],
      [
-      "其二：非常之法",
+      "众正道头领的记忆之花 · 其二：非常之法",
       "HouJie",
       0
      ],
      [
-      "其二：暗道",
+      "关于“山庄实验”的记忆之花 · 其二：暗道",
       "HouJie",
       0
      ],
      [
-      "其二：大好前程",
+      "慈母心·记忆之花 · 其二：大好前程",
       "HouJie",
       0
      ],
      [
-      "其一：儿时的老树",
+      "白雪儿·记忆之花 · 其一：儿时的老树",
       "HouJie",
       0
      ],
      [
-      "其三：消失的暗道",
+      "关于“山庄实验”的记忆之花 · 其三：消失的暗道",
       "HouJie",
       0
      ],
      [
-      "其一：辜负",
+      "相煎何急·记忆之花 · 其一：辜负",
       "HouJie",
       0
      ],
      [
-      "其二：用心悔过",
+      "白雪儿·记忆之花 · 其二：用心悔过",
       "HouJie",
       0
      ],
      [
-      "其六：最好的时候",
+      "众正道头领的记忆之花 · 其六：最好的时候",
       "HouJie",
       0
      ],
      [
-      "其五：变故",
+      "舞狮尊主的记忆之花 · 其五：变故",
       "HouJie",
       0
      ],
      [
-      "其二：同生死！",
+      "江湖人士的记忆之花 · 其二：同生死！",
       "LuJiaCun",
       1
      ],
      [
-      "其六：灭法之法",
+      "萤火的记忆之花 · 其六：灭法之法",
       "LuJiaCun",
       1
      ],
      [
-      "其三：使者",
+      "萤火的记忆之花 · 其三：使者",
       "LuJiaCun",
       1
      ],
      [
-      "其一：湖心",
+      "萤火的记忆之花 · 其一：湖心",
       "LuJiaCun",
       1
      ],
      [
-      "其二：求愿",
+      "正道大师们的记忆之花 · 其二：求愿",
       "LuJiaCun",
       1
      ],
      [
-      "其一：希望何在？",
+      "江湖人士的记忆之花 · 其一：希望何在？",
       "LuJiaCun",
       1
      ],
      [
-      "其一：正邪",
+      "正道大师们的记忆之花 · 其一：正邪",
       "LuJiaCun",
       1
      ],
      [
-      "其四：那不是我爹！",
+      "陆家村村民的记忆之花 · 其四：那不是我爹！",
       "LuJiaCun",
       1
      ],
      [
-      "其一：爱人重逢",
+      "陆家村村民的记忆之花 · 其一：爱人重逢",
       "LuJiaCun",
       1
      ],
      [
-      "其四：祸端",
+      "萤火的记忆之花 · 其四：祸端",
       "LuJiaCun",
       1
      ],
      [
-      "其二：幻术师聚落",
+      "萤火的记忆之花 · 其二：幻术师聚落",
       "LuJiaCun",
       1
      ],
      [
-      "其二：分道扬镳",
+      "“龙体”反抗者的记忆之花 · 其二：分道扬镳",
       "LuJiaCun",
       1
      ],
      [
-      "其二：是我儿吗？",
+      "陆家村村民的记忆之花 · 其二：是我儿吗？",
       "LuJiaCun",
       1
      ],
      [
-      "其三：孑然一身的解脱",
+      "陆家村村民的记忆之花 · 其三：孑然一身的解脱",
       "LuJiaCun",
       1
      ],
      [
-      "其三：阴谋",
+      "正道大师们的记忆之花 · 其三：阴谋",
       "LuJiaCun",
       1
      ],
      [
-      "其五：杳无音信",
+      "萤火的记忆之花 · 其五：杳无音信",
       "LuJiaCun",
       1
      ],
      [
-      "其二：空壳",
+      "七星弟子的记忆之花 · 其二：空壳",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其六：“公子”",
+      "七星弟子的记忆之花 · 其六：“公子”",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其五：百利无弊",
+      "七星弟子的记忆之花 · 其五：百利无弊",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其一：正道的决定",
+      "双侠的记忆之花 · 其一：正道的决定",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其四：绝境",
+      "众正道头领的记忆之花 · 其四：绝境",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其一：生离",
+      "众正道头领的记忆之花 · 其一：生离",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其一：追杀",
+      "“龙体”反抗者的记忆之花 · 其一：追杀",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其二：杀……杀！",
+      "实验受害者的记忆之花 · 其二：杀……杀！",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其一：往事",
+      "倩倩的记忆之花 · 其一：往事",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其一：有谁来……救救我？",
+      "实验受害者的记忆之花 · 其一：有谁来……救救我？",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其三：师父",
+      "倩倩的记忆之花 · 其三：师父",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其三：舍己",
+      "众正道头领的记忆之花 · 其三：舍己",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其五：末路",
+      "众正道头领的记忆之花 · 其五：末路",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其二：外壳",
+      "倩倩的记忆之花 · 其二：外壳",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其三：谁会在意？",
+      "七星弟子的记忆之花 · 其三：谁会在意？",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其四：遥遥无期",
+      "七星弟子的记忆之花 · 其四：遥遥无期",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其一：毒药还是解药？",
+      "七星弟子的记忆之花 · 其一：毒药还是解药？",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其三：求生？求死？",
+      "实验受害者的记忆之花 · 其三：求生？求死？",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其二：自己的决定",
+      "双侠的记忆之花 · 其二：自己的决定",
       "ZhengDaoDaYing",
       0
      ],
      [
-      "其二：天外之物",
+      "玄礼的记忆之花 · 其二：天外之物",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其三：归于覆没",
+      "有关“禁忌浊经”的记忆之花 · 其三：归于覆没",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其二：无上力量",
+      "有关“禁忌浊经”的记忆之花 · 其二：无上力量",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其一：玄家后人",
+      "玄礼的记忆之花 · 其一：玄家后人",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其三：“龙”与“浊”",
+      "玄礼的记忆之花 · 其三：“龙”与“浊”",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其一：危机",
+      "风雪刀客的记忆之花 · 其一：危机",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其四：中计",
+      "风雪刀客的记忆之花 · 其四：中计",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其五：狂乱",
+      "风雪刀客的记忆之花 · 其五：狂乱",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其三：深入",
+      "风雪刀客的记忆之花 · 其三：深入",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其二：追凶",
+      "风雪刀客的记忆之花 · 其二：追凶",
       "MeiGu_YiJi",
       0
      ],
      [
-      "其一：开启之日",
+      "有关“禁忌浊经”的记忆之花 · 其一：开启之日",
       "MeiGu_YiJi",
       0
      ]
@@ -3791,12 +3846,12 @@ window.PBZ_DATA = {
    {
     "zh": "破军",
     "level": 13,
-    "icon": "weapon__PoJun"
+    "key": "weapon__PoJun"
    },
    {
     "zh": "乱莺剑",
     "level": 13,
-    "icon": "weapon__LuanYing",
+    "key": "weapon__LuanYing",
     "inHand": true
    }
   ],
@@ -3804,25 +3859,25 @@ window.PBZ_DATA = {
    {
     "zh": "妙手飞刀",
     "level": 14,
-    "icon": "shaqi__MiaoShouFeiDao"
+    "key": "shaqi__MiaoShouFeiDao"
    },
    {
     "zh": "火流星",
     "level": 13,
-    "icon": "shaqi__HuoLiuXing"
+    "key": "shaqi__HuoLiuXing"
    }
   ],
   "medicines": [
    {
     "zh": "苦叶露",
     "level": 0,
-    "icon": "medicine__KuYe",
+    "key": "medicine__KuYe",
     "uses": 3
    },
    {
     "zh": "药葫芦",
     "level": 0,
-    "icon": "medicine__Hulu",
+    "key": "medicine__Hulu",
     "uses": 2
    }
   ],
@@ -3830,22 +3885,22 @@ window.PBZ_DATA = {
    {
     "zh": "妙手在握",
     "level": 1,
-    "icon": "accessory__AC_Tang"
+    "key": "accessory__AC_Tang"
    },
    {
     "zh": "筋力绑带",
     "level": 1,
-    "icon": "accessory__AC_Attack"
+    "key": "accessory__AC_Attack"
    },
    {
     "zh": "坚岩护腕",
     "level": 1,
-    "icon": "accessory__AC_ResistNonBreak"
+    "key": "accessory__AC_ResistNonBreak"
    },
    {
     "zh": "聚宝盆",
     "level": 1,
-    "icon": "accessory__AC_Loot"
+    "key": "accessory__AC_Loot"
    },
    null,
    null
@@ -3859,372 +3914,1364 @@ window.PBZ_DATA = {
   "total": 64,
   "list": [
    {
+    "key": "MainCh2-SiZhen",
     "zh": "死镇",
     "type": "故事",
     "state": "active",
+    "steps": [
+     [
+      "4",
+      "进入庞镇中心区域",
+      2
+     ],
+     [
+      "2",
+      "进入“组织”的地下酒馆",
+      2
+     ],
+     [
+      "1",
+      "找到通往后街的路",
+      1
+     ],
+     [
+      "3",
+      "穿过酒馆的通道，进入后街",
+      1
+     ]
+    ],
     "goal": "穿过酒馆的通道，进入后街",
-    "done": 2
+    "stage": 3
    },
    {
+    "key": "MainCh1-2-GangTieJuTa",
+    "zh": "钢铁巨塔",
+    "type": "故事",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "进入钢铁巨塔寻找通往追命藏身处的路",
+      2
+     ],
+     [
+      "2",
+      "与追命做个了断！",
+      2
+     ],
+     [
+      "3",
+      "穿过瀑布后方的山洞",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "MainCh1-LinZhongShaJi",
+    "zh": "林中血，镜中蛇",
+    "type": "故事",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "沿着密林中的官道前往庞镇",
+      2
+     ],
+     [
+      "2",
+      "继续寻找别的进入庞镇的方法",
+      2
+     ],
+     [
+      "3",
+      "穿过血色森林，到达陆家村",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "MainCh1-NiLiuErShang",
+    "zh": "逆流而上",
+    "type": "故事",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "沿着溪流而上",
+      2
+     ],
+     [
+      "S1",
+      "向断墙前的守备队员通报",
+      2
+     ],
+     [
+      "S2",
+      "进入正道小队固守的驿站中",
+      2
+     ],
+     [
+      "S3",
+      "用巨斧劈开铁链障碍继续前进",
+      2
+     ],
+     [
+      "2",
+      "找到大瀑布的所在",
+      2
+     ],
+     [
+      "3",
+      "继续寻找大瀑布",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "MainCh1-ShiXinCun",
+    "zh": "失心村",
+    "type": "故事",
+    "state": "done",
+    "steps": [
+     [
+      "S1",
+      "找到三名大师的肉身并让他们安息",
+      2
+     ],
+     [
+      "1",
+      "在陆家村中找到通往庞镇的路",
+      2
+     ],
+     [
+      "2",
+      "进入陆家村水井",
+      2
+     ],
+     [
+      "3",
+      "从升降机上去一探究竟",
+      2
+     ],
+     [
+      "4",
+      "使用眼珠打开四十四号人偶锁",
+      2
+     ],
+     [
+      "5",
+      "进入庞镇",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "MainCh2-XinZhiZongJi",
+    "zh": "心之踪迹",
+    "type": "故事",
+    "state": "none",
+    "stepCount": 7
+   },
+   {
+    "key": "MainCh3-LongYuZuo",
+    "zh": "断魂",
+    "type": "故事",
+    "state": "none",
+    "stepCount": 1
+   },
+   {
+    "key": "MainCh3-PoJu",
+    "zh": "破局",
+    "type": "故事",
+    "state": "none",
+    "stepCount": 7
+   },
+   {
+    "key": "HongFangZi",
     "zh": "红房子",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "S2",
+      "在未来探索中留意进入红房子的办法",
+      1
+     ],
+     [
+      "S1",
+      "“红房子”中有梦差的秘密",
+      1
+     ],
+     [
+      "1",
+      "使用人偶舌头进入红房子",
+      0
+     ]
+    ],
     "goal": "“红房子”中有梦差的秘密",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "HuanShuPiPa",
     "zh": "幻术琵琶",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "S1",
+      "在庞镇找到幻鬼",
+      2
+     ],
+     [
+      "1",
+      "找到弦者琵琶的琴头，琴弦和背板",
+      1,
+      0,
+      3
+     ],
+     [
+      "S2",
+      "开船前往梅谷湖以北进行探查",
+      1
+     ],
+     [
+      "2",
+      "让幻鬼修复幻术琵琶",
+      0
+     ],
+     [
+      "3",
+      "在梅谷湖的幻境之门弹奏琵琶",
+      0
+     ]
+    ],
     "goal": "开船前往梅谷湖以北进行探查",
-    "done": 1
+    "stage": 2
    },
    {
+    "key": "HuXinMiMi",
     "zh": "湖心秘密",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "找到幻术师萤火的记忆之花",
+      2
+     ],
+     [
+      "S4",
+      "找到带有符印的稻草人，击败藏匿的“灭法之法”",
+      1,
+      1,
+      4
+     ],
+     [
+      "2",
+      "进入荡秽的藏身之处",
+      1
+     ],
+     [
+      "3",
+      "找到进入湖心的方法",
+      0
+     ],
+     [
+      "4",
+      "摧毁湖心“仪式”！",
+      0
+     ],
+     [
+      "S1",
+      "收集四个“灭法之法”面具并进入“禁忌遗迹”",
+      0
+     ],
+     [
+      "S2",
+      "在红房子寻找水晶人偶眼珠【阳】",
+      0
+     ],
+     [
+      "S3",
+      "寻找九十九号人偶并镶入水晶眼珠",
+      0
+     ],
+     [
+      "2-1",
+      "深入峡谷，找到荡秽的所在",
+      0
+     ]
+    ],
     "goal": "进入荡秽的藏身之处",
-    "done": 1
+    "stage": 2
    },
    {
+    "key": "JiGuanChuan",
     "zh": "机关船",
     "type": "迷局",
     "state": "active",
-    "done": 0
+    "steps": [
+     [
+      "S1",
+      "找到船老大的机关船",
+      1
+     ],
+     [
+      "1",
+      "收集两个杀气改造核心",
+      0
+     ],
+     [
+      "S2",
+      "寻找船老大的制作笔录",
+      0
+     ],
+     [
+      "2",
+      "将杀气核心装在机关船上",
+      0
+     ]
+    ],
+    "goal": "找到船老大的机关船",
+    "stage": 1
    },
    {
+    "key": "KunLunSanJie",
     "zh": "昆仑三杰",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "S1",
+      "昆仑三杰究竟发生了什么？",
+      1
+     ],
+     [
+      "S3",
+      "在庞镇找到魏三船",
+      1
+     ],
+     [
+      "S2",
+      "前往昆仑三杰带领群雄抗击怪面的正道大营",
+      1
+     ],
+     [
+      "1",
+      "打开正道大营的外门并进入",
+      0
+     ],
+     [
+      "2",
+      "前往正道大营深处的校场",
+      0
+     ],
+     [
+      "3",
+      "登上山顶寻找荒行子",
+      0
+     ],
+     [
+      "4",
+      "进入宗祠面对荒行子",
+      0
+     ],
+     [
+      "5",
+      "使用血滴子打开娘娘像基座上的机关",
+      0
+     ],
+     [
+      "S4",
+      "进入枷笼山寻找荒行子",
+      0
+     ]
+    ],
     "goal": "前往昆仑三杰带领群雄抗击怪面的正道大营",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "QiShengHeLai",
     "zh": "泣声何来",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "找到哭声的来历",
+      2
+     ],
+     [
+      "2",
+      "哭泣声似乎来自这片森林的最深处",
+      2
+     ],
+     [
+      "S1",
+      "弦者在北边的山中？",
+      1
+     ],
+     [
+      "3",
+      "登上顶峰的“宗祠”寻找哭声的来源",
+      0
+     ],
+     [
+      "4",
+      "进入“宗祠”的地下",
+      0
+     ]
+    ],
     "goal": "弦者在北边的山中？",
-    "done": 2
+    "stage": 3
    },
    {
+    "key": "RenOuZhongShu",
     "zh": "梦差幻境",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "打开通往梦差幻境的全部三扇门",
+      1,
+      1,
+      3
+     ]
+    ],
     "goal": "打开通往梦差幻境的全部三扇门",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "SanMianHunDun",
     "zh": "三面混沌",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "S1",
+      "那有三张面孔的人偶究竟是什么东西？",
+      1
+     ],
+     [
+      "1",
+      "以炽刃击败逃往镜林的三面魔偶",
+      0
+     ],
+     [
+      "S2",
+      "查出三面魔偶的信息，未来再击败她",
+      0
+     ],
+     [
+      "S3",
+      "在戏梦山庄内搜寻魔偶其他的记忆之花",
+      0
+     ],
+     [
+      "S4",
+      "回到溪谷，击败隐匿圣母像裂缝中的三面魔偶",
+      0
+     ],
+     [
+      "S5",
+      "穿行到“镜林入口”",
+      0
+     ],
+     [
+      "S7",
+      "所谓“三面魔偶”，究竟是什么东西？",
+      0
+     ],
+     [
+      "S6",
+      "往镜林深处进发",
+      0
+     ]
+    ],
     "goal": "那有三张面孔的人偶究竟是什么东西？",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "XueMaiJueXing",
     "zh": "血脉觉醒",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "找到五处龙柱，并完成所有试炼",
+      1,
+      0,
+      5
+     ],
+     [
+      "S1",
+      "有进一步发现后再回到龙柱",
+      0
+     ],
+     [
+      "S2",
+      "回到龙柱处查探一番",
+      0
+     ]
+    ],
     "goal": "找到五处龙柱，并完成所有试炼",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "XueRouHua",
     "zh": "血肉花",
     "type": "迷局",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "帮助玉儿找到“血肉之花”",
+      2
+     ],
+     [
+      "S2",
+      "将血肉花交给玉儿",
+      2
+     ],
+     [
+      "S1",
+      "如果到达了庞镇，就回来接玉儿回家吧",
+      2
+     ],
+     [
+      "2",
+      "前往查看玉儿父亲的状况",
+      1
+     ]
+    ],
     "goal": "前往查看玉儿父亲的状况",
-    "done": 3
+    "stage": 4
    },
    {
+    "key": "XuKongHuanXiang",
+    "zh": "虚空幻象",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "在森林深处找到虚空幻象",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "XiLouFeiXu",
+    "zh": "浮华引",
+    "type": "迷局",
+    "state": "none",
+    "stepCount": 2
+   },
+   {
+    "key": "LanJiaGongZi",
     "zh": "兰家大少",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "打通飞贼密道后，再回来与兰少狄见面",
+      2
+     ],
+     [
+      "2",
+      "返回村口与兰少狄见面，告知其密道已通",
+      2
+     ],
+     [
+      "3",
+      "在庞镇找到兰氏大宅，与兰少狄见面",
+      1
+     ],
+     [
+      "4",
+      "触碰任意铃铛后，回到兰宅调查",
+      0
+     ],
+     [
+      "5",
+      "前往兰宅与兰少狄详谈",
+      0
+     ]
+    ],
     "goal": "在庞镇找到兰氏大宅，与兰少狄见面",
-    "done": 2,
+    "stage": 3,
     "tracked": true
    },
    {
+    "key": "BaiShanMiWen",
     "zh": "白山秘闻",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "S1",
+      "到山间小屋中调查孟小师妹的踪迹",
+      2
+     ],
+     [
+      "1",
+      "前往正道大营寻找白山派掌门的下落",
+      1
+     ],
+     [
+      "2",
+      "查看山道尽头毕桃桃的肉身",
+      0
+     ],
+     [
+      "3",
+      "找到并击败毕桃桃的人偶",
+      0
+     ]
+    ],
     "goal": "前往正道大营寻找白山派掌门的下落",
-    "done": 1
+    "stage": 2
    },
    {
+    "key": "BuMieXiaDan",
     "zh": "不灭侠胆",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "S1",
+      "见过剑阵的领头人后，回到“组织”酒馆与狼头领一叙",
+      1
+     ],
+     [
+      "1",
+      "助尚在挣扎的正道高手解脱，铭记他们不灭的“侠胆”",
+      0
+     ]
+    ],
     "goal": "见过剑阵的领头人后，回到“组织”酒馆与狼头领一叙",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "DaHuang",
     "zh": "大黄",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "找到走失的猎犬",
+      1
+     ]
+    ],
     "goal": "找到走失的猎犬",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "DaoJianFoXin",
     "zh": "道剑佛心",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "前往庞镇后街的铁匠铺中寻找青铜精华",
+      1
+     ],
+     [
+      "2",
+      "使用青铜精华给天玄青铜剑铸魂",
+      0
+     ],
+     [
+      "3",
+      "前往“组织”酒馆与毕狄道长一叙",
+      0
+     ]
+    ],
     "goal": "前往庞镇后街的铁匠铺中寻找青铜精华",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "FangKuai",
     "zh": "方块",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "S1",
+      "在梅谷湖上找到渔夫失踪的两个同伴",
+      1,
+      0,
+      2
+     ],
+     [
+      "1",
+      "询问幻鬼获得关于方块的更多信息",
+      0
+     ],
+     [
+      "S2",
+      "回到酒馆告知渔夫其同伴的境况",
+      0
+     ]
+    ],
     "goal": "在梅谷湖上找到渔夫失踪的两个同伴",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "GeJueXieZi",
     "zh": "隔绝楔子",
     "type": "异闻",
     "state": "active",
-    "done": 2
+    "steps": [
+     [
+      "1",
+      "帮助友善的鬼差找到浑源石（悲泣溪谷）",
+      2
+     ],
+     [
+      "1-1",
+      "将找到的浑源石交给鬼差（悲泣溪谷）",
+      2
+     ],
+     [
+      "S1",
+      "再次与友善的鬼差见面",
+      1
+     ],
+     [
+      "2",
+      "帮助友善鬼差找到浑源石（庞镇）",
+      0
+     ],
+     [
+      "3",
+      "帮助友善鬼差找到浑源石（血色森林）",
+      0
+     ],
+     [
+      "S2",
+      "再次与鬼斩客见面",
+      0
+     ],
+     [
+      "2-1",
+      "将找到的浑源石交给友善的鬼差（庞镇）",
+      0
+     ],
+     [
+      "3-1",
+      "将找到的浑源石交给友善的鬼差（血色森林）",
+      0
+     ]
+    ],
+    "goal": "再次与友善的鬼差见面",
+    "stage": 3
    },
    {
+    "key": "GuiTu",
     "zh": "归途",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "打通飞贼密道后，再回来与老根头见面",
+      2
+     ],
+     [
+      "2",
+      "返回村口与老根头见面，告知其密道已通",
+      2
+     ],
+     [
+      "3-A",
+      "在庞镇后街找到老根头的故屋，查看老太婆的下落",
+      1
+     ],
+     [
+      "3-B",
+      "老根头自行进入了庞镇，他会遭遇危险吗？",
+      0
+     ],
+     [
+      "4",
+      "将木梳子拿给陆家村村口的老根头",
+      0
+     ]
+    ],
     "goal": "在庞镇后街找到老根头的故屋，查看老太婆的下落",
-    "done": 2
+    "stage": 3
    },
    {
+    "key": "XiaoCui",
     "zh": "小翠",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "找到小翠的爷爷",
+      1
+     ],
+     [
+      "2",
+      "打开上山的门",
+      0
+     ],
+     [
+      "2-ex",
+      "陆三迁会到达宗祠吗？",
+      0
+     ],
+     [
+      "3",
+      "救出牢笼中的陆三迁",
+      0
+     ],
+     [
+      "4-A",
+      "陆三迁喝下了无根仙露，以后会再遇见他吗？",
+      0
+     ],
+     [
+      "4-B",
+      "陆三迁命不久矣，以后会再遇见他吗？",
+      0
+     ],
+     [
+      "5",
+      "找到小翠的父母",
+      0
+     ],
+     [
+      "6",
+      "找到陆三迁的孙女小翠",
+      0
+     ]
+    ],
     "goal": "找到小翠的爷爷",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "ZaiHuiXiongZhang",
     "zh": "再会兄长",
     "type": "异闻",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "找到阿袖的兄长阿瑾的下落",
+      1
+     ],
+     [
+      "S1",
+      "阿袖的兄长阿瑾游荡在梅谷湖畔的陆家村浅滩上",
+      1
+     ]
+    ],
     "goal": "阿袖的兄长阿瑾游荡在梅谷湖畔的陆家村浅滩上",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "DaoYiYouDao",
+    "zh": "盗亦有道",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "将“滑溜手”血书交给他的兄弟“梁上君”",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "JianXiYiShi",
+    "zh": "见习医师",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "在悲泣溪谷中，找到玉儿药方上的三味药材",
+      2
+     ],
+     [
+      "2",
+      "将三味药材带给玉儿",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "JiuSiFuShang",
+    "zh": "救死扶伤",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "前往《失散贼兄记录》所记地点，救治飞贼",
+      2
+     ],
+     [
+      "2",
+      "已救治所有伤员飞贼，回到飞贼聚集的营地告知玉儿",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "NanYanZhiYin",
+    "zh": "难言之隐",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "驿站被铁链封锁的院落中，藏着什么秘密？",
+      2
+     ],
+     [
+      "2",
+      "调查驿站被铁链封锁的院落",
+      2
+     ],
+     [
+      "3",
+      "探究正道弟子沦为怪面的真相",
+      2
+     ],
+     [
+      "S1",
+      "质询队长，探究正道弟子涉嫌杀气改造的真相",
+      2
+     ],
+     [
+      "4",
+      "前往杀气塔外围，把队长的手令交给他的副官",
+      2
+     ],
+     [
+      "5",
+      "向队长揭示顾凌然的罪行",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "QingLiMenHu",
+    "zh": "清理门户",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "代老弓手斩除恶弓手营地中的不肖弟子",
+      2
+     ],
+     [
+      "2",
+      "将断弦的羽弓交给驿站的老弓手",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "RenOuMuXin",
+    "zh": "人偶木心",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "将歌女人偶的书信交给她的沛郎",
+      2
+     ],
+     [
+      "2",
+      "歌女人偶与“沛郎”二人会终成眷属吗？",
+      2
+     ],
+     [
+      "3",
+      "回报幽蓝萤火之庙前的歌女人偶",
+      2
+     ],
+     [
+      "S1",
+      "找到“沛郎”的肉身",
+      0
+     ]
+    ]
+   },
+   {
+    "key": "TouPaiHuaDan",
+    "zh": "头牌花旦",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "到庞镇戏台旁的小巷中，引出天香阁门童",
+      2
+     ],
+     [
+      "2",
+      "进入天香阁",
+      2
+     ],
+     [
+      "3",
+      "找到头牌花旦的舞扇",
+      2
+     ],
+     [
+      "4",
+      "将舞扇交给酒馆中的头牌花旦人偶",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "XiongFu",
+    "zh": "凶斧",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "S1",
+      "查明关于“四凶斧”的来龙去脉",
+      2
+     ],
+     [
+      "S2",
+      "斩杀已成为怪面的“斧老大”彭猛",
+      2
+     ],
+     [
+      "1",
+      "收集正道高层污蔑四斧兄弟的罪证",
+      2
+     ],
+     [
+      "2",
+      "将正道高层的罪证交给庞镇中的八卦童子",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "YiGeBuLiu",
+    "zh": "一个不留",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "回到悲泣溪谷驿站和血色森林营地查看情况",
+      2
+     ],
+     [
+      "3",
+      "回到血色森林的营地查看飞贼们的状况",
+      2
+     ],
+     [
+      "3-1",
+      "将飞贼的遗物交予他的同道保管",
+      2
+     ],
+     [
+      "2",
+      "回到溪谷找到苦叶寺僧人慧觉",
+      2
+     ],
+     [
+      "2-1",
+      "将慧觉的遗物交予他的同门保管",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "BaiXue",
+    "zh": "白雪儿",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 3
+   },
+   {
+    "key": "CanCunZhiWu",
+    "zh": "残存之物",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 1
+   },
+   {
+    "key": "CiMuXin",
+    "zh": "慈母心",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 1
+   },
+   {
+    "key": "DuanZhi",
+    "zh": "断指",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 3
+   },
+   {
+    "key": "FengChe",
+    "zh": "风车",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 2
+   },
+   {
+    "key": "JiangHuRenShi",
+    "zh": "横刀",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 1
+   },
+   {
+    "key": "LiuYi",
+    "zh": "英雄悲歌",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 3
+   },
+   {
+    "key": "MoJiaoZhiNv",
+    "zh": "魔教之女",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 2
+   },
+   {
+    "key": "QuanXin",
+    "zh": "拳心",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 1
+   },
+   {
+    "key": "RuMengQiZi",
+    "zh": "入梦祈子",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 2
+   },
+   {
+    "key": "WuXiangWang",
+    "zh": "勿相忘",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 2
+   },
+   {
+    "key": "XiangJianHeJi",
+    "zh": "相煎何急",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 1
+   },
+   {
+    "key": "XiaoXue",
+    "zh": "崇拜大侠的小雪",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 2
+   },
+   {
+    "key": "YiBiZhiDao",
+    "zh": "以彼之道",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 1
+   },
+   {
+    "key": "YongShengDaoZhu",
+    "zh": "赎罪名单",
+    "type": "异闻",
+    "state": "none",
+    "stepCount": 2
+   },
+   {
+    "key": "JiaoTuSanKu",
     "zh": "狡兔三窟",
     "type": "收集",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "找到小张在血色森林的藏宝据点",
+      2
+     ],
+     [
+      "2",
+      "找到小张藏匿于各地的分身",
+      1,
+      2,
+      5
+     ]
+    ],
     "goal": "找到小张藏匿于各地的分身",
-    "done": 1
+    "stage": 2
    },
    {
+    "key": "MiaoShouKongKong",
     "zh": "妙手空空",
     "type": "收集",
     "state": "active",
-    "done": 4
+    "steps": [
+     [
+      "1",
+      "集齐血色森林中的奇珍异宝",
+      2
+     ],
+     [
+      "1-1",
+      "将血色森林的奇珍异宝带给妙手小张",
+      2
+     ],
+     [
+      "3",
+      "集齐陆家村中的奇珍异宝",
+      2
+     ],
+     [
+      "3-1",
+      "将陆家村的奇珍异宝带给妙手小张",
+      2
+     ],
+     [
+      "4",
+      "集齐庞镇中的奇珍异宝",
+      0
+     ],
+     [
+      "5",
+      "集齐梅谷湖一带的奇珍异宝",
+      0
+     ],
+     [
+      "6",
+      "集齐戏梦山庄中的奇珍异宝",
+      0
+     ],
+     [
+      "4-1",
+      "将庞镇的奇珍异宝带给妙手小张",
+      0
+     ],
+     [
+      "5-1",
+      "将梅谷湖一带的奇珍异宝带给妙手小张",
+      0
+     ],
+     [
+      "6-1",
+      "将戏梦山庄的奇珍异宝带给妙手小张",
+      0
+     ]
+    ],
+    "stage": 5
    },
    {
+    "key": "RongShuZhiXin",
     "zh": "榕树之心",
     "type": "收集",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "找到并调查各地的人面大榕树",
+      1,
+      1,
+      5
+     ]
+    ],
     "goal": "找到并调查各地的人面大榕树",
-    "done": 0
+    "stage": 1
    },
    {
+    "key": "WuShiZunZhu",
     "zh": "舞狮馆深处",
     "type": "收集",
     "state": "active",
+    "steps": [
+     [
+      "1",
+      "收集舞狮尊主的记忆之花",
+      1,
+      3,
+      6
+     ]
+    ],
     "goal": "收集舞狮尊主的记忆之花",
-    "done": 0
+    "stage": 1
    },
    {
-    "zh": "钢铁巨塔",
-    "type": "故事",
-    "state": "done"
-   },
-   {
-    "zh": "林中血，镜中蛇",
-    "type": "故事",
-    "state": "done"
-   },
-   {
-    "zh": "逆流而上",
-    "type": "故事",
-    "state": "done"
-   },
-   {
-    "zh": "失心村",
-    "type": "故事",
-    "state": "done"
-   },
-   {
-    "zh": "虚空幻象",
-    "type": "迷局",
-    "state": "done"
-   },
-   {
-    "zh": "盗亦有道",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
-    "zh": "见习医师",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
-    "zh": "救死扶伤",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
-    "zh": "难言之隐",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
-    "zh": "清理门户",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
-    "zh": "人偶木心",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
-    "zh": "头牌花旦",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
-    "zh": "凶斧",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
-    "zh": "一个不留",
-    "type": "异闻",
-    "state": "done"
-   },
-   {
+    "key": "ShaoZhu",
     "zh": "少主",
     "type": "收集",
-    "state": "done"
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "调查沐小葵留下的绸带",
+      2
+     ]
+    ]
    },
    {
+    "key": "XianYin",
     "zh": "弦音",
     "type": "收集",
-    "state": "done"
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "收集虚空与弦者的记忆之花",
+      2
+     ]
+    ]
    },
    {
-    "zh": "心之踪迹",
-    "type": "故事",
-    "state": "none"
-   },
-   {
-    "zh": "断魂",
-    "type": "故事",
-    "state": "none"
-   },
-   {
-    "zh": "破局",
-    "type": "故事",
-    "state": "none"
-   },
-   {
-    "zh": "浮华引",
-    "type": "迷局",
-    "state": "none"
-   },
-   {
-    "zh": "白雪儿",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "残存之物",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "慈母心",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "断指",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "风车",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "横刀",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "英雄悲歌",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "魔教之女",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "拳心",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "入梦祈子",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "勿相忘",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "相煎何急",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "崇拜大侠的小雪",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "以彼之道",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
-    "zh": "赎罪名单",
-    "type": "异闻",
-    "state": "none"
-   },
-   {
+    "key": "BaiYing",
     "zh": "白影",
     "type": "收集",
-    "state": "none"
+    "state": "none",
+    "stepCount": 1
    },
    {
+    "key": "LongZhu",
     "zh": "龙柱",
     "type": "收集",
-    "state": "none"
+    "state": "none",
+    "stepCount": 1
    },
    {
+    "key": "QiXingJianZhen",
     "zh": "七星剑阵",
     "type": "收集",
-    "state": "none"
+    "state": "none",
+    "stepCount": 1
    },
    {
+    "key": "ZhengYiMengChen",
     "zh": "正义蒙尘",
     "type": "收集",
-    "state": "none"
+    "state": "none",
+    "stepCount": 1
    }
   ]
  }

@@ -196,14 +196,90 @@
   .gear { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 150px)); gap: 10px; }
 
   .quests { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-  .quests li { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; padding: 11px 2px; border-bottom: 1px solid var(--line); }
-  .quests .tag { align-self: start; margin-top: 3px; padding: 0 7px; border: 1px solid var(--line); border-radius: 3px; color: var(--muted); font-size: 11.5px; white-space: nowrap; }
+  .quests > li { border-bottom: 1px solid var(--line); }
   .quests .q { font-family: var(--display); font-size: 18px; }
   .quests .q em { margin-left: 8px; font-family: var(--body); font-style: normal; font-size: 11.5px; color: var(--gold); }
-  .quests .goal { grid-column: 2; color: var(--muted); font-size: 13px; }
+  .quests .goal { color: var(--muted); font-size: 13px; }
   .quests li.done .q, .quests li.none .q { color: var(--muted); }
   .quests li.failed .q { color: var(--blood); }
   .stats.four { grid-template-columns: repeat(4, 1fr); }
+
+  /* A tile with details opens a panel in place, across the whole row under it. */
+  .tiles, .gear { grid-auto-flow: dense; }
+  .tile[data-key] { cursor: pointer; }
+  .tile[data-key]:hover { border-color: var(--gold-dim); }
+  .tile[data-key]:focus-visible, .quests .head:focus-visible, .seg button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .tile.open { border-color: var(--gold); }
+  .panel {
+    grid-column: 1 / -1; position: relative; padding: 14px 16px 16px; border: 1px solid var(--gold-dim); border-radius: 6px;
+    background: var(--panel-2); text-align: left; font-size: 13.5px; line-height: 1.65;
+  }
+  .panel .p-head { display: flex; gap: 14px; align-items: flex-start; padding-right: 34px; }
+  .panel .p-pic { flex: none; width: 96px; height: 96px; display: grid; place-items: center; border-radius: 6px; background: radial-gradient(120% 90% at 50% 0%, #2a2520 0%, #15130f 70%); }
+  .panel .p-pic { position: relative; overflow: hidden; }
+  .panel .p-pic img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; }
+  .panel h3 { margin: 0; font-family: var(--display); font-weight: 400; font-size: 22px; line-height: 1.3; }
+  .panel h3 span { margin-left: 8px; font-family: var(--body); font-size: 13px; color: var(--gold); }
+  .panel .p-tags { color: var(--muted); font-size: 12.5px; }
+  .panel .p-intro { margin: 4px 0 0; color: var(--text); }
+  .panel .p-close {
+    position: absolute; top: 8px; right: 8px; width: 30px; height: 30px; border: 0; border-radius: 50%; cursor: pointer;
+    background: rgba(13, 12, 11, 0.6); color: var(--muted); font-size: 16px; line-height: 1;
+  }
+  .panel h4 { margin: 14px 0 4px; font-family: var(--display); font-weight: 400; font-size: 15px; color: var(--gold); }
+  .panel p { margin: 0; }
+  .panel .lore { color: var(--muted); }
+  .panel b { font-weight: 500; color: #e6c98a; }
+  .panel kbd {
+    display: inline-block; margin: 0 2px; padding: 0 6px; border: 1px solid var(--line); border-radius: 4px;
+    background: var(--bg); font: inherit; font-size: 12px; color: var(--text); white-space: nowrap;
+  }
+  .panel .attrs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .panel .attr { min-width: 110px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 6px; }
+  .panel .attr b { display: block; font-size: 18px; font-weight: 400; color: var(--text); font-variant-numeric: tabular-nums; }
+  .panel .attr span { font-size: 11.5px; color: var(--muted); }
+  .panel .attr small { display: block; font-size: 11px; color: var(--gold); }
+  .panel dl { margin: 0; }
+  .panel dt { margin-top: 6px; color: var(--text); }
+  .panel dt .lv { position: static; margin-right: 6px; padding: 0 6px; border: 1px solid var(--line); border-radius: 9px; background: none; color: var(--muted); font-size: 11.5px; }
+  .panel dt.on .lv { border-color: var(--gold-dim); color: var(--gold); }
+  .panel dt.off, .panel dt.off + dd { color: var(--faint); }
+  .panel dd { margin: 0; color: var(--muted); }
+
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .seg button { padding: 5px 14px; border: 0; background: none; color: var(--muted); font: inherit; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button[aria-pressed="true"] { background: var(--panel-2); color: var(--gold); }
+  h3.sub.type { margin-top: 26px; font-size: 20px; color: var(--text); }
+  .grp { margin: 12px 0 0; padding: 0 2px 5px; color: var(--muted); font-size: 12px; letter-spacing: 0.08em; }
+  .quests li { display: block; padding: 0; }
+  .quests .head {
+    display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; width: 100%; padding: 11px 2px;
+    border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+  }
+  .quests .head:hover .q { color: #fff; }
+  .quests .q em.stage { color: var(--muted); }
+  .quests .goal { grid-column: 1; }
+  .quests .chev { grid-row: 1 / span 2; grid-column: 2; color: var(--faint); font-size: 18px; transition: transform 0.15s; }
+  .quests li.open .chev { transform: rotate(90deg); color: var(--gold); }
+  .q-detail { padding: 2px 2px 16px 2px; }
+  .q-detail .sub-title { margin: 0 0 10px; color: var(--gold-dim); font-family: var(--display); font-size: 15px; }
+  .steps { margin: 0; padding: 0; list-style: none; }
+  .steps li { position: relative; padding: 0 0 14px 28px; border: 0; }
+  .steps li::before { content: ""; position: absolute; left: 8px; top: 20px; bottom: 0; width: 1px; background: var(--line); }
+  .steps li:last-child::before { display: none; }
+  .steps .mark {
+    position: absolute; left: 0; top: 2px; width: 17px; height: 17px; border: 1px solid var(--line); border-radius: 50%;
+    display: grid; place-items: center; font-size: 10px; color: var(--faint); background: var(--bg);
+  }
+  .steps .s2 .mark { border-color: var(--gold-dim); color: var(--gold); }
+  .steps .s1 .mark { border-color: var(--gold); background: var(--gold); color: var(--bg); }
+  .steps .t { color: var(--text); }
+  .steps .t small { margin-left: 8px; color: var(--gold); font-size: 12px; }
+  .steps .s2 .t { color: var(--muted); }
+  .steps .s0 .t { color: var(--faint); }
+  .steps .d { margin-top: 2px; color: var(--muted); font-size: 12.5px; line-height: 1.6; }
+  .steps .s0 .d { color: var(--faint); }
   .more { margin-top: 14px; color: var(--faint); font-size: 12.5px; }
 
   .empty { padding: 48px 0; text-align: center; color: var(--muted); }
@@ -255,6 +331,12 @@
     .chip { padding: 3px 8px; font-size: 12px; }
     .quests .q { font-size: 16px; }
     .quests .goal { font-size: 12.5px; }
+    .panel { padding: 10px 10px 12px; font-size: 12.5px; }
+    .panel .p-head { gap: 10px; }
+    .panel .p-pic { width: 64px; height: 64px; }
+    .panel h3 { font-size: 18px; }
+    .panel .attr { min-width: 0; flex: 1; padding: 5px 8px; }
+    h3.sub.type { margin-top: 20px; font-size: 18px; }
   }
 </style>
 </head>
@@ -292,6 +374,8 @@
 <dialog class="detail" id="detail" aria-labelledby="detail-name"></dialog>
 
 <script src="data.js"></script>
+<!-- Long texts for the detail panels. Optional: the file is not in the repository. -->
+<script src="details.js" onerror="void 0"></script>
 <script>
 (function () {
   const D = window.PBZ_DATA;
@@ -493,6 +577,91 @@
   const iconImg = (name) => `<img src="icons/${esc(name)}.webp" alt="" loading="lazy" onerror="this.remove()">`;
   const col = D.collection, gear = D.equipment, quests = D.quests;
 
+  const DETAIL = window.PBZ_DETAIL ?? { items: {}, quests: {} };
+
+  // ---- Item detail panel, opened in place under the row of the tile that was clicked ----
+  function itemPanel(key, name, level) {
+    const d = DETAIL.items[key] ?? {};
+    const kind = key.split('__')[0];
+    const has = level != null;
+    const lvText = !has ? '未取得' : kind === 'accessory' ? (level > 0 ? '打磨 ' + level : '未打磨') : kind === 'medicine' ? (level > 0 ? '强化 ' + level : '未强化') : '+' + level;
+    let html = `<div class="p-head"><div class="p-pic">${iconImg(key)}</div><div>` +
+      `<h3>${esc(name)}<span>${lvText}</span></h3>` +
+      `<div class="p-tags">${esc([d.kind, d.type].filter(Boolean).join(' · '))}</div>` +
+      (d.intro ? `<p class="p-intro">${esc(d.intro)}</p>` : '') + '</div></div>' +
+      '<button class="p-close" type="button" aria-label="收起">✕</button>';
+    if (d.attrs?.length) {
+      // The upgrade table gives an attack multiplier for each level. The product is this page's own
+      // estimate for the first value (damage), so it is marked as one.
+      const mult = has && level > 0 ? d.mult?.[level - 1] : null;
+      html += '<div class="attrs">' + d.attrs.map(([label, base], i) =>
+        `<div class="attr"><b>${base}</b><span>${esc(label)}（基础）</span>` +
+        (i === 0 && mult ? `<small>+${level} 推算 ≈ ${Math.round(base * mult)}（×${mult}）</small>` : '') + '</div>').join('') + '</div>';
+    }
+    if (d.effect) {
+      // The effect text of the current level, when the item was upgraded.
+      const now = has && level > 0 ? d.levels?.[level - 1] : null;
+      html += `<h4>效果</h4><p>${(now && now[2]) || d.effect}</p>`;
+      if (kind === 'medicine' && d.uses != null) html += `<p class="lore">可用次数 ${(now && now[1]) ?? d.uses}</p>`;
+    }
+    if (d.abilities?.length) {
+      html += '<h4>招式</h4><dl>' + d.abilities.map(([t, x]) => (t ? `<dt>${esc(t)}</dt>` : '') + `<dd>${x}</dd>`).join('') + '</dl>';
+    }
+    if (d.unlocks?.length) {
+      html += '<h4>强化解锁</h4><dl>' + d.unlocks.map(([lv, t, x]) =>
+        `<dt class="${has && level >= lv ? 'on' : 'off'}"><span class="lv">+${lv}</span>${esc(t)}</dt><dd>${x}</dd>`).join('') + '</dl>';
+    }
+    if (d.soul?.length) {
+      html += '<h4>铸魂</h4><dl>' + d.soul.map(([t, x]) => `<dt>${esc(t)}</dt><dd>${x}</dd>`).join('') + '</dl>';
+    }
+    if (d.levels?.length && kind === 'accessory') {
+      html += '<h4>打磨</h4><dl>' + d.levels.map(([lv, n, x]) =>
+        `<dt class="${has && level >= lv ? 'on' : 'off'}"><span class="lv">${lv}</span>${esc(n)}</dt><dd>${x}</dd>`).join('') + '</dl>';
+    }
+    if (d.levels?.length && kind === 'medicine') {
+      html += '<h4>强化</h4><dl>' + d.levels.map(([lv, uses, x]) =>
+        `<dt class="${has && level >= lv ? 'on' : 'off'}"><span class="lv">${lv}</span>可用 ${uses ?? '-'} 次</dt><dd>${x}</dd>`).join('') + '</dl>';
+    }
+    if (d.lore) html += `<h4>来历</h4><p class="lore">${d.lore}</p>`;
+    return html;
+  }
+  function toggleTile(tile) {
+    const grid = tile.parentNode;
+    const wasOpen = tile.classList.contains('open');
+    for (const el of document.querySelectorAll('.panel')) el.remove();
+    for (const el of document.querySelectorAll('.tile.open')) el.classList.remove('open');
+    if (wasOpen) return;
+    const panel = document.createElement('div');
+    panel.className = 'panel';
+    const level = tile.dataset.level === undefined ? null : Number(tile.dataset.level);
+    panel.innerHTML = itemPanel(tile.dataset.key, tile.dataset.name, level);
+    tile.classList.add('open');
+    grid.insertBefore(panel, tile.nextSibling);
+    panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  for (const id of ['view-collect', 'view-gear']) {
+    $(id).addEventListener('click', (e) => {
+      if (e.target.closest('.p-close')) {
+        const open = document.querySelector('.tile.open');
+        if (open) toggleTile(open);
+        return;
+      }
+      const tile = e.target.closest('.tile[data-key]');
+      if (tile) toggleTile(tile);
+    });
+    $(id).addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const tile = e.target.closest('.tile[data-key]');
+      if (!tile) return;
+      e.preventDefault();
+      toggleTile(tile);
+    });
+  }
+  // The attributes that make a tile open its detail panel.
+  const tileOpen = (key, name, level) => DETAIL.items[key]
+    ? ` data-key="${esc(key)}" data-name="${esc(name)}"${level != null ? ` data-level="${level}"` : ''} tabindex="0" role="button"`
+    : '';
+
   let openCat = store.get('pbz.cat', '');
   function renderCollect() {
     if (!col) { $('view-collect').innerHTML = '<p class="empty">没有收集数据。</p>'; return; }
@@ -515,21 +684,23 @@
       const hasIcons = c.items.some((it) => it[3]);
       detail = [...groups].map(([region, list]) => {
         const got = list.filter((it) => it[2]).length;
-        const label = (it) => esc(it[2] || reveal ? it[0] : '？？？');
+        const shown = (it) => it[2] || reveal;
+        const label = (it) => esc(shown(it) ? it[0] : '？？？');
+        // An item that is not collected opens its details only when its name is shown.
         const body = hasIcons
-          ? `<div class="tiles">${list.map((it) => `<div class="tile${it[2] ? '' : ' no'}"><div class="pic">${it[2] || reveal ? iconImg(it[3]) : '？'}</div>` +
-              `<div class="cap">${label(it)}</div></div>`).join('')}</div>`
+          ? `<div class="tiles">${list.map((it) => `<div class="tile${it[2] ? '' : ' no'}"${shown(it) ? tileOpen(it[3], it[0], it[2] ? (it[4] ?? 0) : null) : ''}>` +
+              `<div class="pic">${shown(it) ? iconImg(it[3]) : '？'}</div><div class="cap">${label(it)}</div></div>`).join('')}</div>`
           : `<div class="chips">${list.map((it) => `<span class="chip${it[2] ? '' : ' no'}">${label(it)}</span>`).join('')}</div>`;
         return `<h3 class="sub">${esc(region)}<span>${got}/${list.length}</span></h3>${body}`;
       }).join('');
     }
     $('view-collect').innerHTML =
       `<h2 class="sec">全收集进度<span><b>${col.cur}</b> /${col.total} · ${pct}%</span></h2>` +
-      `<div class="cats">${cats}</div>` +
-      `<div class="bar" style="margin-top:14px"><span>${c ? esc(c.zh) + ' ' + c.cur + '/' + c.total : ''}</span>` +
-      `<label class="toggle"><input type="checkbox" id="reveal2"${reveal ? ' checked' : ''}><span>显示未收集的名字（剧透）</span></label></div>` +
-      detail;
+      `<div class="bar"><span>${c ? esc(c.zh) + ' ' + c.cur + '/' + c.total + (hasDetail(c) ? ' · 点道具看详情' : '') : '点一个分类看明细'}</span>` +
+      `<label class="toggle"><input type="checkbox" id="reveal2"${reveal ? ' checked' : ''}><span>显示未收集的道具（剧透）</span></label></div>` +
+      `<div class="cats">${cats}</div>` + (c ? detail : '');
   }
+  const hasDetail = (c) => c.items.some((it) => it[3] && DETAIL.items[it[3]]);
   $('view-collect').addEventListener('click', (e) => {
     const btn = e.target.closest('.cat');
     if (!btn) return;
@@ -549,35 +720,95 @@
   function renderGear() {
     if (!gear) { $('view-gear').innerHTML = '<p class="empty">没有装备数据。</p>'; return; }
     const tile = (g, kind) => g
-      ? `<div class="tile"><div class="pic">${g.icon ? iconImg(g.icon) : esc(glyph(g.zh))}</div>` +
+      ? `<div class="tile"${tileOpen(g.key, g.zh, g.level ?? 0)}><div class="pic">${iconImg(g.key)}</div>` +
         (g.level != null && (kind === 'weapon' || g.level > 0) ? `<span class="lv">${kind === 'weapon' ? '+' : kind === 'medicine' ? '强化 ' : '打磨 '}${g.level}</span>` : '') +
         (g.inHand ? '<span class="hand">手持</span>' : '') +
         `<div class="cap">${esc(g.zh)}${g.uses != null ? `<small>可用 ${g.uses} 次</small>` : ''}</div></div>`
       : '<div class="tile no slot"><div class="pic">空</div><div class="cap">未装备</div></div>';
     const group = (title, list, kind) => `<h3 class="sub">${title}</h3><div class="gear">${list.map((g) => tile(g, kind)).join('')}</div>`;
-    $('view-gear').innerHTML = '<h2 class="sec">当前装备</h2>' +
+    $('view-gear').innerHTML = '<h2 class="sec">当前装备<span>点一件装备看详情</span></h2>' +
       group('武器', gear.weapons, 'weapon') + group('影之武装', gear.shaqi, 'weapon') +
       group('药瓶', gear.medicines, 'medicine') + group('饰品', gear.accessories, 'accessory');
   }
 
+  // ---- Quests: grouped by kind, then by state; a row opens its steps in place ----
+  const QUEST_TYPES = ['故事', '迷局', '异闻', '收集'];
+  const QUEST_STATES = [['active', '进行中'], ['failed', '已失败'], ['done', '已完成'], ['none', '未记录']];
+  let questFilter = store.get('pbz.qfilter', 'all');
+  const openQuests = new Set();
+  function questDetail(q, reveal) {
+    const d = DETAIL.quests[q.key] ?? { steps: {} };
+    const MARK = ['', '▸', '✓'];
+    const steps = (q.steps ?? []).map(([id, target, state, done, total]) => {
+      // A step that was not reached stays hidden, so the page gives nothing away.
+      const shown = state > 0 || reveal;
+      const count = state === 1 && total ? `<small>${done}/${total}</small>` : '';
+      const note = state === 1 ? '<small>当前</small>' : '';
+      return `<li class="s${state}"><span class="mark">${MARK[state]}</span>` +
+        `<div class="t">${shown ? esc(target) : '？？？'}${note}${count}</div>` +
+        (shown && d.steps[id] ? `<div class="d">${d.steps[id]}</div>` : '') + '</li>';
+    }).join('');
+    const hiddenCount = (q.steps ?? []).filter((x) => x[2] === 0).length;
+    return `<div class="q-detail">${d.sub ? `<p class="sub-title">${esc(d.sub)}</p>` : ''}` +
+      (steps ? `<ol class="steps">${steps}</ol>` : '<p class="more">这个任务还没有记录。</p>') +
+      (hiddenCount && !reveal ? `<p class="more">未到达的 ${hiddenCount} 个阶段已隐藏${q.state === 'done' ? '（任务已完成，这些是没有走的分支）' : ''}。勾选剧透开关后显示。</p>` : '') +
+      '</div>';
+  }
   function renderQuests() {
     if (!quests) { $('view-quest').innerHTML = '<p class="empty">没有任务数据。</p>'; return; }
     const reveal = $('reveal').checked;
-    const item = (q) => `<li class="${q.state}"><span class="tag">${esc(q.type)}</span>` +
-      `<span class="q">${esc(q.zh)}${q.tracked ? '<em>追踪中</em>' : ''}${q.state === 'failed' ? '<em>失败</em>' : ''}</span>` +
-      (q.goal ? `<span class="goal">${esc(q.goal)}</span>` : '') + '</li>';
-    const of = (state) => quests.list.filter((q) => q.state === state);
-    const block = (title, list) => list.length
-      ? `<h3 class="sub">${title}<span>${list.length}</span></h3><ul class="quests">${list.map(item).join('')}</ul>` : '';
-    const hiddenNote = quests.none ? `<p class="more">还有 ${quests.none} 个任务未记录。勾选「显示未遇到的首领名字（剧透）」后会列出名字。</p>` : '';
+    const item = (q) => {
+      const open = openQuests.has(q.key);
+      const stage = q.state === 'active' && q.stage ? `<em class="stage">阶段 ${q.stage}</em>` : '';
+      return `<li class="${q.state}${open ? ' open' : ''}"><button class="head" type="button" data-q="${esc(q.key)}" aria-expanded="${open}">` +
+        `<span class="q">${esc(q.zh)}${stage}${q.tracked ? '<em>追踪中</em>' : ''}</span>` +
+        (q.goal ? `<span class="goal">${esc(q.goal)}</span>` : '') + '<span class="chev" aria-hidden="true">›</span></button>' +
+        (open ? questDetail(q, reveal) : '') + '</li>';
+    };
+    const wanted = (q) => (questFilter === 'all' ? (q.state !== 'none' || reveal) : q.state === questFilter);
+    const sections = QUEST_TYPES.map((type) => {
+      const all = quests.list.filter((q) => q.type === type);
+      const groups = QUEST_STATES.map(([state, zh]) => {
+        const list = all.filter((q) => q.state === state && wanted(q));
+        return list.length ? `<div class="grp">${zh} · ${list.length}</div><ul class="quests">${list.map(item).join('')}</ul>` : '';
+      }).join('');
+      if (!groups) return '';
+      const done = all.filter((q) => q.state === 'done').length;
+      return `<h3 class="sub type">${type}<span>完成 ${done}/${all.length}</span></h3>${groups}`;
+    }).join('');
+    const seg = [['all', '全部'], ['active', '进行中'], ['done', '已完成']].map(([id, zh]) =>
+      `<button type="button" data-qf="${id}" aria-pressed="${id === questFilter}">${zh}</button>`).join('');
     $('view-quest').innerHTML = '<h2 class="sec">任务进度</h2>' +
       `<section class="stats four"><div class="stat"><b>${quests.done}</b><span>已完成</span></div>` +
       `<div class="stat"><b>${quests.active}</b><span>进行中</span></div>` +
       `<div class="stat"><b>${quests.failed}</b><span>已失败</span></div>` +
       `<div class="stat"><b>${quests.none}</b><span>未记录</span></div></section>` +
-      block('进行中的任务', of('active')) + block('已失败', of('failed')) + block('已完成', of('done')) +
-      (reveal ? block('未记录', of('none')) : hiddenNote);
+      `<div class="bar"><div class="seg" role="group" aria-label="筛选">${seg}</div>` +
+      `<label class="toggle"><input type="checkbox" id="reveal3"${reveal ? ' checked' : ''}><span>显示未记录的任务和未到达的阶段（剧透）</span></label></div>` +
+      (sections || '<p class="empty">这里没有任务。</p>');
   }
+  $('view-quest').addEventListener('click', (e) => {
+    const f = e.target.closest('button[data-qf]');
+    if (f) {
+      questFilter = f.dataset.qf;
+      store.set('pbz.qfilter', questFilter);
+      renderQuests();
+      return;
+    }
+    const head = e.target.closest('.head[data-q]');
+    if (!head) return;
+    const key = head.dataset.q;
+    if (openQuests.has(key)) openQuests.delete(key); else openQuests.add(key);
+    renderQuests();
+  });
+  $('view-quest').addEventListener('change', (e) => {
+    if (e.target.id !== 'reveal3') return;
+    $('reveal').checked = e.target.checked;
+    store.set('pbz.reveal', e.target.checked ? '1' : '0');
+    render();
+    renderCollect();
+    renderQuests();
+  });
 
   const VIEWS = [
     ['boss', '首领', () => { const c = bosses.filter((b) => b.counted); return c.filter((b) => b.state === 'won').length + '/' + c.length; }],
