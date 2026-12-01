@@ -250,7 +250,15 @@
   .seg button { padding: 5px 14px; border: 0; background: none; color: var(--muted); font: inherit; cursor: pointer; }
   .seg button + button { border-left: 1px solid var(--line); }
   .seg button[aria-pressed="true"] { background: var(--panel-2); color: var(--gold); }
-  h3.sub.type { margin-top: 26px; font-size: 20px; color: var(--text); }
+  /* Each quest kind has its own colour: story gold, maze purple, rumour teal, collection green. */
+  h3.sub.type {
+    --kind: var(--gold); margin-top: 28px; padding: 6px 12px; font-size: 21px; color: var(--kind);
+    border-left: 3px solid var(--kind); border-radius: 0 6px 6px 0;
+    background: linear-gradient(90deg, color-mix(in srgb, var(--kind) 16%, transparent), transparent 70%);
+  }
+  h3.sub.type.k1 { --kind: #b79ae0; }
+  h3.sub.type.k2 { --kind: #6fc3c0; }
+  h3.sub.type.k3 { --kind: #9fc76a; }
   .grp { margin: 12px 0 0; padding: 0 2px 5px; color: var(--muted); font-size: 12px; letter-spacing: 0.08em; }
   .quests li { display: block; padding: 0; }
   .quests .head {
@@ -336,7 +344,7 @@
     .panel .p-pic { width: 64px; height: 64px; }
     .panel h3 { font-size: 18px; }
     .panel .attr { min-width: 0; flex: 1; padding: 5px 8px; }
-    h3.sub.type { margin-top: 20px; font-size: 18px; }
+    h3.sub.type { margin-top: 22px; padding: 5px 10px; font-size: 18px; }
   }
 </style>
 </head>
@@ -774,7 +782,7 @@
       }).join('');
       if (!groups) return '';
       const done = all.filter((q) => q.state === 'done').length;
-      return `<h3 class="sub type">${type}<span>完成 ${done}/${all.length}</span></h3>${groups}`;
+      return `<h3 class="sub type k${QUEST_TYPES.indexOf(type)}">${type}<span>完成 ${done}/${all.length}</span></h3>${groups}`;
     }).join('');
     const seg = [['all', '全部'], ['active', '进行中'], ['done', '已完成']].map(([id, zh]) =>
       `<button type="button" data-qf="${id}" aria-pressed="${id === questFilter}">${zh}</button>`).join('');
