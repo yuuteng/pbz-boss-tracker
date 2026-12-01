@@ -246,6 +246,14 @@
   .panel dt.off, .panel dt.off + dd { color: var(--faint); }
   .panel dd { margin: 0; color: var(--muted); }
 
+  .qsearch { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; }
+  .qsearch input {
+    flex: 1; min-width: 0; padding: 9px 12px; border: 1px solid var(--line); border-radius: 6px;
+    background: var(--panel); color: var(--text); font: inherit; font-size: 15px; color-scheme: dark;
+  }
+  .qsearch input::placeholder { color: var(--faint); }
+  .qsearch input:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+  .qsearch span { flex: none; color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
   .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
   .seg button { padding: 5px 14px; border: 0; background: none; color: var(--muted); font: inherit; cursor: pointer; }
   .seg button + button { border-left: 1px solid var(--line); }
@@ -758,6 +766,7 @@
   const QUEST_TYPES = ['故事', '迷局', '异闻', '收集'];
   const QUEST_STATES = [['active', '进行中'], ['failed', '已失败'], ['done', '已完成'], ['none', '未记录']];
   let questFilter = store.get('pbz.qfilter', 'all');
+  let questQuery = new URLSearchParams(location.search).get('q') ?? '';
   const openQuests = new Set();
   function questDetail(q, reveal) {
     const d = DETAIL.quests[q.key] ?? { steps: {} };
@@ -808,7 +817,16 @@
         (q.goal ? `<span class="goal">${esc(q.goal)}</span>` : '') + '<span class="chev" aria-hidden="true">›</span></button>' +
         (open ? questDetail(q, reveal) : '') + '</li>';
     };
-    const wanted = (q) => (questFilter === 'all' ? (q.state !== 'none' || reveal) : q.state === questFilter);
+    // The search looks only at text that is on the page: the name, the kind, the current goal and the
+    // steps that were reached (all steps with the spoiler switch on).
+    const words = questQuery.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const matches = (q) => {
+      if (!words.length) return true;
+      const steps = (q.steps ?? []).filter((x) => x[2] > 0 || reveal).map((x) => x[1]);
+      const hay = [q.zh, q.type, q.goal ?? '', ...steps].join('\n').toLowerCase();
+      return words.every((w) => hay.includes(w));
+    };
+    const wanted = (q) => (questFilter === 'all' ? (q.state !== 'none' || reveal) : q.state === questFilter) && matches(q);
     const sections = QUEST_TYPES.map((type) => {
       const all = quests.list.filter((q) => q.type === type);
       const groups = QUEST_STATES.map(([state, zh]) => {
@@ -819,17 +837,41 @@
       const done = all.filter((q) => q.state === 'done').length;
       return `<h3 class="sub type k${QUEST_TYPES.indexOf(type)}">${type}<span>完成 ${done}/${all.length}</span></h3>${groups}`;
     }).join('');
-    const seg = [['all', '全部'], ['active', '进行中'], ['done', '已完成']].map(([id, zh]) =>
-      `<button type="button" data-qf="${id}" aria-pressed="${id === questFilter}">${zh}</button>`).join('');
-    $('view-quest').innerHTML = '<h2 class="sec">任务进度</h2>' +
-      `<section class="stats four"><div class="stat"><b>${quests.done}</b><span>已完成</span></div>` +
-      `<div class="stat"><b>${quests.active}</b><span>进行中</span></div>` +
-      `<div class="stat"><b>${quests.failed}</b><span>已失败</span></div>` +
-      `<div class="stat"><b>${quests.none}</b><span>未记录</span></div></section>` +
-      `<div class="bar"><div class="seg" role="group" aria-label="筛选">${seg}</div>` +
-      `<label class="toggle"><input type="checkbox" id="reveal3"${reveal ? ' checked' : ''}><span>显示未记录的任务和未到达的阶段（剧透）</span></label></div>` +
-      (sections || '<p class="empty">这里没有任务。</p>');
+    // The frame of the view is built once. Later calls change only its parts, so the search box keeps
+    // its focus and an input method can finish composing a word.
+    if (!$('qsearch')) {
+      const seg = [['all', '全部'], ['active', '进行中'], ['done', '已完成']].map(([id, zh]) =>
+        `<button type="button" data-qf="${id}">${zh}</button>`).join('');
+      $('view-quest').innerHTML = '<h2 class="sec">任务进度</h2>' +
+        `<section class="stats four"><div class="stat"><b>${quests.done}</b><span>已完成</span></div>` +
+        `<div class="stat"><b>${quests.active}</b><span>进行中</span></div>` +
+        `<div class="stat"><b>${quests.failed}</b><span>已失败</span></div>` +
+        `<div class="stat"><b>${quests.none}</b><span>未记录</span></div></section>` +
+        '<div class="qsearch"><input type="search" id="qsearch" placeholder="搜索任务名、目标或种类" aria-label="搜索任务" autocomplete="off" enterkeyhint="search">' +
+        '<span id="qcount"></span></div>' +
+        `<div class="bar"><div class="seg" role="group" aria-label="筛选">${seg}</div>` +
+        '<label class="toggle"><input type="checkbox" id="reveal3"><span>显示未记录的任务和未到达的阶段（剧透）</span></label></div>' +
+        '<div id="qlist"></div>';
+      $('qsearch').value = questQuery;
+    }
+    for (const btn of $('view-quest').querySelectorAll('button[data-qf]')) btn.setAttribute('aria-pressed', btn.dataset.qf === questFilter);
+    $('reveal3').checked = reveal;
+    const found = quests.list.filter(wanted).length;
+    $('qcount').textContent = words.length ? `找到 ${found} 个` : '';
+    $('qlist').innerHTML = sections ||
+      `<p class="empty">${words.length ? '没有匹配的任务。' + (reveal ? '' : '未记录的任务和未到达的阶段不在搜索范围内。') : '这里没有任务。'}</p>`;
   }
+  let composing = false;
+  $('view-quest').addEventListener('compositionstart', () => { composing = true; });
+  $('view-quest').addEventListener('compositionend', (e) => {
+    composing = false;
+    if (e.target.id === 'qsearch') { questQuery = e.target.value; renderQuests(); }
+  });
+  $('view-quest').addEventListener('input', (e) => {
+    if (e.target.id !== 'qsearch' || composing) return;
+    questQuery = e.target.value;
+    renderQuests();
+  });
   $('view-quest').addEventListener('click', (e) => {
     const f = e.target.closest('button[data-qf]');
     if (f) {
