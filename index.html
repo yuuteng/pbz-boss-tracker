@@ -286,6 +286,10 @@
   }
   .q-detail .warn b { color: #ff8a80; font-weight: 500; }
   .steps .r { margin-top: 3px; color: #ff8a80; font-size: 12.5px; }
+  .steps .r.safe { color: var(--muted); }
+  .quests .q em.risk.safe { border-color: var(--line); background: none; color: var(--muted); }
+  .q-detail .warn.safe { border-color: var(--line); background: none; color: var(--muted); }
+  .q-detail .warn.safe b { color: var(--text); }
   .quests .q em.stage {
     border-color: color-mix(in srgb, var(--kind, var(--gold)) 55%, transparent);
     background: color-mix(in srgb, var(--kind, var(--gold)) 14%, transparent); color: var(--kind, var(--gold));
@@ -773,8 +777,9 @@
     const MARK = ['', '▸', '✓'];
     const risks = new Map((q.risks ?? []).map((r) => [r.id, r]));
     // One notice for the whole quest, so the warning is there even when the step itself is hidden.
-    const open = (q.risks ?? []).filter((r) => !r.hit);
-    const lost = (q.risks ?? []).filter((r) => r.hit);
+    const open = (q.risks ?? []).filter((r) => !r.done && !r.hit);
+    const lost = (q.risks ?? []).filter((r) => !r.done && r.hit);
+    const safe = (q.risks ?? []).filter((r) => r.done);
     const reasons = (list) => [...new Set(list.map((r) => r.why))].join('；');
     const unknown = (r) => r.why.startsWith('触发条件不明');
     const warn =
@@ -783,7 +788,9 @@
         (open.every(unknown) ? esc(reasons(open)) + '。'
           : `在这件事发生前完成：${esc(reasons(open))}。` + (open.some((r) => r.quest) ? '发生后整个任务失败。' : '发生后对应的阶段作废。')) +
         '</p>' : '') +
-      (lost.length ? `<p class="warn"><b>⚠ 有阶段已经作废。</b>原因：${esc(reasons(lost))}。</p>` : '');
+      (lost.length ? `<p class="warn"><b>⚠ 有阶段已经作废。</b>原因：${esc(reasons(lost))}。</p>` : '') +
+      (safe.length ? `<p class="warn safe"><b>这个任务有会失败的阶段，你已完成，不受影响。</b>` +
+        (safe.every(unknown) ? esc(reasons(safe)) : `条件：${esc(reasons(safe))}之后，没做完的对应阶段作废`) + '。</p>' : '');
     const steps = (q.steps ?? []).map(([id, target, state, done, total]) => {
       // A step that was not reached stays hidden, so the page gives nothing away.
       const shown = state > 0 || reveal;
@@ -793,7 +800,9 @@
       return `<li class="s${state}"><span class="mark">${MARK[state]}</span>` +
         `<div class="t">${shown ? esc(target) : '？？？'}${note}${count}</div>` +
         (shown && d.steps[id] ? `<div class="d">${d.steps[id]}</div>` : '') +
-        (risk ? `<div class="r">⚠ ${risk.hit ? '已作废：' : '会失败：'}${esc(risk.why)}${risk.hit || unknown(risk) ? '' : '之后，这个阶段作废'}</div>` : '') + '</li>';
+        (risk ? (risk.done
+          ? `<div class="r safe">会失败的阶段，已完成：${esc(risk.why)}</div>`
+          : `<div class="r">⚠ ${risk.hit ? '已作废：' : '会失败：'}${esc(risk.why)}${risk.hit || unknown(risk) ? '' : '之后，这个阶段作废'}</div>`) : '') + '</li>';
     }).join('');
     const hiddenCount = (q.steps ?? []).filter((x) => x[2] === 0).length;
     return `<div class="q-detail">${d.sub ? `<p class="sub-title">${esc(d.sub)}</p>` : ''}${warn}` +
@@ -804,7 +813,10 @@
   // The red tag of a quest that has a step an event can end.
   const risky = (q) => {
     if (!q.risks?.length) return '';
-    return q.risks.some((r) => !r.hit) ? '<em class="risk">会失败</em>' : '<em class="risk">有阶段已作废</em>';
+    if (q.risks.some((r) => !r.done && !r.hit)) return '<em class="risk">会失败</em>';
+    if (q.risks.some((r) => !r.done && r.hit)) return '<em class="risk">有阶段已作废</em>';
+    // Every such step is finished: the tag stays as information, in a quiet colour.
+    return '<em class="risk safe">会失败 · 已过</em>';
   };
   function renderQuests() {
     if (!quests) { $('view-quest').innerHTML = '<p class="empty">没有任务数据。</p>'; return; }

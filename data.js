@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-01T11:59:40.451Z",
+ "generatedAt": "2026-12-01T12:02:50.346Z",
  "latest": {
   "name": "AutoSave0",
   "savedAt": "2026.12.01-00.29.18",
@@ -4557,6 +4557,7 @@ window.PBZ_DATA = {
       "id": "1",
       "why": "触发条件不明（游戏数据里只有一个失败标记）",
       "quest": false,
+      "done": false,
       "hit": false
      }
     ],
@@ -4712,6 +4713,22 @@ window.PBZ_DATA = {
       0
      ]
     ],
+    "risks": [
+     {
+      "id": "1",
+      "why": "进入庞镇后街",
+      "quest": false,
+      "done": true,
+      "hit": false
+     },
+     {
+      "id": "2",
+      "why": "进入庞镇后街",
+      "quest": false,
+      "done": true,
+      "hit": false
+     }
+    ],
     "goal": "在庞镇后街找到老根头的故屋，查看老太婆的下落",
     "stage": 3
    },
@@ -4796,6 +4813,15 @@ window.PBZ_DATA = {
       "将“滑溜手”血书交给他的兄弟“梁上君”",
       2
      ]
+    ],
+    "risks": [
+     {
+      "id": "1",
+      "why": "血色森林的飞贼营地变成怪物（任务「一个不留」的后续）",
+      "quest": true,
+      "done": true,
+      "hit": true
+     }
     ]
    },
    {
@@ -5005,6 +5031,22 @@ window.PBZ_DATA = {
       "将慧觉的遗物交予他的同门保管",
       2
      ]
+    ],
+    "risks": [
+     {
+      "id": "3",
+      "why": "进入陆家村的水井",
+      "quest": false,
+      "done": true,
+      "hit": true
+     },
+     {
+      "id": "3-1",
+      "why": "进入陆家村的水井",
+      "quest": false,
+      "done": true,
+      "hit": true
+     }
     ]
    },
    {
