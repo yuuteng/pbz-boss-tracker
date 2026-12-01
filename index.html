@@ -287,10 +287,7 @@
   }
   .q-detail .warn b { color: #ff8a80; font-weight: 500; }
   .steps .r { margin-top: 3px; color: #ff8a80; font-size: 12.5px; }
-  .steps .r.safe { color: var(--muted); }
-  .quests .q em.risk.safe { border-color: var(--line); background: none; color: var(--muted); }
-  .q-detail .warn.safe { border-color: var(--line); background: none; color: var(--muted); }
-  .q-detail .warn.safe b { color: var(--text); }
+  .bar .toggles { display: flex; flex-wrap: wrap; gap: 8px 20px; }
   .quests .q em.stage {
     border-color: color-mix(in srgb, var(--kind, var(--gold)) 55%, transparent);
     background: color-mix(in srgb, var(--kind, var(--gold)) 14%, transparent); color: var(--kind, var(--gold));
@@ -772,6 +769,7 @@
   const QUEST_STATES = [['active', '进行中'], ['failed', '已失败'], ['done', '已完成'], ['none', '未记录']];
   let questFilter = store.get('pbz.qfilter', 'all');
   let questQuery = new URLSearchParams(location.search).get('q') ?? '';
+  let onlyRisk = (new URLSearchParams(location.search).get('risk') ?? store.get('pbz.qrisk', '0')) === '1';
   const openQuests = new Set();
   function questDetail(q, reveal) {
     const d = DETAIL.quests[q.key] ?? { steps: {} };
@@ -811,8 +809,8 @@
     if (!q.risks?.length) return '';
     if (q.risks.some((r) => !r.done && !r.hit)) return '<em class="risk">会失败</em>';
     if (q.risks.some((r) => !r.done && r.hit)) return '<em class="risk">有阶段已作废</em>';
-    // Every such step is finished: the tag stays as information, in a quiet colour.
-    return '<em class="risk safe">会失败 · 已过</em>';
+    // Every such step is finished: the tag stays as information.
+    return '<em class="risk">会失败 · 已过</em>';
   };
   function renderQuests() {
     if (!quests) { $('view-quest').innerHTML = '<p class="empty">没有任务数据。</p>'; return; }
@@ -838,7 +836,7 @@
       const hay = [q.zh, q.type, q.goal ?? '', ...steps].join('\n').toLowerCase();
       return words.every((w) => hay.includes(w));
     };
-    const wanted = (q) => (questFilter === 'all' ? (q.state !== 'none' || reveal) : q.state === questFilter) && matches(q);
+    const wanted = (q) => (questFilter === 'all' ? (q.state !== 'none' || reveal) : q.state === questFilter) && matches(q) && (!onlyRisk || q.risks?.length > 0);
     const sections = QUEST_TYPES.map((type) => {
       const all = quests.list.filter((q) => q.type === type);
       const groups = QUEST_STATES.map(([state, zh]) => {
@@ -862,16 +860,18 @@
         '<div class="qsearch"><input type="search" id="qsearch" placeholder="搜索任务名、目标或种类" aria-label="搜索任务" autocomplete="off" enterkeyhint="search">' +
         '<span id="qcount"></span></div>' +
         `<div class="bar"><div class="seg" role="group" aria-label="筛选">${seg}</div>` +
-        '<label class="toggle"><input type="checkbox" id="reveal3"><span>显示未记录的任务和未到达的阶段（剧透）</span></label></div>' +
+        '<div class="toggles"><label class="toggle"><input type="checkbox" id="onlyrisk"><span>只看会失败的任务</span></label>' +
+        '<label class="toggle"><input type="checkbox" id="reveal3"><span>显示未记录的任务和未到达的阶段（剧透）</span></label></div></div>' +
         '<div id="qlist"></div>';
       $('qsearch').value = questQuery;
     }
     for (const btn of $('view-quest').querySelectorAll('button[data-qf]')) btn.setAttribute('aria-pressed', btn.dataset.qf === questFilter);
     $('reveal3').checked = reveal;
+    $('onlyrisk').checked = onlyRisk;
     const found = quests.list.filter(wanted).length;
-    $('qcount').textContent = words.length ? `找到 ${found} 个` : '';
+    $('qcount').textContent = words.length || onlyRisk ? `找到 ${found} 个` : '';
     $('qlist').innerHTML = sections ||
-      `<p class="empty">${words.length ? '没有匹配的任务。' + (reveal ? '' : '未记录的任务和未到达的阶段不在搜索范围内。') : '这里没有任务。'}</p>`;
+      `<p class="empty">${words.length || onlyRisk ? '没有匹配的任务。' + (reveal ? '' : '未记录的任务和未到达的阶段不在搜索范围内。') : '这里没有任务。'}</p>`;
   }
   let composing = false;
   $('view-quest').addEventListener('compositionstart', () => { composing = true; });
@@ -899,6 +899,12 @@
     renderQuests();
   });
   $('view-quest').addEventListener('change', (e) => {
+    if (e.target.id === 'onlyrisk') {
+      onlyRisk = e.target.checked;
+      store.set('pbz.qrisk', onlyRisk ? '1' : '0');
+      renderQuests();
+      return;
+    }
     if (e.target.id !== 'reveal3') return;
     $('reveal').checked = e.target.checked;
     store.set('pbz.reveal', e.target.checked ? '1' : '0');
