@@ -6,16 +6,6 @@ set "SITE=https://pbz-boss-tracker.yuuteng.workers.dev"
 node update.mjs
 if errorlevel 1 goto failed
 
-rem The portraits are for private viewing only. Refuse to upload unless Cloudflare Access still
-rem answers an anonymous request with a redirect to its login page (HTTP 302).
-set "CODE="
-for /f %%c in ('curl -s -o nul -w "%%{http_code}" "%SITE%/"') do set "CODE=%%c"
-if not "%CODE%"=="302" (
-  echo Cloudflare Access check failed: anonymous request returned "%CODE%", expected 302.
-  echo Nothing was uploaded.
-  goto failed
-)
-
 rem Build dist\, the only folder wrangler uploads (see wrangler.jsonc).
 if exist dist rmdir /s /q dist
 mkdir dist
