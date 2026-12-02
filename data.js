@@ -1,9 +1,9 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-02T13:00:45.619Z",
+ "generatedAt": "2026-12-02T13:17:59.028Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.02-13.56.07",
-  "playSeconds": 87315,
+  "savedAt": "2026.12.02-14.09.17",
+  "playSeconds": 87331,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Houjie_WP",
@@ -14,8 +14,8 @@ window.PBZ_DATA = {
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.02-13.56.07",
-   "playSeconds": 87315,
+   "savedAt": "2026.12.02-14.09.17",
+   "playSeconds": 87331,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Houjie_WP",
@@ -25,8 +25,8 @@ window.PBZ_DATA = {
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.02-13.56.07",
-   "playSeconds": 87315,
+   "savedAt": "2026.12.02-14.09.12",
+   "playSeconds": 87326,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Houjie_WP",
@@ -1069,7 +1069,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 221,
+  "cur": 222,
   "total": 509,
   "cats": [
    {
@@ -2733,7 +2733,7 @@ window.PBZ_DATA = {
    {
     "id": "challenges",
     "zh": "挑战",
-    "cur": 2,
+    "cur": 3,
     "total": 13,
     "items": [
      [
@@ -2779,7 +2779,7 @@ window.PBZ_DATA = {
      [
       "榕树之心",
       "HouJie",
-      0
+      1
      ],
      [
       "稻草人",
@@ -5316,7 +5316,7 @@ window.PBZ_DATA = {
       "1",
       "找到并调查各地的人面大榕树",
       1,
-      1,
+      2,
       5
      ]
     ],
