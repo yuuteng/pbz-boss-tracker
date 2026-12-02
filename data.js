@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-01T22:14:30.900Z",
+ "generatedAt": "2026-12-02T13:00:45.619Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.01-23.14.05",
-  "playSeconds": 82035,
+  "savedAt": "2026.12.02-13.56.07",
+  "playSeconds": 87315,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Houjie_WP",
-  "deaths": 96,
-  "dust": 130336,
+  "deaths": 102,
+  "dust": 43870,
   "remainingDays": 55
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.01-23.14.05",
-   "playSeconds": 82035,
+   "savedAt": "2026.12.02-13.56.07",
+   "playSeconds": 87315,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Houjie_WP",
-   "deaths": 96,
-   "dust": 130336,
+   "deaths": 102,
+   "dust": 43870,
    "remainingDays": 55
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.01-23.08.39",
-   "playSeconds": 81717,
+   "savedAt": "2026.12.02-13.56.07",
+   "playSeconds": 87315,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Houjie_WP",
-   "deaths": 95,
-   "dust": 150464,
+   "deaths": 102,
+   "dust": 43870,
    "remainingDays": 55
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.01-22.52.57",
-   "playSeconds": 80785,
+   "savedAt": "2026.12.02-13.55.03",
+   "playSeconds": 87271,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Houjie_WP",
-   "deaths": 95,
-   "dust": 90453,
+   "deaths": 102,
+   "dust": 108870,
    "remainingDays": 55
   },
   {
@@ -753,9 +753,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 1,
-     "kills": 0,
-     "bestMs": null
+     "attempts": 3,
+     "kills": 1,
+     "bestMs": 231084
     }
    }
   },
@@ -765,7 +765,13 @@ window.PBZ_DATA = {
    "map": "HouJie",
    "order": 30,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 4,
+     "kills": 1,
+     "bestMs": 145159
+    }
+   }
   },
   {
    "id": "BP_Monster_YouLong_SecondBrother",
@@ -773,7 +779,13 @@ window.PBZ_DATA = {
    "map": "HouJie",
    "order": 31,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 242553
+    }
+   }
   },
   {
    "id": "BP_Monster_QiShu_Lei",
@@ -1057,7 +1069,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 208,
+  "cur": 221,
   "total": 509,
   "cats": [
    {
@@ -1144,7 +1156,7 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "weapon__PoJun",
-      16
+      17
      ],
      [
       "天煞双钺",
@@ -1187,14 +1199,14 @@ window.PBZ_DATA = {
       "LuJiaCun",
       1,
       "weapon__YuuBlade",
-      0
+      17
      ],
      [
       "乱莺剑",
       "LuJiaCun",
       1,
       "weapon__LuanYing",
-      16
+      17
      ],
      [
       "天玄青铜剑",
@@ -1220,7 +1232,7 @@ window.PBZ_DATA = {
    {
     "id": "shaqi",
     "zh": "影之武装",
-    "cur": 11,
+    "cur": 12,
     "total": 24,
     "items": [
      [
@@ -1249,7 +1261,7 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "shaqi__MiaoShouFeiDao",
-      18
+      19
      ],
      [
       "铁拳套",
@@ -1322,8 +1334,9 @@ window.PBZ_DATA = {
      [
       "游龙头",
       "HouJie",
-      0,
-      "shaqi__YouLongTou"
+      1,
+      "shaqi__YouLongTou",
+      0
      ],
      [
       "黄金火铳",
@@ -1383,7 +1396,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 32,
+    "cur": 33,
     "total": 62,
     "items": [
      [
@@ -1468,7 +1481,7 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "accessory__AC_BreakDrink",
-      0
+      1
      ],
      [
       "独孤绝印",
@@ -1559,7 +1572,7 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "accessory__AC_Combo",
-      0
+      2
      ],
      [
       "深宅药罐",
@@ -1682,8 +1695,9 @@ window.PBZ_DATA = {
      [
       "避雷符",
       "HouJie",
-      0,
-      "accessory__AC_ResistThunder"
+      1,
+      "accessory__AC_ResistThunder",
+      0
      ],
      [
       "无相神镜",
@@ -1795,7 +1809,7 @@ window.PBZ_DATA = {
    {
     "id": "medicines",
     "zh": "药瓶",
-    "cur": 6,
+    "cur": 7,
     "total": 16,
     "items": [
      [
@@ -1853,8 +1867,9 @@ window.PBZ_DATA = {
      [
       "不尽水",
       "HouJie",
-      0,
-      "medicine__Medicine_Recover"
+      1,
+      "medicine__Medicine_Recover",
+      0
      ],
      [
       "慈花甘露",
@@ -1905,7 +1920,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 73,
+    "cur": 77,
     "total": 161,
     "items": [
      [
@@ -2476,7 +2491,7 @@ window.PBZ_DATA = {
      [
       "青蛇屋",
       "HouJie",
-      0
+      1
      ],
      [
       "舞狮馆深处",
@@ -2486,7 +2501,7 @@ window.PBZ_DATA = {
      [
       "舞狮馆大门",
       "HouJie",
-      0
+      1
      ],
      [
       "贫民窟",
@@ -2506,7 +2521,7 @@ window.PBZ_DATA = {
      [
       "三船殉难井底",
       "HouJie",
-      0
+      1
      ],
      [
       "庞镇小张藏身处",
@@ -2656,7 +2671,7 @@ window.PBZ_DATA = {
      [
       "夕阳小径",
       "ZhengDaoDaYing",
-      0
+      1
      ],
      [
       "白山派的覆灭之路",
@@ -2791,7 +2806,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 17,
+    "cur": 18,
     "total": 40,
     "items": [
      [
@@ -2932,7 +2947,7 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "HouJie",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3207,7 +3222,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 39,
+    "cur": 44,
     "total": 130,
     "items": [
      [
@@ -3578,12 +3593,12 @@ window.PBZ_DATA = {
      [
       "寻觅·记忆之花 · 其一：爱人的呼唤",
       "HouJie",
-      0
+      1
      ],
      [
       "寻觅·记忆之花 · 其二：同赴",
       "HouJie",
-      0
+      1
      ],
      [
       "众正道头领的记忆之花 · 其二：非常之法",
@@ -3608,7 +3623,7 @@ window.PBZ_DATA = {
      [
       "关于“山庄实验”的记忆之花 · 其三：消失的暗道",
       "HouJie",
-      0
+      1
      ],
      [
       "相煎何急·记忆之花 · 其一：辜负",
@@ -3628,7 +3643,7 @@ window.PBZ_DATA = {
      [
       "舞狮尊主的记忆之花 · 其五：变故",
       "HouJie",
-      0
+      1
      ],
      [
       "江湖人士的记忆之花 · 其二：同生死！",
@@ -3753,7 +3768,7 @@ window.PBZ_DATA = {
      [
       "倩倩的记忆之花 · 其一：往事",
       "ZhengDaoDaYing",
-      0
+      1
      ],
      [
       "实验受害者的记忆之花 · 其一：有谁来……救救我？",
@@ -3868,20 +3883,20 @@ window.PBZ_DATA = {
   "weapons": [
    {
     "zh": "破军",
-    "level": 16,
-    "key": "weapon__PoJun",
-    "inHand": true
+    "level": 17,
+    "key": "weapon__PoJun"
    },
    {
     "zh": "乱莺剑",
-    "level": 16,
-    "key": "weapon__LuanYing"
+    "level": 17,
+    "key": "weapon__LuanYing",
+    "inHand": true
    }
   ],
   "shaqi": [
    {
     "zh": "妙手飞刀",
-    "level": 18,
+    "level": 19,
     "key": "shaqi__MiaoShouFeiDao"
    },
    {
@@ -3906,24 +3921,24 @@ window.PBZ_DATA = {
   ],
   "accessories": [
    {
+    "zh": "浑源经脉仪",
+    "level": 2,
+    "key": "accessory__AC_PerfectFrame"
+   },
+   {
+    "zh": "碧血云天",
+    "level": 2,
+    "key": "accessory__AC_Combo"
+   },
+   {
     "zh": "妙手在握",
     "level": 1,
     "key": "accessory__AC_Tang"
    },
    {
-    "zh": "筋力绑带",
-    "level": 1,
-    "key": "accessory__AC_Attack"
-   },
-   {
     "zh": "坚岩护腕",
     "level": 1,
     "key": "accessory__AC_ResistNonBreak"
-   },
-   {
-    "zh": "舞扇",
-    "level": 1,
-    "key": "accessory__AC_AnimMovement"
    },
    null,
    null
@@ -3979,8 +3994,7 @@ window.PBZ_DATA = {
      ]
     ],
     "goal": "前往庞镇后街玉儿的家",
-    "stage": 1,
-    "tracked": true
+    "stage": 1
    },
    {
     "key": "MainCh1-2-GangTieJuTa",
@@ -4302,24 +4316,24 @@ window.PBZ_DATA = {
     "state": "active",
     "steps": [
      [
-      "S1",
-      "昆仑三杰究竟发生了什么？",
-      1
-     ],
-     [
       "S3",
       "在庞镇找到魏三船",
-      1
+      2
      ],
      [
-      "S2",
-      "前往昆仑三杰带领群雄抗击怪面的正道大营",
-      1
+      "S1",
+      "昆仑三杰究竟发生了什么？",
+      2
      ],
      [
       "1",
       "打开正道大营的外门并进入",
-      0
+      2
+     ],
+     [
+      "S2",
+      "前往昆仑三杰带领群雄抗击怪面的正道大营",
+      2
      ],
      [
       "2",
@@ -4347,8 +4361,7 @@ window.PBZ_DATA = {
       0
      ]
     ],
-    "goal": "前往昆仑三杰带领群雄抗击怪面的正道大营",
-    "stage": 1
+    "stage": 5
    },
    {
     "key": "QiShengHeLai",
@@ -5320,7 +5333,7 @@ window.PBZ_DATA = {
       "1",
       "收集舞狮尊主的记忆之花",
       1,
-      4,
+      5,
       6
      ]
     ],
