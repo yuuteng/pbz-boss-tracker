@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-02T13:17:59.028Z",
+ "generatedAt": "2026-12-02T15:14:37.709Z",
  "latest": {
   "name": "AutoSave0",
   "savedAt": "2026.12.02-14.09.17",
@@ -1083,42 +1083,42 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "weapon__GuiTouBlade",
-      0
+      1
      ],
      [
       "残钢刃",
       "XiGu",
       1,
       "weapon__IronBlade",
-      0
+      1
      ],
      [
       "长形黑伤",
       "XiGu",
       1,
       "weapon__Long",
-      0
+      1
      ],
      [
       "黑伤双刃",
       "XiGu",
       1,
       "weapon__Double",
-      0
+      1
      ],
      [
       "痴者残剑",
       "FuJiZhiLin",
       1,
       "weapon__ChiZheCanJian",
-      0
+      1
      ],
      [
       "亡命斩马刀",
       "FuJiZhiLin",
       1,
       "weapon__ZhanMaBlade",
-      0
+      1
      ],
      [
       "刺骨混沌",
@@ -1131,7 +1131,7 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "weapon__SnakeDual",
-      0
+      1
      ],
      [
       "玉双环",
@@ -1156,7 +1156,7 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "weapon__PoJun",
-      17
+      18
      ],
      [
       "天煞双钺",
@@ -1199,21 +1199,21 @@ window.PBZ_DATA = {
       "LuJiaCun",
       1,
       "weapon__YuuBlade",
-      17
+      18
      ],
      [
       "乱莺剑",
       "LuJiaCun",
       1,
       "weapon__LuanYing",
-      17
+      18
      ],
      [
       "天玄青铜剑",
       "LuJiaCun",
       1,
       "weapon__RenOuQingTongJian",
-      0
+      1
      ],
      [
       "灵蛇软剑",
@@ -1240,35 +1240,35 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "shaqi__ShachiHook",
-      0
+      1
      ],
      [
       "巨凶斧",
       "XiGu",
       1,
       "shaqi__BrutalAxe",
-      0
+      1
      ],
      [
       "羽弓",
       "XiGu",
       1,
       "shaqi__UnnamedBow",
-      0
+      1
      ],
      [
       "妙手飞刀",
       "FuJiZhiLin",
       1,
       "shaqi__MiaoShouFeiDao",
-      19
+      20
      ],
      [
       "铁拳套",
       "FuJiZhiLin",
       1,
       "shaqi__TieGongZhuQuanTao",
-      19
+      20
      ],
      [
       "墨血无痕",
@@ -1293,7 +1293,7 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "shaqi__HuoLiuXing",
-      0
+      1
      ],
      [
       "烈焰狮头",
@@ -1336,7 +1336,7 @@ window.PBZ_DATA = {
       "HouJie",
       1,
       "shaqi__YouLongTou",
-      0
+      1
      ],
      [
       "黄金火铳",
@@ -1349,35 +1349,35 @@ window.PBZ_DATA = {
       "HouJie",
       1,
       "shaqi__TanLang",
-      0
+      1
      ],
      [
       "苦叶寺珠串",
       "LuJiaCun",
       1,
       "shaqi__KuYeSiZhuChuan",
-      0
+      1
      ],
      [
       "催心琵琶",
       "LuJiaCun",
       1,
       "shaqi__CuiXinPiPa",
-      0
+      1
      ],
      [
       "操偶铃铛",
       "LuJiaCun",
       1,
       "shaqi__CaoOuSiXian",
-      0
+      1
      ],
      [
       "拙壁盾",
       "LuJiaCun",
       1,
       "shaqi__ZhuoBiDun",
-      0
+      1
      ],
      [
       "长柄金瓜",
@@ -3883,12 +3883,12 @@ window.PBZ_DATA = {
   "weapons": [
    {
     "zh": "破军",
-    "level": 17,
+    "level": 18,
     "key": "weapon__PoJun"
    },
    {
     "zh": "乱莺剑",
-    "level": 17,
+    "level": 18,
     "key": "weapon__LuanYing",
     "inHand": true
    }
@@ -3896,12 +3896,12 @@ window.PBZ_DATA = {
   "shaqi": [
    {
     "zh": "妙手飞刀",
-    "level": 19,
+    "level": 20,
     "key": "shaqi__MiaoShouFeiDao"
    },
    {
     "zh": "铁拳套",
-    "level": 19,
+    "level": 20,
     "key": "shaqi__TieGongZhuQuanTao"
    }
   ],
