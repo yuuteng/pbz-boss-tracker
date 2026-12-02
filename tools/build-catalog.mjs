@@ -84,11 +84,12 @@ const abilities = (list) =>
   (list ?? []).map((a) => [text(a.WeaponTitle), richText(a.WeaponDesc)]).filter(([, desc]) => desc);
 const attributes = (list) =>
   (list ?? []).map((a) => [text(a.GEDescription), Math.round(a.DefaultValue)]).filter(([label]) => label);
-// Effects that an upgrade level unlocks: [level, title, text].
+// Effects that an upgrade level unlocks: [level, title, text]. A new weapon is level 1, so step i of
+// the upgrade table leads to level i + 2 (the game's own keys agree: "..._5" is step 3).
 const unlocks = (levels) =>
   (levels ?? []).flatMap((lv, i) =>
     (lv.GEDatas ?? [])
-      .map((g) => [i + 1, text(g.WeaponTitle), richText(g.FlowLocText)])
+      .map((g) => [i + 2, text(g.WeaponTitle), richText(g.FlowLocText)])
       .filter(([, title, desc]) => title || desc));
 
 // ---- items ----

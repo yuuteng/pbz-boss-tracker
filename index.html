@@ -617,19 +617,20 @@
     const d = DETAIL.items[key] ?? {};
     const kind = key.split('__')[0];
     const has = level != null;
-    const lvText = !has ? '未取得' : kind === 'accessory' ? (level > 0 ? '打磨 ' + level : '未打磨') : kind === 'medicine' ? (level > 0 ? '强化 ' + level : '未强化') : '+' + level;
+    const lvText = !has ? '未取得' : kind === 'accessory' ? (level > 0 ? '打磨 ' + level : '未打磨') : kind === 'medicine' ? (level > 0 ? '强化 ' + level : '未强化') : level + ' 级';
     let html = `<div class="p-head"><div class="p-pic">${iconImg(key)}</div><div>` +
       `<h3>${esc(name)}<span>${lvText}</span></h3>` +
       `<div class="p-tags">${esc([d.kind, d.type].filter(Boolean).join(' · '))}</div>` +
       (d.intro ? `<p class="p-intro">${esc(d.intro)}</p>` : '') + '</div></div>' +
       '<button class="p-close" type="button" aria-label="收起">✕</button>';
     if (d.attrs?.length) {
-      // The upgrade table gives an attack multiplier for each level. The product is this page's own
-      // estimate for the first value (damage), so it is marked as one.
-      const mult = has && level > 0 ? d.mult?.[level - 1] : null;
+      // The upgrade table gives an attack multiplier for each step; a new weapon is level 1, so the
+      // step to level N is entry N - 2. The product is this page's own estimate for the first value
+      // (damage), so it is marked as one.
+      const mult = has && level > 1 ? d.mult?.[level - 2] : null;
       html += '<div class="attrs">' + d.attrs.map(([label, base], i) =>
         `<div class="attr"><b>${base}</b><span>${esc(label)}（基础）</span>` +
-        (i === 0 && mult ? `<small>+${level} 推算 ≈ ${Math.round(base * mult)}（×${mult}）</small>` : '') + '</div>').join('') + '</div>';
+        (i === 0 && mult ? `<small>${level} 级推算 ≈ ${Math.round(base * mult)}（×${mult}）</small>` : '') + '</div>').join('') + '</div>';
     }
     if (d.effect) {
       // The effect text of the current level, when the item was upgraded.
@@ -642,7 +643,7 @@
     }
     if (d.unlocks?.length) {
       html += '<h4>强化解锁</h4><dl>' + d.unlocks.map(([lv, t, x]) =>
-        `<dt class="${has && level >= lv ? 'on' : 'off'}"><span class="lv">+${lv}</span>${esc(t)}</dt><dd>${x}</dd>`).join('') + '</dl>';
+        `<dt class="${has && level >= lv ? 'on' : 'off'}"><span class="lv">${lv} 级</span>${esc(t)}</dt><dd>${x}</dd>`).join('') + '</dl>';
     }
     if (d.soul?.length) {
       html += '<h4>铸魂</h4><dl>' + d.soul.map(([t, x]) => `<dt>${esc(t)}</dt><dd>${x}</dd>`).join('') + '</dl>';
@@ -754,7 +755,7 @@
     if (!gear) { $('view-gear').innerHTML = '<p class="empty">没有装备数据。</p>'; return; }
     const tile = (g, kind) => g
       ? `<div class="tile"${tileOpen(g.key, g.zh, g.level ?? 0)}><div class="pic">${iconImg(g.key)}</div>` +
-        (g.level != null && (kind === 'weapon' || g.level > 0) ? `<span class="lv">${kind === 'weapon' ? '+' : kind === 'medicine' ? '强化 ' : '打磨 '}${g.level}</span>` : '') +
+        (g.level != null && (kind === 'weapon' || g.level > 0) ? `<span class="lv">${kind === 'weapon' ? '' : kind === 'medicine' ? '强化 ' : '打磨 '}${g.level}${kind === 'weapon' ? ' 级' : ''}</span>` : '') +
         (g.inHand ? '<span class="hand">手持</span>' : '') +
         `<div class="cap">${esc(g.zh)}${g.uses != null ? `<small>可用 ${g.uses} 次</small>` : ''}</div></div>`
       : '<div class="tile no slot"><div class="pic">空</div><div class="cap">未装备</div></div>';
