@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-02T15:14:37.709Z",
+ "generatedAt": "2026-12-02T19:04:35.110Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.02-14.09.17",
-  "playSeconds": 87331,
+  "savedAt": "2026.12.02-20.02.49",
+  "playSeconds": 88680,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Houjie_WP",
   "deaths": 102,
-  "dust": 43870,
+  "dust": 89045,
   "remainingDays": 55
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.02-14.09.17",
-   "playSeconds": 87331,
+   "savedAt": "2026.12.02-20.02.49",
+   "playSeconds": 88680,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Houjie_WP",
    "deaths": 102,
-   "dust": 43870,
+   "dust": 89045,
    "remainingDays": 55
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.02-14.09.12",
-   "playSeconds": 87326,
+   "savedAt": "2026.12.02-20.02.49",
+   "playSeconds": 88680,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Houjie_WP",
    "deaths": 102,
-   "dust": 43870,
+   "dust": 89045,
    "remainingDays": 55
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.02-13.55.03",
-   "playSeconds": 87271,
+   "savedAt": "2026.12.02-20.01.09",
+   "playSeconds": 88601,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Houjie_WP",
    "deaths": 102,
-   "dust": 108870,
+   "dust": 89045,
    "remainingDays": 55
   },
   {
@@ -1069,7 +1069,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 222,
+  "cur": 225,
   "total": 509,
   "cats": [
    {
@@ -1206,7 +1206,7 @@ window.PBZ_DATA = {
       "LuJiaCun",
       1,
       "weapon__LuanYing",
-      18
+      19
      ],
      [
       "天玄青铜剑",
@@ -1232,7 +1232,7 @@ window.PBZ_DATA = {
    {
     "id": "shaqi",
     "zh": "影之武装",
-    "cur": 12,
+    "cur": 13,
     "total": 24,
     "items": [
      [
@@ -1341,8 +1341,9 @@ window.PBZ_DATA = {
      [
       "黄金火铳",
       "HouJie",
-      0,
-      "shaqi__HuangJinHuoChong"
+      1,
+      "shaqi__HuangJinHuoChong",
+      1
      ],
      [
       "贪狼",
@@ -3014,7 +3015,7 @@ window.PBZ_DATA = {
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 17,
+    "cur": 18,
     "total": 40,
     "items": [
      [
@@ -3155,7 +3156,7 @@ window.PBZ_DATA = {
      [
       "黑石",
       "HouJie",
-      0
+      1
      ],
      [
       "黑石",
@@ -3222,7 +3223,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 44,
+    "cur": 45,
     "total": 130,
     "items": [
      [
@@ -3608,7 +3609,7 @@ window.PBZ_DATA = {
      [
       "关于“山庄实验”的记忆之花 · 其二：暗道",
       "HouJie",
-      0
+      1
      ],
      [
       "慈母心·记忆之花 · 其二：大好前程",
@@ -3888,7 +3889,7 @@ window.PBZ_DATA = {
    },
    {
     "zh": "乱莺剑",
-    "level": 18,
+    "level": 19,
     "key": "weapon__LuanYing",
     "inHand": true
    }
@@ -3921,9 +3922,9 @@ window.PBZ_DATA = {
   ],
   "accessories": [
    {
-    "zh": "浑源经脉仪",
-    "level": 2,
-    "key": "accessory__AC_PerfectFrame"
+    "zh": "聚宝盆",
+    "level": 1,
+    "key": "accessory__AC_Loot"
    },
    {
     "zh": "碧血云天",
@@ -3945,8 +3946,8 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 19,
-  "active": 23,
+  "done": 20,
+  "active": 22,
   "failed": 0,
   "none": 22,
   "total": 64,
@@ -4602,31 +4603,6 @@ window.PBZ_DATA = {
     "stage": 1
    },
    {
-    "key": "DaoJianFoXin",
-    "zh": "道剑佛心",
-    "type": "异闻",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "前往庞镇后街的铁匠铺中寻找青铜精华",
-      1
-     ],
-     [
-      "2",
-      "使用青铜精华给天玄青铜剑铸魂",
-      0
-     ],
-     [
-      "3",
-      "前往“组织”酒馆与毕狄道长一叙",
-      0
-     ]
-    ],
-    "goal": "前往庞镇后街的铁匠铺中寻找青铜精华",
-    "stage": 1
-   },
-   {
     "key": "FangKuai",
     "zh": "方块",
     "type": "异闻",
@@ -4866,6 +4842,29 @@ window.PBZ_DATA = {
      [
       "1",
       "找到走失的猎犬",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "DaoJianFoXin",
+    "zh": "道剑佛心",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "前往庞镇后街的铁匠铺中寻找青铜精华",
+      2
+     ],
+     [
+      "2",
+      "使用青铜精华给天玄青铜剑铸魂",
+      2
+     ],
+     [
+      "3",
+      "前往“组织”酒馆与毕狄道长一叙",
       2
      ]
     ]
@@ -5273,9 +5272,12 @@ window.PBZ_DATA = {
      [
       "4",
       "集齐庞镇中的奇珍异宝",
-      1,
-      3,
-      4
+      2
+     ],
+     [
+      "4-1",
+      "将庞镇的奇珍异宝带给妙手小张",
+      2
      ],
      [
       "5",
@@ -5285,11 +5287,6 @@ window.PBZ_DATA = {
      [
       "6",
       "集齐戏梦山庄中的奇珍异宝",
-      0
-     ],
-     [
-      "4-1",
-      "将庞镇的奇珍异宝带给妙手小张",
       0
      ],
      [
@@ -5303,8 +5300,7 @@ window.PBZ_DATA = {
       0
      ]
     ],
-    "goal": "集齐庞镇中的奇珍异宝",
-    "stage": 5
+    "stage": 7
    },
    {
     "key": "RongShuZhiXin",
