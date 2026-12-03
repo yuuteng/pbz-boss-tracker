@@ -1,9 +1,9 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-03T21:51:27.224Z",
+ "generatedAt": "2026-12-03T22:08:45.889Z",
  "latest": {
-  "name": "ManualSave13",
-  "savedAt": "2026.12.03-22.50.44",
-  "playSeconds": 118859,
+  "name": "AutoSave0",
+  "savedAt": "2026.12.03-23.07.25",
+  "playSeconds": 119004,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Pangzhen_WP",
@@ -13,9 +13,9 @@ window.PBZ_DATA = {
  },
  "slots": [
   {
-   "name": "ManualSave13",
-   "savedAt": "2026.12.03-22.50.44",
-   "playSeconds": 118859,
+   "name": "AutoSave0",
+   "savedAt": "2026.12.03-23.07.25",
+   "playSeconds": 119004,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Pangzhen_WP",
@@ -24,36 +24,36 @@ window.PBZ_DATA = {
    "remainingDays": 55
   },
   {
-   "name": "AutoSave0",
-   "savedAt": "2026.12.03-22.50.17",
-   "playSeconds": 118831,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
-   "deaths": 113,
-   "dust": 1543500,
-   "remainingDays": 55
-  },
-  {
    "name": "AutoSave1",
-   "savedAt": "2026.12.03-22.50.17",
-   "playSeconds": 118831,
+   "savedAt": "2026.12.03-23.07.14",
+   "playSeconds": 118993,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
+   "level": "PBZ_Zhengdaodaying_WP",
    "deaths": 113,
-   "dust": 1543500,
+   "dust": 1499078,
    "remainingDays": 55
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.03-22.47.21",
-   "playSeconds": 118677,
+   "savedAt": "2026.12.03-23.04.28",
+   "playSeconds": 118843,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Pangzhen_WP",
    "deaths": 113,
-   "dust": 1540210,
+   "dust": 1543500,
+   "remainingDays": 55
+  },
+  {
+   "name": "ManualSave13",
+   "savedAt": "2026.12.03-22.50.44",
+   "playSeconds": 118859,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 113,
+   "dust": 1499078,
    "remainingDays": 55
   },
   {
@@ -1182,7 +1182,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 341,
+  "cur": 343,
   "total": 509,
   "cats": [
    {
@@ -1519,7 +1519,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 45,
+    "cur": 46,
     "total": 62,
     "items": [
      [
@@ -1910,8 +1910,9 @@ window.PBZ_DATA = {
      [
       "同心双鱼佩",
       "ZhengDaoDaYing",
-      0,
-      "accessory__AC_LowShachi"
+      1,
+      "accessory__AC_LowShachi",
+      0
      ],
      [
       "残破容器",
@@ -3362,7 +3363,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 79,
+    "cur": 80,
     "total": 130,
     "items": [
      [
@@ -3883,7 +3884,7 @@ window.PBZ_DATA = {
      [
       "双侠的记忆之花 · 其一：正道的决定",
       "ZhengDaoDaYing",
-      0
+      1
      ],
      [
       "众正道头领的记忆之花 · 其四：绝境",
@@ -4085,8 +4086,8 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 32,
-  "active": 16,
+  "done": 33,
+  "active": 15,
   "failed": 0,
   "none": 16,
   "total": 64,
@@ -4745,26 +4746,6 @@ window.PBZ_DATA = {
     "stage": 3
    },
    {
-    "key": "MoJiaoZhiNv",
-    "zh": "魔教之女",
-    "type": "异闻",
-    "state": "active",
-    "steps": [
-     [
-      "S1",
-      "女弟子口中的女子是谁？",
-      1
-     ],
-     [
-      "1",
-      "还会遇到红衣女剑客吗？",
-      0
-     ]
-    ],
-    "goal": "女弟子口中的女子是谁？",
-    "stage": 1
-   },
-   {
     "key": "XiaoCui",
     "zh": "小翠",
     "type": "异闻",
@@ -5078,6 +5059,24 @@ window.PBZ_DATA = {
       "2",
       "已救治所有伤员飞贼，回到飞贼聚集的营地告知玉儿",
       2
+     ]
+    ]
+   },
+   {
+    "key": "MoJiaoZhiNv",
+    "zh": "魔教之女",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "还会遇到红衣女剑客吗？",
+      2
+     ],
+     [
+      "S1",
+      "女弟子口中的女子是谁？",
+      1
      ]
     ]
    },
