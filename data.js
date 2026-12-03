@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-03T22:08:45.889Z",
+ "generatedAt": "2026-12-03T23:08:12.902Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.03-23.07.25",
-  "playSeconds": 119004,
+  "savedAt": "2026.12.04-00.07.38",
+  "playSeconds": 121615,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Pangzhen_WP",
-  "deaths": 113,
-  "dust": 1499078,
+  "deaths": 115,
+  "dust": 1426937,
   "remainingDays": 55
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.03-23.07.25",
-   "playSeconds": 119004,
+   "savedAt": "2026.12.04-00.07.38",
+   "playSeconds": 121615,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Pangzhen_WP",
-   "deaths": 113,
-   "dust": 1499078,
+   "deaths": 115,
+   "dust": 1426937,
    "remainingDays": 55
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.03-23.07.14",
-   "playSeconds": 118993,
+   "savedAt": "2026.12.04-00.06.27",
+   "playSeconds": 121544,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Zhengdaodaying_WP",
-   "deaths": 113,
-   "dust": 1499078,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 115,
+   "dust": 1441505,
    "remainingDays": 55
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.03-23.04.28",
-   "playSeconds": 118843,
+   "savedAt": "2026.12.04-00.02.42",
+   "playSeconds": 121319,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Pangzhen_WP",
-   "deaths": 113,
-   "dust": 1543500,
+   "deaths": 115,
+   "dust": 1436690,
    "remainingDays": 55
   },
   {
@@ -746,7 +746,13 @@ window.PBZ_DATA = {
    "map": "PangZhen",
    "order": 27,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 90559
+    }
+   }
   },
   {
    "id": "BP_Monster_WuXuan",
@@ -1182,7 +1188,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 343,
+  "cur": 354,
   "total": 509,
   "cats": [
    {
@@ -1270,7 +1276,7 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "weapon__PoJun",
-      25
+      26
      ],
      [
       "天煞双钺",
@@ -1320,7 +1326,7 @@ window.PBZ_DATA = {
       "LuJiaCun",
       1,
       "weapon__LuanYing",
-      25
+      27
      ],
      [
       "天玄青铜剑",
@@ -1384,7 +1390,7 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "shaqi__TieGongZhuQuanTao",
-      22
+      23
      ],
      [
       "墨血无痕",
@@ -1576,7 +1582,7 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "accessory__AC_HeavyAttackCost",
-      0
+      1
      ],
      [
       "古甲残片",
@@ -2061,7 +2067,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 112,
+    "cur": 119,
     "total": 161,
     "items": [
      [
@@ -2392,7 +2398,7 @@ window.PBZ_DATA = {
      [
       "庞镇杀气塔顶",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "护法四像镜",
@@ -2402,7 +2408,7 @@ window.PBZ_DATA = {
      [
       "庞镇杀气塔上部一层",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "冰湖船坞",
@@ -2412,7 +2418,7 @@ window.PBZ_DATA = {
      [
       "庞镇杀气塔下部外侧",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "梅谷乐坊船坞",
@@ -2437,12 +2443,12 @@ window.PBZ_DATA = {
      [
       "庞镇杀气塔炉内",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "庞镇杀气塔底部船坞",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "水行帮船坞",
@@ -2452,7 +2458,7 @@ window.PBZ_DATA = {
      [
       "梅谷村小张藏身处",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "梅谷村东岛船坞",
@@ -2462,7 +2468,7 @@ window.PBZ_DATA = {
      [
       "庞镇杀气塔下部通道",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "梅谷村西岛船坞",
@@ -2947,7 +2953,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 25,
+    "cur": 27,
     "total": 40,
     "items": [
      [
@@ -3043,7 +3049,7 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3053,7 +3059,7 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3155,7 +3161,7 @@ window.PBZ_DATA = {
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 25,
+    "cur": 26,
     "total": 40,
     "items": [
      [
@@ -3251,7 +3257,7 @@ window.PBZ_DATA = {
      [
       "黑石",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "黑石",
@@ -3363,7 +3369,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 80,
+    "cur": 81,
     "total": 130,
     "items": [
      [
@@ -3529,7 +3535,7 @@ window.PBZ_DATA = {
      [
       "水行帮众的记忆之花 · 其一：捕鱼",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "烟儿的记忆之花 · 其二：血脉",
@@ -4024,12 +4030,12 @@ window.PBZ_DATA = {
   "weapons": [
    {
     "zh": "破军",
-    "level": 25,
+    "level": 26,
     "key": "weapon__PoJun"
    },
    {
     "zh": "乱莺剑",
-    "level": 25,
+    "level": 27,
     "key": "weapon__LuanYing",
     "inHand": true
    }
@@ -4037,7 +4043,7 @@ window.PBZ_DATA = {
   "shaqi": [
    {
     "zh": "铁拳套",
-    "level": 22,
+    "level": 23,
     "key": "shaqi__TieGongZhuQuanTao"
    },
    {
@@ -4081,7 +4087,11 @@ window.PBZ_DATA = {
     "level": 2,
     "key": "accessory__AC_Combo"
    },
-   null,
+   {
+    "zh": "正气凌然",
+    "level": 1,
+    "key": "accessory__AC_HeavyAttackCost"
+   },
    null
   ]
  },
@@ -4714,6 +4724,11 @@ window.PBZ_DATA = {
      [
       "S1",
       "再次与友善的鬼差见面",
+      2
+     ],
+     [
+      "S2",
+      "再次与鬼斩客见面",
       1
      ],
      [
@@ -4727,11 +4742,6 @@ window.PBZ_DATA = {
       0
      ],
      [
-      "S2",
-      "再次与鬼斩客见面",
-      0
-     ],
-     [
       "2-1",
       "将找到的浑源石交给友善的鬼差（庞镇）",
       0
@@ -4742,8 +4752,9 @@ window.PBZ_DATA = {
       0
      ]
     ],
-    "goal": "再次与友善的鬼差见面",
-    "stage": 3
+    "goal": "再次与鬼斩客见面",
+    "stage": 4,
+    "tracked": true
    },
    {
     "key": "XiaoCui",
@@ -5410,7 +5421,7 @@ window.PBZ_DATA = {
       "2",
       "找到小张藏匿于各地的分身",
       1,
-      3,
+      4,
       5
      ]
     ],
@@ -5456,7 +5467,9 @@ window.PBZ_DATA = {
      [
       "5",
       "集齐梅谷湖一带的奇珍异宝",
-      0
+      1,
+      0,
+      3
      ],
      [
       "6",
@@ -5474,6 +5487,7 @@ window.PBZ_DATA = {
       0
      ]
     ],
+    "goal": "集齐梅谷湖一带的奇珍异宝",
     "stage": 7
    },
    {
