@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-04T21:50:44.264Z",
+ "generatedAt": "2026-12-04T21:52:20.382Z",
  "latest": {
   "name": "ManualSave14",
   "savedAt": "2026.12.04-22.50.15",
@@ -1142,6 +1142,20 @@ window.PBZ_DATA = {
    }
   },
   {
+   "id": "BP_Monster_IronMaskMan_Boss",
+   "zh": "铁面",
+   "map": "DengDingShanDao",
+   "order": 7.5,
+   "counted": false,
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 100694
+    }
+   }
+  },
+  {
    "id": "BP_Monster_MBoss",
    "zh": "昆仑叛教者：荒行子",
    "map": "DengDingShanDao",
@@ -1256,20 +1270,6 @@ window.PBZ_DATA = {
    "order": 6,
    "counted": true,
    "records": {}
-  },
-  {
-   "id": "BP_Monster_IronMaskMan_Boss",
-   "zh": "IronMaskMan_Boss",
-   "map": "Unknown",
-   "order": 999,
-   "counted": false,
-   "records": {
-    "0_3": {
-     "attempts": 1,
-     "kills": 1,
-     "bestMs": 100694
-    }
-   }
   }
  ],
  "collection": {
