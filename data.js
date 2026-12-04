@@ -1,49 +1,60 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-03T23:08:12.902Z",
+ "generatedAt": "2026-12-04T21:50:44.264Z",
  "latest": {
-  "name": "AutoSave0",
-  "savedAt": "2026.12.04-00.07.38",
-  "playSeconds": 121615,
+  "name": "ManualSave14",
+  "savedAt": "2026.12.04-22.50.15",
+  "playSeconds": 135547,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Pangzhen_WP",
-  "deaths": 115,
-  "dust": 1426937,
-  "remainingDays": 55
+  "level": "PBZ_Houjie_WP",
+  "deaths": 119,
+  "dust": 1326638,
+  "remainingDays": 54
  },
  "slots": [
   {
-   "name": "AutoSave0",
-   "savedAt": "2026.12.04-00.07.38",
-   "playSeconds": 121615,
+   "name": "ManualSave14",
+   "savedAt": "2026.12.04-22.50.15",
+   "playSeconds": 135547,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
-   "deaths": 115,
-   "dust": 1426937,
-   "remainingDays": 55
+   "level": "PBZ_Houjie_WP",
+   "deaths": 119,
+   "dust": 1326638,
+   "remainingDays": 54
+  },
+  {
+   "name": "AutoSave0",
+   "savedAt": "2026.12.04-22.50.08",
+   "playSeconds": 135541,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Houjie_WP",
+   "deaths": 119,
+   "dust": 1326638,
+   "remainingDays": 54
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.04-00.06.27",
-   "playSeconds": 121544,
+   "savedAt": "2026.12.04-22.50.08",
+   "playSeconds": 135541,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
-   "deaths": 115,
-   "dust": 1441505,
-   "remainingDays": 55
+   "level": "PBZ_Houjie_WP",
+   "deaths": 119,
+   "dust": 1326638,
+   "remainingDays": 54
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.04-00.02.42",
-   "playSeconds": 121319,
+   "savedAt": "2026.12.04-22.39.06",
+   "playSeconds": 134963,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
-   "deaths": 115,
-   "dust": 1436690,
-   "remainingDays": 55
+   "level": "PBZ_Xigu_WP",
+   "deaths": 119,
+   "dust": 1325813,
+   "remainingDays": 54
   },
   {
    "name": "ManualSave13",
@@ -410,7 +421,13 @@ window.PBZ_DATA = {
    "map": "XiGu",
    "order": 23,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 204735
+    }
+   }
   },
   {
    "id": "BP_Monster_QiShu_Bing",
@@ -418,7 +435,13 @@ window.PBZ_DATA = {
    "map": "XiGu",
    "order": 24,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 168790
+    }
+   }
   },
   {
    "id": "BP_Monster_MoTian_LongZhu_01",
@@ -984,7 +1007,13 @@ window.PBZ_DATA = {
    "map": "MeiGuHu",
    "order": 14,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 75834
+    }
+   }
   },
   {
    "id": "BP_Monster_QiShu_Du",
@@ -1048,7 +1077,13 @@ window.PBZ_DATA = {
    "map": "MeiGuHu",
    "order": 19,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 221479
+    }
+   }
   },
   {
    "id": "BP_Monster_MobMan_Elite",
@@ -1056,7 +1091,13 @@ window.PBZ_DATA = {
    "map": "DengDingShanDao",
    "order": 4,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 82444
+    }
+   }
   },
   {
    "id": "BP_Monster_GreatBladeMan",
@@ -1064,7 +1105,13 @@ window.PBZ_DATA = {
    "map": "DengDingShanDao",
    "order": 5,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 87064
+    }
+   }
   },
   {
    "id": "BP_Monster_YanYan_Club",
@@ -1072,7 +1119,13 @@ window.PBZ_DATA = {
    "map": "DengDingShanDao",
    "order": 6,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 110568
+    }
+   }
   },
   {
    "id": "BP_Monster_JadeMaskMan",
@@ -1080,7 +1133,13 @@ window.PBZ_DATA = {
    "map": "DengDingShanDao",
    "order": 7,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 171039
+    }
+   }
   },
   {
    "id": "BP_Monster_MBoss",
@@ -1088,7 +1147,13 @@ window.PBZ_DATA = {
    "map": "DengDingShanDao",
    "order": 8,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 1,
+     "bestMs": 143213
+    }
+   }
   },
   {
    "id": "BP_Monster_MBossVariants",
@@ -1096,7 +1161,13 @@ window.PBZ_DATA = {
    "map": "DengDingShanDao",
    "order": 9,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 254015
+    }
+   }
   },
   {
    "id": "BP_Monster_FengXueDaoKe",
@@ -1185,16 +1256,30 @@ window.PBZ_DATA = {
    "order": 6,
    "counted": true,
    "records": {}
+  },
+  {
+   "id": "BP_Monster_IronMaskMan_Boss",
+   "zh": "IronMaskMan_Boss",
+   "map": "Unknown",
+   "order": 999,
+   "counted": false,
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 100694
+    }
+   }
   }
  ],
  "collection": {
-  "cur": 354,
+  "cur": 402,
   "total": 509,
   "cats": [
    {
     "id": "weapons",
     "zh": "主武器",
-    "cur": 14,
+    "cur": 17,
     "total": 23,
     "items": [
      [
@@ -1216,7 +1301,7 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "weapon__Long",
-      1
+      30
      ],
      [
       "黑伤双刃",
@@ -1255,14 +1340,16 @@ window.PBZ_DATA = {
      [
       "玉双环",
       "DengDingShanDao",
-      0,
-      "weapon__JadeDualChakram"
+      1,
+      "weapon__JadeDualChakram",
+      1
      ],
      [
       "荡寇凶刃",
       "DengDingShanDao",
-      0,
-      "weapon__HorizontalBlade"
+      1,
+      "weapon__HorizontalBlade",
+      1
      ],
      [
       "别离残钩",
@@ -1276,13 +1363,14 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "weapon__PoJun",
-      26
+      20
      ],
      [
       "天煞双钺",
       "MeiGuHu",
-      0,
-      "weapon__TianShaShuangYue"
+      1,
+      "weapon__TianShaShuangYue",
+      1
      ],
      [
       "白影",
@@ -1319,14 +1407,14 @@ window.PBZ_DATA = {
       "LuJiaCun",
       1,
       "weapon__YuuBlade",
-      22
+      1
      ],
      [
       "乱莺剑",
       "LuJiaCun",
       1,
       "weapon__LuanYing",
-      27
+      30
      ],
      [
       "天玄青铜剑",
@@ -1354,7 +1442,7 @@ window.PBZ_DATA = {
    {
     "id": "shaqi",
     "zh": "影之武装",
-    "cur": 19,
+    "cur": 22,
     "total": 24,
     "items": [
      [
@@ -1383,32 +1471,35 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "shaqi__MiaoShouFeiDao",
-      24
+      29
      ],
      [
       "铁拳套",
       "FuJiZhiLin",
       1,
       "shaqi__TieGongZhuQuanTao",
-      23
+      1
      ],
      [
       "墨血无痕",
       "DengDingShanDao",
-      0,
-      "shaqi__Mojian"
+      1,
+      "shaqi__Mojian",
+      1
      ],
      [
       "血滴子",
       "DengDingShanDao",
-      0,
-      "shaqi__XueDiZi"
+      1,
+      "shaqi__XueDiZi",
+      26
      ],
      [
       "虚空华扇",
       "DengDingShanDao",
-      0,
-      "shaqi__XuKongHuaShan"
+      1,
+      "shaqi__XuKongHuaShan",
+      1
      ],
      [
       "火流星",
@@ -1511,7 +1602,7 @@ window.PBZ_DATA = {
       "ZhengDaoDaYing",
       1,
       "shaqi__JinGua",
-      22
+      29
      ],
      [
       "剑客召集令",
@@ -1525,7 +1616,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 46,
+    "cur": 53,
     "total": 62,
     "items": [
      [
@@ -1669,32 +1760,37 @@ window.PBZ_DATA = {
      [
       "绝望护符",
       "DengDingShanDao",
-      0,
-      "accessory__AC_BigHit"
+      1,
+      "accessory__AC_BigHit",
+      0
      ],
      [
       "粗糙煌心",
       "DengDingShanDao",
-      0,
-      "accessory__AC_MartialWeapon"
+      1,
+      "accessory__AC_MartialWeapon",
+      0
      ],
      [
       "绝地求生令",
       "DengDingShanDao",
-      0,
-      "accessory__AC_LowHealth"
+      1,
+      "accessory__AC_LowHealth",
+      0
      ],
      [
       "白山密令",
       "DengDingShanDao",
-      0,
-      "accessory__AC_ShachiAttack"
+      1,
+      "accessory__AC_ShachiAttack",
+      0
      ],
      [
       "绝技护符",
       "PangZhen",
-      0,
-      "accessory__AC_UltimateBreak"
+      1,
+      "accessory__AC_UltimateBreak",
+      0
      ],
      [
       "碧血云天",
@@ -1820,14 +1916,16 @@ window.PBZ_DATA = {
      [
       "雪与血",
       "HouJie",
-      0,
-      "accessory__AC_Bleed"
+      1,
+      "accessory__AC_Bleed",
+      0
      ],
      [
       "瑞狮火球",
       "HouJie",
-      0,
-      "accessory__AC_Ignite"
+      1,
+      "accessory__AC_Ignite",
+      0
      ],
      [
       "避雷符",
@@ -1918,7 +2016,7 @@ window.PBZ_DATA = {
       "ZhengDaoDaYing",
       1,
       "accessory__AC_LowShachi",
-      0
+      1
      ],
      [
       "残破容器",
@@ -1932,7 +2030,7 @@ window.PBZ_DATA = {
       "ZhengDaoDaYing",
       1,
       "accessory__AC_UltimateCharge",
-      0
+      2
      ],
      [
       "灭法冰棱",
@@ -2067,7 +2165,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 119,
+    "cur": 131,
     "total": 161,
     "items": [
      [
@@ -2183,7 +2281,7 @@ window.PBZ_DATA = {
      [
       "清道夫豢养处",
       "XiGu",
-      0
+      1
      ],
      [
       "飞贼营地",
@@ -2283,42 +2381,42 @@ window.PBZ_DATA = {
      [
       "铁杀营地",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "圣母娘娘宗祠",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "横刀平台",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "囚笼洞口",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "宗祠外山门",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "祭拜圣母之路",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "囚笼道",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "无名铃铛",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "秘密卸货处",
@@ -2423,7 +2521,7 @@ window.PBZ_DATA = {
      [
       "梅谷乐坊船坞",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "陆家村浅滩船坞",
@@ -2483,12 +2581,12 @@ window.PBZ_DATA = {
      [
       "白蛇屋",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "白蛇屋船坞",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "湖中龙柱船坞",
@@ -2880,7 +2978,7 @@ window.PBZ_DATA = {
    {
     "id": "challenges",
     "zh": "挑战",
-    "cur": 10,
+    "cur": 11,
     "total": 13,
     "items": [
      [
@@ -2901,7 +2999,7 @@ window.PBZ_DATA = {
      [
       "榕树之心",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "榕树之心",
@@ -2953,7 +3051,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 27,
+    "cur": 32,
     "total": 40,
     "items": [
      [
@@ -3009,22 +3107,22 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "杀气琥珀",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "杀气琥珀",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "杀气琥珀",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3064,7 +3162,7 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3161,7 +3259,7 @@ window.PBZ_DATA = {
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 26,
+    "cur": 31,
     "total": 40,
     "items": [
      [
@@ -3217,22 +3315,22 @@ window.PBZ_DATA = {
      [
       "黑石",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "黑石",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "黑石",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "黑石",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "黑石",
@@ -3267,7 +3365,7 @@ window.PBZ_DATA = {
      [
       "黑石",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "黑石",
@@ -3369,7 +3467,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 81,
+    "cur": 93,
     "total": 130,
     "items": [
      [
@@ -3470,32 +3568,32 @@ window.PBZ_DATA = {
      [
       "关于“荒行子”的记忆之花 · 其五：诛邪",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "关于“荒行子”的记忆之花 · 其三：同道殊途",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "关于“荒行子”的记忆之花 · 其六：崭新的道路",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "关于“荒行子”的记忆之花 · 其一：守，守，守",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "关于“荒行子”的记忆之花 · 其二：最后的支柱",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "关于“荒行子”的记忆之花 · 其四：何以歼敌？",
       "DengDingShanDao",
-      0
+      1
      ],
      [
       "舞狮尊主的记忆之花 · 其三：虚实",
@@ -3555,12 +3653,12 @@ window.PBZ_DATA = {
      [
       "冷荼的记忆之花 · 其三：无限煌心",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "烟儿的记忆之花 · 其四：烟千岁",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "烟儿的记忆之花 · 其五：供奉",
@@ -3580,7 +3678,7 @@ window.PBZ_DATA = {
      [
       "冷荼的记忆之花 · 其一：紫色碎片",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "再会兄长·记忆之花 · 其二：连枝",
@@ -3595,7 +3693,7 @@ window.PBZ_DATA = {
      [
       "冷荼的记忆之花 · 其二：分享",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "烟儿的记忆之花 · 其三：投湖",
@@ -3765,7 +3863,7 @@ window.PBZ_DATA = {
      [
       "白雪儿·记忆之花 · 其一：儿时的老树",
       "HouJie",
-      0
+      1
      ],
      [
       "关于“山庄实验”的记忆之花 · 其三：消失的暗道",
@@ -3780,7 +3878,7 @@ window.PBZ_DATA = {
      [
       "白雪儿·记忆之花 · 其二：用心悔过",
       "HouJie",
-      0
+      1
      ],
      [
       "众正道头领的记忆之花 · 其六：最好的时候",
@@ -4029,27 +4127,27 @@ window.PBZ_DATA = {
  "equipment": {
   "weapons": [
    {
-    "zh": "破军",
-    "level": 26,
-    "key": "weapon__PoJun"
+    "zh": "长形黑伤",
+    "level": 30,
+    "key": "weapon__Long",
+    "inHand": true
    },
    {
     "zh": "乱莺剑",
-    "level": 27,
-    "key": "weapon__LuanYing",
-    "inHand": true
+    "level": 30,
+    "key": "weapon__LuanYing"
    }
   ],
   "shaqi": [
    {
-    "zh": "铁拳套",
-    "level": 23,
-    "key": "shaqi__TieGongZhuQuanTao"
+    "zh": "血滴子",
+    "level": 26,
+    "key": "shaqi__XueDiZi"
    },
    {
-    "zh": "妙手飞刀",
-    "level": 24,
-    "key": "shaqi__MiaoShouFeiDao"
+    "zh": "长柄金瓜",
+    "level": 29,
+    "key": "shaqi__JinGua"
    }
   ],
   "medicines": [
@@ -4092,60 +4190,64 @@ window.PBZ_DATA = {
     "level": 1,
     "key": "accessory__AC_HeavyAttackCost"
    },
-   null
+   {
+    "zh": "无名大师的扳指",
+    "level": 2,
+    "key": "accessory__AC_UltimateCharge"
+   }
   ]
  },
  "quests": {
-  "done": 33,
-  "active": 15,
+  "done": 47,
+  "active": 8,
   "failed": 0,
-  "none": 16,
+  "none": 9,
   "total": 64,
   "list": [
    {
-    "key": "MainCh2-XinZhiZongJi",
-    "zh": "心之踪迹",
+    "key": "MainCh3-PoJu",
+    "zh": "破局",
     "type": "故事",
     "state": "active",
     "steps": [
      [
       "1",
-      "前往庞镇后街玉儿的家",
-      2
+      "进入戏梦山庄",
+      1
      ],
      [
-      "6",
-      "打开舞狮馆的大门",
-      2
-     ],
-     [
-      "7",
-      "深入舞狮馆，探访舞狮尊主",
-      2
+      "2",
+      "寻找装载着“煌心”的“圣躯”所在地",
+      0
      ],
      [
       "3",
-      "前往景炀轩拜访雷当",
-      2
+      "前往断魂山",
+      0
      ],
      [
-      "4",
-      "找雷当修复烈焰狮头",
-      2
+      "S1",
+      "找到“戏票”",
+      0
+     ],
+     [
+      "S3",
+      "继续前进，找到可以轰开的墙壁",
+      0
      ],
      [
       "S2",
-      "找到进入戏梦山庄的路",
-      2
+      "用戏票打开戏楼的大门",
+      0
      ],
      [
-      "S5",
-      "由青蛇屋中的密道进入戏梦山庄",
-      1
+      "S4",
+      "以虎炮轰开墙壁",
+      0
      ]
     ],
-    "goal": "由青蛇屋中的密道进入戏梦山庄",
-    "stage": 7
+    "goal": "进入戏梦山庄",
+    "stage": 1
    },
    {
     "key": "MainCh1-2-GangTieJuTa",
@@ -4298,80 +4400,54 @@ window.PBZ_DATA = {
     ]
    },
    {
+    "key": "MainCh2-XinZhiZongJi",
+    "zh": "心之踪迹",
+    "type": "故事",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "前往庞镇后街玉儿的家",
+      2
+     ],
+     [
+      "6",
+      "打开舞狮馆的大门",
+      2
+     ],
+     [
+      "7",
+      "深入舞狮馆，探访舞狮尊主",
+      2
+     ],
+     [
+      "3",
+      "前往景炀轩拜访雷当",
+      2
+     ],
+     [
+      "4",
+      "找雷当修复烈焰狮头",
+      2
+     ],
+     [
+      "S2",
+      "找到进入戏梦山庄的路",
+      2
+     ],
+     [
+      "S5",
+      "由青蛇屋中的密道进入戏梦山庄",
+      2
+     ]
+    ]
+   },
+   {
     "key": "MainCh3-LongYuZuo",
     "zh": "断魂",
     "type": "故事",
     "state": "none",
     "stepCount": 1
-   },
-   {
-    "key": "MainCh3-PoJu",
-    "zh": "破局",
-    "type": "故事",
-    "state": "none",
-    "stepCount": 7
-   },
-   {
-    "key": "HongFangZi",
-    "zh": "红房子",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "S2",
-      "在未来探索中留意进入红房子的办法",
-      1
-     ],
-     [
-      "S1",
-      "“红房子”中有梦差的秘密",
-      1
-     ],
-     [
-      "1",
-      "使用人偶舌头进入红房子",
-      0
-     ]
-    ],
-    "goal": "“红房子”中有梦差的秘密",
-    "stage": 1
-   },
-   {
-    "key": "HuanShuPiPa",
-    "zh": "幻术琵琶",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "S1",
-      "在庞镇找到幻鬼",
-      2
-     ],
-     [
-      "1",
-      "找到弦者琵琶的琴头，琴弦和背板",
-      1,
-      2,
-      3
-     ],
-     [
-      "S2",
-      "开船前往梅谷湖以北进行探查",
-      1
-     ],
-     [
-      "2",
-      "让幻鬼修复幻术琵琶",
-      0
-     ],
-     [
-      "3",
-      "在梅谷湖的幻境之门弹奏琵琶",
-      0
-     ]
-    ],
-    "goal": "开船前往梅谷湖以北进行探查",
-    "stage": 2
    },
    {
     "key": "HuXinMiMi",
@@ -4395,11 +4471,14 @@ window.PBZ_DATA = {
       2
      ],
      [
+      "S2",
+      "在红房子寻找水晶人偶眼珠【阳】",
+      2
+     ],
+     [
       "S4",
       "找到带有符印的稻草人，击败藏匿的“灭法之法”",
-      1,
-      3,
-      4
+      2
      ],
      [
       "3",
@@ -4417,125 +4496,13 @@ window.PBZ_DATA = {
       0
      ],
      [
-      "S2",
-      "在红房子寻找水晶人偶眼珠【阳】",
-      0
-     ],
-     [
       "S3",
       "寻找九十九号人偶并镶入水晶眼珠",
       0
      ]
     ],
     "goal": "找到进入湖心的方法",
-    "stage": 4
-   },
-   {
-    "key": "KunLunSanJie",
-    "zh": "昆仑三杰",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "S3",
-      "在庞镇找到魏三船",
-      2
-     ],
-     [
-      "S1",
-      "昆仑三杰究竟发生了什么？",
-      2
-     ],
-     [
-      "1",
-      "打开正道大营的外门并进入",
-      2
-     ],
-     [
-      "S2",
-      "前往昆仑三杰带领群雄抗击怪面的正道大营",
-      2
-     ],
-     [
-      "2",
-      "前往正道大营深处的校场",
-      2
-     ],
-     [
-      "S4",
-      "进入枷笼山寻找荒行子",
-      1
-     ],
-     [
-      "3",
-      "登上山顶寻找荒行子",
-      0
-     ],
-     [
-      "4",
-      "进入宗祠面对荒行子",
-      0
-     ],
-     [
-      "5",
-      "使用血滴子打开娘娘像基座上的机关",
-      0
-     ]
-    ],
-    "goal": "进入枷笼山寻找荒行子",
     "stage": 6
-   },
-   {
-    "key": "QiShengHeLai",
-    "zh": "泣声何来",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "找到哭声的来历",
-      2
-     ],
-     [
-      "2",
-      "哭泣声似乎来自这片森林的最深处",
-      2
-     ],
-     [
-      "S1",
-      "弦者在北边的山中？",
-      1
-     ],
-     [
-      "3",
-      "登上顶峰的“宗祠”寻找哭声的来源",
-      0
-     ],
-     [
-      "4",
-      "进入“宗祠”的地下",
-      0
-     ]
-    ],
-    "goal": "弦者在北边的山中？",
-    "stage": 3
-   },
-   {
-    "key": "RenOuZhongShu",
-    "zh": "梦差幻境",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "打开通往梦差幻境的全部三扇门",
-      1,
-      2,
-      3
-     ]
-    ],
-    "goal": "打开通往梦差幻境的全部三扇门",
-    "stage": 1
    },
    {
     "key": "SanMianHunDun",
@@ -4588,28 +4555,6 @@ window.PBZ_DATA = {
     "stage": 2
    },
    {
-    "key": "XiLouFeiXu",
-    "zh": "浮华引",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "收集湖面上全部的记忆之花",
-      1,
-      5,
-      6
-     ],
-     [
-      "2",
-      "找到隐匿在梅谷湖湖中岛屿上的烟千岁",
-      0
-     ]
-    ],
-    "goal": "收集湖面上全部的记忆之花",
-    "stage": 1
-   },
-   {
     "key": "XueMaiJueXing",
     "zh": "血脉觉醒",
     "type": "迷局",
@@ -4637,6 +4582,62 @@ window.PBZ_DATA = {
     "stage": 1
    },
    {
+    "key": "HongFangZi",
+    "zh": "红房子",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "S2",
+      "在未来探索中留意进入红房子的办法",
+      2
+     ],
+     [
+      "S1",
+      "“红房子”中有梦差的秘密",
+      2
+     ],
+     [
+      "1",
+      "使用人偶舌头进入红房子",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "HuanShuPiPa",
+    "zh": "幻术琵琶",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "S1",
+      "在庞镇找到幻鬼",
+      2
+     ],
+     [
+      "1",
+      "找到弦者琵琶的琴头，琴弦和背板",
+      2
+     ],
+     [
+      "S2",
+      "开船前往梅谷湖以北进行探查",
+      2
+     ],
+     [
+      "2",
+      "让幻鬼修复幻术琵琶",
+      2
+     ],
+     [
+      "3",
+      "在梅谷湖的幻境之门弹奏琵琶",
+      2
+     ]
+    ]
+   },
+   {
     "key": "JiGuanChuan",
     "zh": "机关船",
     "type": "迷局",
@@ -4661,6 +4662,123 @@ window.PBZ_DATA = {
       "2",
       "将杀气核心装在机关船上",
       0
+     ]
+    ]
+   },
+   {
+    "key": "KunLunSanJie",
+    "zh": "昆仑三杰",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "S3",
+      "在庞镇找到魏三船",
+      2
+     ],
+     [
+      "S1",
+      "昆仑三杰究竟发生了什么？",
+      2
+     ],
+     [
+      "1",
+      "打开正道大营的外门并进入",
+      2
+     ],
+     [
+      "S2",
+      "前往昆仑三杰带领群雄抗击怪面的正道大营",
+      2
+     ],
+     [
+      "2",
+      "前往正道大营深处的校场",
+      2
+     ],
+     [
+      "3",
+      "登上山顶寻找荒行子",
+      2
+     ],
+     [
+      "S4",
+      "进入枷笼山寻找荒行子",
+      2
+     ],
+     [
+      "4",
+      "进入宗祠面对荒行子",
+      2
+     ],
+     [
+      "5",
+      "使用血滴子打开娘娘像基座上的机关",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "QiShengHeLai",
+    "zh": "泣声何来",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "找到哭声的来历",
+      2
+     ],
+     [
+      "2",
+      "哭泣声似乎来自这片森林的最深处",
+      2
+     ],
+     [
+      "S1",
+      "弦者在北边的山中？",
+      2
+     ],
+     [
+      "3",
+      "登上顶峰的“宗祠”寻找哭声的来源",
+      2
+     ],
+     [
+      "4",
+      "进入“宗祠”的地下",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "RenOuZhongShu",
+    "zh": "梦差幻境",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "打开通往梦差幻境的全部三扇门",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "XiLouFeiXu",
+    "zh": "浮华引",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "收集湖面上全部的记忆之花",
+      2
+     ],
+     [
+      "2",
+      "找到隐匿在梅谷湖湖中岛屿上的烟千岁",
+      2
      ]
     ]
    },
@@ -4753,8 +4871,7 @@ window.PBZ_DATA = {
      ]
     ],
     "goal": "再次与鬼斩客见面",
-    "stage": 4,
-    "tracked": true
+    "stage": 4
    },
    {
     "key": "XiaoCui",
@@ -4765,36 +4882,36 @@ window.PBZ_DATA = {
      [
       "1",
       "找到小翠的爷爷",
-      1
+      2
      ],
      [
       "2",
       "打开上山的门",
-      0
+      2
      ],
      [
       "2-ex",
       "陆三迁会到达宗祠吗？",
-      0
+      2
      ],
      [
       "3",
       "救出牢笼中的陆三迁",
-      0
+      2
      ],
      [
       "4-A",
       "陆三迁喝下了无根仙露，以后会再遇见他吗？",
-      0
-     ],
-     [
-      "4-B",
-      "陆三迁命不久矣，以后会再遇见他吗？",
-      0
+      2
      ],
      [
       "5",
       "找到小翠的父母",
+      1
+     ],
+     [
+      "4-B",
+      "陆三迁命不久矣，以后会再遇见他吗？",
       0
      ],
      [
@@ -4803,8 +4920,8 @@ window.PBZ_DATA = {
       0
      ]
     ],
-    "goal": "找到小翠的爷爷",
-    "stage": 1
+    "goal": "找到小翠的父母",
+    "stage": 6
    },
    {
     "key": "LanJiaGongZi",
@@ -4863,6 +4980,29 @@ window.PBZ_DATA = {
      [
       "3",
       "找到并击败毕桃桃的人偶",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "BaiXue",
+    "zh": "白雪儿",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "与陈柱身边的女性人偶对话",
+      2
+     ],
+     [
+      "2",
+      "到庞镇后街找到白雪儿的肉身",
+      2
+     ],
+     [
+      "3",
+      "到白雪儿所说的后街水井旁的大树下查探",
       2
      ]
     ]
@@ -5038,6 +5178,19 @@ window.PBZ_DATA = {
     ]
    },
    {
+    "key": "JiangHuRenShi",
+    "zh": "横刀",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "击杀横刀队长后，回来告知江湖豪杰",
+      2
+     ]
+    ]
+   },
+   {
     "key": "JianXiYiShi",
     "zh": "见习医师",
     "type": "异闻",
@@ -5069,6 +5222,29 @@ window.PBZ_DATA = {
      [
       "2",
       "已救治所有伤员飞贼，回到飞贼聚集的营地告知玉儿",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "LiuYi",
+    "zh": "英雄悲歌",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "找到墨玑子的遗物",
+      2
+     ],
+     [
+      "2",
+      "将墨玑子的染血剑带给柳义",
+      2
+     ],
+     [
+      "3",
+      "拔出墨玑子的剑",
       2
      ]
     ]
@@ -5204,6 +5380,24 @@ window.PBZ_DATA = {
     ]
    },
    {
+    "key": "WuXiangWang",
+    "zh": "勿相忘",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "S1",
+      "庞镇酒楼楼顶，那不断念叨着“周师兄”的女子是被移魂了吗？",
+      2
+     ],
+     [
+      "1",
+      "将周平子遗书交给庞镇中一名叫“雨玲”的女子",
+      2
+     ]
+    ]
+   },
+   {
     "key": "XiangJianHeJi",
     "zh": "相煎何急",
     "type": "异闻",
@@ -5312,6 +5506,24 @@ window.PBZ_DATA = {
     ]
    },
    {
+    "key": "YongShengDaoZhu",
+    "zh": "赎罪名单",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "帮头痛欲裂的怪面找到赎罪名单",
+      2
+     ],
+     [
+      "2",
+      "将名单交还给头痛欲裂的怪面",
+      2
+     ]
+    ]
+   },
+   {
     "key": "ZaiHuiXiongZhang",
     "zh": "再会兄长",
     "type": "异闻",
@@ -5328,13 +5540,6 @@ window.PBZ_DATA = {
       1
      ]
     ]
-   },
-   {
-    "key": "BaiXue",
-    "zh": "白雪儿",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 3
    },
    {
     "key": "CanCunZhiWu",
@@ -5358,20 +5563,6 @@ window.PBZ_DATA = {
     "stepCount": 2
    },
    {
-    "key": "JiangHuRenShi",
-    "zh": "横刀",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 1
-   },
-   {
-    "key": "LiuYi",
-    "zh": "英雄悲歌",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 3
-   },
-   {
     "key": "QuanXin",
     "zh": "拳心",
     "type": "异闻",
@@ -5386,25 +5577,11 @@ window.PBZ_DATA = {
     "stepCount": 2
    },
    {
-    "key": "WuXiangWang",
-    "zh": "勿相忘",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 2
-   },
-   {
     "key": "YiBiZhiDao",
     "zh": "以彼之道",
     "type": "异闻",
     "state": "none",
     "stepCount": 1
-   },
-   {
-    "key": "YongShengDaoZhu",
-    "zh": "赎罪名单",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 2
    },
    {
     "key": "JiaoTuSanKu",
@@ -5491,23 +5668,6 @@ window.PBZ_DATA = {
     "stage": 7
    },
    {
-    "key": "RongShuZhiXin",
-    "zh": "榕树之心",
-    "type": "收集",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "找到并调查各地的人面大榕树",
-      1,
-      4,
-      5
-     ]
-    ],
-    "goal": "找到并调查各地的人面大榕树",
-    "stage": 1
-   },
-   {
     "key": "QiXingJianZhen",
     "zh": "七星剑阵",
     "type": "收集",
@@ -5516,6 +5676,19 @@ window.PBZ_DATA = {
      [
       "1",
       "收集七星弟子的记忆之花",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "RongShuZhiXin",
+    "zh": "榕树之心",
+    "type": "收集",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "找到并调查各地的人面大榕树",
       2
      ]
     ]
@@ -5560,6 +5733,19 @@ window.PBZ_DATA = {
     ]
    },
    {
+    "key": "ZhengYiMengChen",
+    "zh": "正义蒙尘",
+    "type": "收集",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "收集荒行子的记忆之花",
+      2
+     ]
+    ]
+   },
+   {
     "key": "BaiYing",
     "zh": "白影",
     "type": "收集",
@@ -5569,13 +5755,6 @@ window.PBZ_DATA = {
    {
     "key": "LongZhu",
     "zh": "龙柱",
-    "type": "收集",
-    "state": "none",
-    "stepCount": 1
-   },
-   {
-    "key": "ZhengYiMengChen",
-    "zh": "正义蒙尘",
     "type": "收集",
     "state": "none",
     "stepCount": 1
