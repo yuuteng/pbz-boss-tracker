@@ -1,17 +1,50 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-04T21:52:20.382Z",
+ "generatedAt": "2026-12-04T22:52:20.459Z",
  "latest": {
-  "name": "ManualSave14",
-  "savedAt": "2026.12.04-22.50.15",
-  "playSeconds": 135547,
+  "name": "AutoSave0",
+  "savedAt": "2026.12.04-23.51.50",
+  "playSeconds": 137366,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Houjie_WP",
-  "deaths": 119,
-  "dust": 1326638,
-  "remainingDays": 54
+  "level": "PBZ_Huanshuyiji2_WP",
+  "deaths": 120,
+  "dust": 1549179,
+  "remainingDays": 53
  },
  "slots": [
+  {
+   "name": "AutoSave0",
+   "savedAt": "2026.12.04-23.51.50",
+   "playSeconds": 137366,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Huanshuyiji2_WP",
+   "deaths": 120,
+   "dust": 1549179,
+   "remainingDays": 53
+  },
+  {
+   "name": "AutoSave1",
+   "savedAt": "2026.12.04-23.51.50",
+   "playSeconds": 137366,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Huanshuyiji2_WP",
+   "deaths": 120,
+   "dust": 1549179,
+   "remainingDays": 53
+  },
+  {
+   "name": "AutoSave2",
+   "savedAt": "2026.12.04-23.49.29",
+   "playSeconds": 137240,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Huanshuyiji2_WP",
+   "deaths": 120,
+   "dust": 1543130,
+   "remainingDays": 53
+  },
   {
    "name": "ManualSave14",
    "savedAt": "2026.12.04-22.50.15",
@@ -21,39 +54,6 @@ window.PBZ_DATA = {
    "level": "PBZ_Houjie_WP",
    "deaths": 119,
    "dust": 1326638,
-   "remainingDays": 54
-  },
-  {
-   "name": "AutoSave0",
-   "savedAt": "2026.12.04-22.50.08",
-   "playSeconds": 135541,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Houjie_WP",
-   "deaths": 119,
-   "dust": 1326638,
-   "remainingDays": 54
-  },
-  {
-   "name": "AutoSave1",
-   "savedAt": "2026.12.04-22.50.08",
-   "playSeconds": 135541,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Houjie_WP",
-   "deaths": 119,
-   "dust": 1326638,
-   "remainingDays": 54
-  },
-  {
-   "name": "AutoSave2",
-   "savedAt": "2026.12.04-22.39.06",
-   "playSeconds": 134963,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Xigu_WP",
-   "deaths": 119,
-   "dust": 1325813,
    "remainingDays": 54
   },
   {
@@ -451,8 +451,8 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 14,
-     "kills": 3,
+     "attempts": 15,
+     "kills": 4,
      "bestMs": 37469
     }
    }
@@ -1273,7 +1273,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 402,
+  "cur": 410,
   "total": 509,
   "cats": [
    {
@@ -1442,7 +1442,7 @@ window.PBZ_DATA = {
    {
     "id": "shaqi",
     "zh": "影之武装",
-    "cur": 22,
+    "cur": 23,
     "total": 24,
     "items": [
      [
@@ -1518,8 +1518,9 @@ window.PBZ_DATA = {
      [
       "泥头车",
       "MeiGuHu",
-      0,
-      "shaqi__NiTouChe"
+      1,
+      "shaqi__NiTouChe",
+      23
      ],
      [
       "独眼弓",
@@ -1602,7 +1603,7 @@ window.PBZ_DATA = {
       "ZhengDaoDaYing",
       1,
       "shaqi__JinGua",
-      29
+      30
      ],
      [
       "剑客召集令",
@@ -2165,7 +2166,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 131,
+    "cur": 133,
     "total": 161,
     "items": [
      [
@@ -2501,7 +2502,7 @@ window.PBZ_DATA = {
      [
       "护法四像镜",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "庞镇杀气塔上部一层",
@@ -2511,7 +2512,7 @@ window.PBZ_DATA = {
      [
       "冰湖船坞",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "庞镇杀气塔下部外侧",
@@ -2978,7 +2979,7 @@ window.PBZ_DATA = {
    {
     "id": "challenges",
     "zh": "挑战",
-    "cur": 11,
+    "cur": 12,
     "total": 13,
     "items": [
      [
@@ -3044,7 +3045,7 @@ window.PBZ_DATA = {
      [
       "龙柱",
       "MeiGu_YiJi",
-      0
+      1
      ]
     ]
    },
@@ -3467,7 +3468,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 93,
+    "cur": 97,
     "total": 130,
     "items": [
      [
@@ -3703,12 +3704,12 @@ window.PBZ_DATA = {
      [
       "有关“闯入者”的记忆之花 · 其一：外围突破",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "有关“闯入者”的记忆之花 · 其二：探寻",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "风雪刀客的记忆之花 · 其六：封印",
@@ -4068,7 +4069,7 @@ window.PBZ_DATA = {
      [
       "玄礼的记忆之花 · 其二：天外之物",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "有关“禁忌浊经”的记忆之花 · 其三：归于覆没",
@@ -4083,7 +4084,7 @@ window.PBZ_DATA = {
      [
       "玄礼的记忆之花 · 其一：玄家后人",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "玄礼的记忆之花 · 其三：“龙”与“浊”",
@@ -4129,24 +4130,24 @@ window.PBZ_DATA = {
    {
     "zh": "长形黑伤",
     "level": 30,
-    "key": "weapon__Long",
-    "inHand": true
+    "key": "weapon__Long"
    },
    {
     "zh": "乱莺剑",
     "level": 30,
-    "key": "weapon__LuanYing"
+    "key": "weapon__LuanYing",
+    "inHand": true
    }
   ],
   "shaqi": [
    {
-    "zh": "血滴子",
-    "level": 26,
-    "key": "shaqi__XueDiZi"
+    "zh": "泥头车",
+    "level": 23,
+    "key": "shaqi__NiTouChe"
    },
    {
     "zh": "长柄金瓜",
-    "level": 29,
+    "level": 30,
     "key": "shaqi__JinGua"
    }
   ],
@@ -4486,6 +4487,11 @@ window.PBZ_DATA = {
       1
      ],
      [
+      "S3",
+      "寻找九十九号人偶并镶入水晶眼珠",
+      1
+     ],
+     [
       "4",
       "摧毁湖心“仪式”！",
       0
@@ -4494,14 +4500,9 @@ window.PBZ_DATA = {
       "S1",
       "收集四个“灭法之法”面具并进入“禁忌遗迹”",
       0
-     ],
-     [
-      "S3",
-      "寻找九十九号人偶并镶入水晶眼珠",
-      0
      ]
     ],
-    "goal": "找到进入湖心的方法",
+    "goal": "寻找九十九号人偶并镶入水晶眼珠",
     "stage": 6
    },
    {
@@ -4564,7 +4565,7 @@ window.PBZ_DATA = {
       "1",
       "找到五处龙柱，并完成所有试炼",
       1,
-      3,
+      4,
       5
      ],
      [
@@ -5645,7 +5646,7 @@ window.PBZ_DATA = {
       "5",
       "集齐梅谷湖一带的奇珍异宝",
       1,
-      0,
+      1,
       3
      ],
      [
