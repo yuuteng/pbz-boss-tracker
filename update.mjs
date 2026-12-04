@@ -23,6 +23,10 @@ const EXTRA_BOSSES = {
   BP_Monster_YuCong: {
     zh: '卅四号.混沌魔偶：“玉琮”', map: 'FuJiZhiLin', after: 'BP_Monster_ChiLian_P2', portrait: 'BP_Monster_YuCong_P1',
   },
+  // Boss version of the codex elite 铁面; the codex has no boss entry for it.
+  BP_Monster_IronMaskMan_Boss: {
+    zh: '铁面', map: 'DengDingShanDao', after: 'BP_Monster_JadeMaskMan',
+  },
 };
 
 // Records are keyed "<cycle>_<difficulty>" in a save slot and "<difficulty>" (with a Cycle field)
