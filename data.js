@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-06T07:49:51.270Z",
+ "generatedAt": "2026-12-06T21:29:16.182Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.06-08.45.36",
-  "playSeconds": 150184,
+  "savedAt": "2026.12.06-22.28.25",
+  "playSeconds": 151409,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Ximeng_WP",
   "deaths": 128,
-  "dust": 1421560,
+  "dust": 798544,
   "remainingDays": 53
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.06-08.45.36",
-   "playSeconds": 150184,
+   "savedAt": "2026.12.06-22.28.25",
+   "playSeconds": 151409,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
    "deaths": 128,
-   "dust": 1421560,
+   "dust": 798544,
    "remainingDays": 53
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.06-08.45.36",
-   "playSeconds": 150184,
+   "savedAt": "2026.12.06-22.27.08",
+   "playSeconds": 151332,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
    "deaths": 128,
-   "dust": 1421560,
+   "dust": 832608,
    "remainingDays": 53
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.06-08.45.25",
-   "playSeconds": 150176,
+   "savedAt": "2026.12.06-22.15.25",
+   "playSeconds": 150765,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
    "deaths": 128,
-   "dust": 1421560,
+   "dust": 1499337,
    "remainingDays": 53
   },
   {
@@ -1319,7 +1319,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 450,
+  "cur": 455,
   "total": 509,
   "cats": [
    {
@@ -1540,7 +1540,7 @@ window.PBZ_DATA = {
       "DengDingShanDao",
       1,
       "shaqi__XueDiZi",
-      29
+      30
      ],
      [
       "虚空华扇",
@@ -2222,7 +2222,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 141,
+    "cur": 144,
     "total": 161,
     "items": [
      [
@@ -2733,7 +2733,7 @@ window.PBZ_DATA = {
      [
       "后山",
       "XiMeng",
-      0
+      1
      ],
      [
       "灵堂",
@@ -2753,7 +2753,7 @@ window.PBZ_DATA = {
      [
       "无名铃铛",
       "XiMeng",
-      0
+      1
      ],
      [
       "圣躯心池",
@@ -2763,7 +2763,7 @@ window.PBZ_DATA = {
      [
       "戏梦山庄小张藏身处",
       "XiMeng",
-      0
+      1
      ],
      [
       "尊主封印地",
@@ -3108,7 +3108,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 36,
+    "cur": 37,
     "total": 40,
     "items": [
      [
@@ -3224,7 +3224,7 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "XiMeng",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3524,7 +3524,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 111,
+    "cur": 112,
     "total": 130,
     "items": [
      [
@@ -3825,7 +3825,7 @@ window.PBZ_DATA = {
      [
       "囚命弟子的记忆之花 · 其二：失踪",
       "XiMeng",
-      0
+      1
      ],
      [
       "囚命弟子的记忆之花 · 其一：异常",
@@ -4186,13 +4186,13 @@ window.PBZ_DATA = {
    {
     "zh": "刺骨混沌",
     "level": 30,
-    "key": "weapon__CiGuHunDun"
+    "key": "weapon__CiGuHunDun",
+    "inHand": true
    },
    {
     "zh": "黑伤双刃",
     "level": 30,
-    "key": "weapon__Double",
-    "inHand": true
+    "key": "weapon__Double"
    }
   ],
   "shaqi": [
@@ -4243,9 +4243,9 @@ window.PBZ_DATA = {
     "key": "accessory__AC_HeavyAttackDamage"
    },
    {
-    "zh": "妙手连环",
+    "zh": "妙手在握",
     "level": 1,
-    "key": "accessory__AC_Double"
+    "key": "accessory__AC_Tang"
    },
    {
     "zh": "正气凌然",
@@ -4255,8 +4255,8 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 52,
-  "active": 6,
+  "done": 53,
+  "active": 5,
   "failed": 0,
   "none": 6,
   "total": 64,
@@ -5649,28 +5649,6 @@ window.PBZ_DATA = {
     "stepCount": 2
    },
    {
-    "key": "JiaoTuSanKu",
-    "zh": "狡兔三窟",
-    "type": "收集",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "找到小张在血色森林的藏宝据点",
-      2
-     ],
-     [
-      "2",
-      "找到小张藏匿于各地的分身",
-      1,
-      4,
-      5
-     ]
-    ],
-    "goal": "找到小张藏匿于各地的分身",
-    "stage": 2
-   },
-   {
     "key": "MiaoShouKongKong",
     "zh": "妙手空空",
     "type": "收集",
@@ -5719,7 +5697,9 @@ window.PBZ_DATA = {
      [
       "6",
       "集齐戏梦山庄中的奇珍异宝",
-      0
+      1,
+      0,
+      3
      ],
      [
       "6-1",
@@ -5727,6 +5707,7 @@ window.PBZ_DATA = {
       0
      ]
     ],
+    "goal": "集齐戏梦山庄中的奇珍异宝",
     "stage": 9
    },
    {
@@ -5738,6 +5719,24 @@ window.PBZ_DATA = {
      [
       "1",
       "收集关于风雪刀客的记忆之花",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "JiaoTuSanKu",
+    "zh": "狡兔三窟",
+    "type": "收集",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "找到小张在血色森林的藏宝据点",
+      2
+     ],
+     [
+      "2",
+      "找到小张藏匿于各地的分身",
       2
      ]
     ]
