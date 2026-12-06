@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-06T05:23:50.838Z",
+ "generatedAt": "2026-12-06T07:01:55.817Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.06-06.21.40",
-  "playSeconds": 142951,
+  "savedAt": "2026.12.06-08.01.30",
+  "playSeconds": 147933,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Ximeng_WP",
-  "deaths": 125,
-  "dust": 2060036,
+  "level": "PBZ_Fujizhilin_WP",
+  "deaths": 127,
+  "dust": 1958474,
   "remainingDays": 53
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.06-06.21.40",
-   "playSeconds": 142951,
+   "savedAt": "2026.12.06-08.01.30",
+   "playSeconds": 147933,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Ximeng_WP",
-   "deaths": 125,
-   "dust": 2060036,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 127,
+   "dust": 1958474,
    "remainingDays": 53
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.06-06.21.40",
-   "playSeconds": 142951,
+   "savedAt": "2026.12.06-08.01.30",
+   "playSeconds": 147933,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Ximeng_WP",
-   "deaths": 125,
-   "dust": 2060036,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 127,
+   "dust": 1958474,
    "remainingDays": 53
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.06-06.15.53",
-   "playSeconds": 142621,
+   "savedAt": "2026.12.06-07.58.24",
+   "playSeconds": 147792,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Houjie_WP",
-   "deaths": 125,
-   "dust": 2122656,
+   "level": "PBZ_Fujizhilin_WP",
+   "deaths": 127,
+   "dust": 1902254,
    "remainingDays": 53
   },
   {
@@ -687,8 +687,8 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 2,
-     "kills": 1,
+     "attempts": 5,
+     "kills": 2,
      "bestMs": 314150
     }
    }
@@ -701,9 +701,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 2,
-     "kills": 1,
-     "bestMs": 273096
+     "attempts": 5,
+     "kills": 2,
+     "bestMs": 196761
     }
    }
   },
@@ -1279,7 +1279,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 428,
+  "cur": 444,
   "total": 509,
   "cats": [
    {
@@ -1307,7 +1307,7 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "weapon__Long",
-      1
+      30
      ],
      [
       "黑伤双刃",
@@ -1369,7 +1369,7 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "weapon__PoJun",
-      20
+      1
      ],
      [
       "天煞双钺",
@@ -1383,7 +1383,7 @@ window.PBZ_DATA = {
       "MeiGuHu",
       1,
       "weapon__BaiYing",
-      30
+      27
      ],
      [
       "圣母邪扇",
@@ -1414,7 +1414,7 @@ window.PBZ_DATA = {
       "LuJiaCun",
       1,
       "weapon__YuuBlade",
-      1
+      30
      ],
      [
       "乱莺剑",
@@ -1485,7 +1485,7 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "shaqi__TieGongZhuQuanTao",
-      1
+      30
      ],
      [
       "墨血无痕",
@@ -1624,7 +1624,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 55,
+    "cur": 57,
     "total": 62,
     "items": [
      [
@@ -1755,8 +1755,9 @@ window.PBZ_DATA = {
      [
       "防冰符",
       "FuJiZhiLin",
-      0,
-      "accessory__AC_ResistIce"
+      1,
+      "accessory__AC_ResistIce",
+      0
      ],
      [
       "弦音护符",
@@ -1905,8 +1906,9 @@ window.PBZ_DATA = {
      [
       "羽扇残羽",
       "XiMeng",
-      0,
-      "accessory__AC_Elemental"
+      1,
+      "accessory__AC_Elemental",
+      1
      ],
      [
       "刽子手头巾",
@@ -1933,7 +1935,7 @@ window.PBZ_DATA = {
       "HouJie",
       1,
       "accessory__AC_Ignite",
-      0
+      1
      ],
      [
       "避雷符",
@@ -2031,7 +2033,7 @@ window.PBZ_DATA = {
       "ZhengDaoDaYing",
       1,
       "accessory__AC_HeavyAttackDamage",
-      0
+      1
      ],
      [
       "无名大师的扳指",
@@ -2059,7 +2061,7 @@ window.PBZ_DATA = {
    {
     "id": "medicines",
     "zh": "药瓶",
-    "cur": 14,
+    "cur": 15,
     "total": 16,
     "items": [
      [
@@ -2093,8 +2095,9 @@ window.PBZ_DATA = {
      [
       "济生神药",
       "FuJiZhiLin",
-      0,
-      "medicine__Medicine_AdditionalRecover"
+      1,
+      "medicine__Medicine_AdditionalRecover",
+      0
      ],
      [
       "杀气溶血催化剂",
@@ -2177,7 +2180,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 131,
+    "cur": 138,
     "total": 161,
     "items": [
      [
@@ -2343,12 +2346,12 @@ window.PBZ_DATA = {
      [
       "血色森林杀气塔大门",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "血色森林杀气塔底",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "镜林深处",
@@ -2373,17 +2376,17 @@ window.PBZ_DATA = {
      [
       "血色森林杀气塔六层",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "无名铃铛",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "遗冢地",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "悬崖山舍",
@@ -2663,12 +2666,12 @@ window.PBZ_DATA = {
      [
       "无名铃铛",
       "XiMeng",
-      0
+      1
      ],
      [
       "傩面祭台",
       "XiMeng",
-      0
+      1
      ],
      [
       "演武场",
@@ -3063,7 +3066,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 34,
+    "cur": 35,
     "total": 40,
     "items": [
      [
@@ -3114,7 +3117,7 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3271,7 +3274,7 @@ window.PBZ_DATA = {
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 33,
+    "cur": 35,
     "total": 40,
     "items": [
      [
@@ -3317,12 +3320,12 @@ window.PBZ_DATA = {
      [
       "黑石",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "黑石",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "黑石",
@@ -3479,7 +3482,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 108,
+    "cur": 111,
     "total": 130,
     "items": [
      [
@@ -3775,7 +3778,7 @@ window.PBZ_DATA = {
      [
       "玉儿的记忆之花 · 其一：挣扎",
       "XiMeng",
-      0
+      1
      ],
      [
       "囚命弟子的记忆之花 · 其二：失踪",
@@ -3785,7 +3788,7 @@ window.PBZ_DATA = {
      [
       "囚命弟子的记忆之花 · 其一：异常",
       "XiMeng",
-      0
+      1
      ],
      [
       "囚命弟子的记忆之花 · 其四：梦差真身！",
@@ -3805,7 +3808,7 @@ window.PBZ_DATA = {
      [
       "高员外的记忆之花 · 其一：囚命",
       "XiMeng",
-      0
+      1
      ],
      [
       "三面魔偶的记忆之花 · 其三：三魂合一",
@@ -4139,9 +4142,9 @@ window.PBZ_DATA = {
  "equipment": {
   "weapons": [
    {
-    "zh": "白影",
+    "zh": "长形黑伤",
     "level": 30,
-    "key": "weapon__BaiYing",
+    "key": "weapon__Long",
     "inHand": true
    },
    {
@@ -4152,14 +4155,14 @@ window.PBZ_DATA = {
   ],
   "shaqi": [
    {
-    "zh": "妙手飞刀",
-    "level": 30,
-    "key": "shaqi__MiaoShouFeiDao"
-   },
-   {
     "zh": "长柄金瓜",
     "level": 30,
     "key": "shaqi__JinGua"
+   },
+   {
+    "zh": "妙手飞刀",
+    "level": 30,
+    "key": "shaqi__MiaoShouFeiDao"
    }
   ],
   "medicines": [
@@ -4170,10 +4173,10 @@ window.PBZ_DATA = {
     "uses": 5
    },
    {
-    "zh": "慈花甘露",
+    "zh": "幻体灵药",
     "level": 6,
-    "key": "medicine__Medicine_Duration",
-    "uses": 6
+    "key": "medicine__Medicine_Ghost",
+    "uses": 4
    }
   ],
   "accessories": [
@@ -4183,37 +4186,37 @@ window.PBZ_DATA = {
     "key": "accessory__AC_PerfectFrame"
    },
    {
-    "zh": "舞扇",
-    "level": 1,
-    "key": "accessory__AC_AnimMovement"
-   },
-   {
-    "zh": "妙手在握",
-    "level": 1,
-    "key": "accessory__AC_Tang"
-   },
-   {
-    "zh": "碧血云天",
+    "zh": "无名大师的扳指",
     "level": 2,
-    "key": "accessory__AC_Combo"
+    "key": "accessory__AC_UltimateCharge"
+   },
+   {
+    "zh": "瑞狮火球",
+    "level": 1,
+    "key": "accessory__AC_Ignite"
+   },
+   {
+    "zh": "羽扇残羽",
+    "level": 1,
+    "key": "accessory__AC_Elemental"
+   },
+   {
+    "zh": "妙手千钧",
+    "level": 1,
+    "key": "accessory__AC_Long"
    },
    {
     "zh": "正气凌然",
     "level": 1,
     "key": "accessory__AC_HeavyAttackCost"
-   },
-   {
-    "zh": "无名大师的扳指",
-    "level": 2,
-    "key": "accessory__AC_UltimateCharge"
    }
   ]
  },
  "quests": {
-  "done": 49,
+  "done": 51,
   "active": 7,
   "failed": 0,
-  "none": 8,
+  "none": 6,
   "total": 64,
   "list": [
    {
@@ -4230,7 +4233,7 @@ window.PBZ_DATA = {
      [
       "2",
       "寻找装载着“煌心”的“圣躯”所在地",
-      0
+      1
      ],
      [
       "3",
@@ -4258,6 +4261,7 @@ window.PBZ_DATA = {
       0
      ]
     ],
+    "goal": "寻找装载着“煌心”的“圣躯”所在地",
     "stage": 2
    },
    {
@@ -4833,54 +4837,19 @@ window.PBZ_DATA = {
     ]
    },
    {
-    "key": "GeJueXieZi",
-    "zh": "隔绝楔子",
+    "key": "QuanXin",
+    "zh": "拳心",
     "type": "异闻",
     "state": "active",
     "steps": [
      [
       "1",
-      "帮助友善的鬼差找到浑源石（悲泣溪谷）",
-      2
-     ],
-     [
-      "1-1",
-      "将找到的浑源石交给鬼差（悲泣溪谷）",
-      2
-     ],
-     [
-      "S1",
-      "再次与友善的鬼差见面",
-      2
-     ],
-     [
-      "S2",
-      "再次与鬼斩客见面",
+      "在冰雪覆盖的镜林中寻找铁拳门主的墓碑",
       1
-     ],
-     [
-      "2",
-      "帮助友善鬼差找到浑源石（庞镇）",
-      0
-     ],
-     [
-      "3",
-      "帮助友善鬼差找到浑源石（血色森林）",
-      0
-     ],
-     [
-      "2-1",
-      "将找到的浑源石交给友善的鬼差（庞镇）",
-      0
-     ],
-     [
-      "3-1",
-      "将找到的浑源石交给友善的鬼差（血色森林）",
-      0
      ]
     ],
-    "goal": "再次与鬼斩客见面",
-    "stage": 4
+    "goal": "在冰雪覆盖的镜林中寻找铁拳门主的墓碑",
+    "stage": 1
    },
    {
     "key": "XiaoCui",
@@ -5134,6 +5103,54 @@ window.PBZ_DATA = {
       "1",
       "询问幻鬼获得关于方块的更多信息",
       2
+     ]
+    ]
+   },
+   {
+    "key": "GeJueXieZi",
+    "zh": "隔绝楔子",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "帮助友善的鬼差找到浑源石（悲泣溪谷）",
+      2
+     ],
+     [
+      "1-1",
+      "将找到的浑源石交给鬼差（悲泣溪谷）",
+      2
+     ],
+     [
+      "S1",
+      "再次与友善的鬼差见面",
+      2
+     ],
+     [
+      "S2",
+      "再次与鬼斩客见面",
+      2
+     ],
+     [
+      "3",
+      "帮助友善鬼差找到浑源石（血色森林）",
+      2
+     ],
+     [
+      "3-1",
+      "将找到的浑源石交给友善的鬼差（血色森林）",
+      2
+     ],
+     [
+      "2",
+      "帮助友善鬼差找到浑源石（庞镇）",
+      0
+     ],
+     [
+      "2-1",
+      "将找到的浑源石交给友善的鬼差（庞镇）",
+      0
      ]
     ]
    },
@@ -5466,6 +5483,19 @@ window.PBZ_DATA = {
     ]
    },
    {
+    "key": "YiBiZhiDao",
+    "zh": "以彼之道",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "只装备主武器“妖锯”和影之武装“铁拳套”挑战玉妖铁鬼",
+      2
+     ]
+    ]
+   },
+   {
     "key": "YiGeBuLiu",
     "zh": "一个不留",
     "type": "异闻",
@@ -5572,25 +5602,11 @@ window.PBZ_DATA = {
     "stepCount": 2
    },
    {
-    "key": "QuanXin",
-    "zh": "拳心",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 1
-   },
-   {
     "key": "RuMengQiZi",
     "zh": "入梦祈子",
     "type": "异闻",
     "state": "none",
     "stepCount": 2
-   },
-   {
-    "key": "YiBiZhiDao",
-    "zh": "以彼之道",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 1
    },
    {
     "key": "JiaoTuSanKu",
