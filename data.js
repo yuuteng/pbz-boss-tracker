@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-06T21:29:16.182Z",
+ "generatedAt": "2026-12-06T22:51:11.722Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.06-22.28.25",
-  "playSeconds": 151409,
+  "savedAt": "2026.12.06-23.50.42",
+  "playSeconds": 155176,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Ximeng_WP",
-  "deaths": 128,
-  "dust": 798544,
+  "deaths": 130,
+  "dust": 1183257,
   "remainingDays": 53
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.06-22.28.25",
-   "playSeconds": 151409,
+   "savedAt": "2026.12.06-23.50.42",
+   "playSeconds": 155176,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
-   "deaths": 128,
-   "dust": 798544,
+   "deaths": 130,
+   "dust": 1183257,
    "remainingDays": 53
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.06-22.27.08",
-   "playSeconds": 151332,
+   "savedAt": "2026.12.06-23.50.42",
+   "playSeconds": 155176,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
-   "deaths": 128,
-   "dust": 832608,
+   "deaths": 130,
+   "dust": 1183257,
    "remainingDays": 53
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.06-22.15.25",
-   "playSeconds": 150765,
+   "savedAt": "2026.12.06-23.01.33",
+   "playSeconds": 152290,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
    "deaths": 128,
-   "dust": 1499337,
+   "dust": 938803,
    "remainingDays": 53
   },
   {
@@ -1251,7 +1251,13 @@ window.PBZ_DATA = {
    "map": "XiMeng",
    "order": 10,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 3,
+     "kills": 1,
+     "bestMs": 245226
+    }
+   }
   },
   {
    "id": "BP_Monster_LeiDang",
@@ -1319,13 +1325,13 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 455,
+  "cur": 467,
   "total": 509,
   "cats": [
    {
     "id": "weapons",
     "zh": "主武器",
-    "cur": 19,
+    "cur": 20,
     "total": 23,
     "items": [
      [
@@ -1447,8 +1453,9 @@ window.PBZ_DATA = {
      [
       "偃月刀",
       "XiMeng",
-      0,
-      "weapon__RenOuYanYueDao"
+      1,
+      "weapon__RenOuYanYueDao",
+      1
      ],
      [
       "妖锯",
@@ -1665,7 +1672,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 58,
+    "cur": 59,
     "total": 62,
     "items": [
      [
@@ -1955,8 +1962,9 @@ window.PBZ_DATA = {
      [
       "刽子手头巾",
       "XiMeng",
-      0,
-      "accessory__AC_ExecutionSwitchCool"
+      1,
+      "accessory__AC_ExecutionSwitchCool",
+      0
      ],
      [
       "开光玉佩",
@@ -2103,7 +2111,7 @@ window.PBZ_DATA = {
    {
     "id": "medicines",
     "zh": "药瓶",
-    "cur": 15,
+    "cur": 16,
     "total": 16,
     "items": [
      [
@@ -2158,8 +2166,9 @@ window.PBZ_DATA = {
      [
       "法事药酒",
       "XiMeng",
-      0,
-      "medicine__Medicine_Element"
+      1,
+      "medicine__Medicine_Element",
+      0
      ],
      [
       "不尽水",
@@ -2222,7 +2231,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 144,
+    "cur": 147,
     "total": 161,
     "items": [
      [
@@ -2718,12 +2727,12 @@ window.PBZ_DATA = {
      [
       "演武场",
       "XiMeng",
-      0
+      1
      ],
      [
       "戏园",
       "XiMeng",
-      0
+      1
      ],
      [
       "戏梦山庄龙柱",
@@ -2738,7 +2747,7 @@ window.PBZ_DATA = {
      [
       "灵堂",
       "XiMeng",
-      0
+      1
      ],
      [
       "连廊",
@@ -3108,7 +3117,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 37,
+    "cur": 39,
     "total": 40,
     "items": [
      [
@@ -3234,12 +3243,12 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "XiMeng",
-      0
+      1
      ],
      [
       "杀气琥珀",
       "XiMeng",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3316,7 +3325,7 @@ window.PBZ_DATA = {
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 35,
+    "cur": 36,
     "total": 40,
     "items": [
      [
@@ -3447,7 +3456,7 @@ window.PBZ_DATA = {
      [
       "黑石",
       "XiMeng",
-      0
+      1
      ],
      [
       "黑石",
@@ -3524,7 +3533,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 112,
+    "cur": 115,
     "total": 130,
     "items": [
      [
@@ -3805,7 +3814,7 @@ window.PBZ_DATA = {
      [
       "玉儿的记忆之花 · 其二：煌心实验",
       "XiMeng",
-      0
+      1
      ],
      [
       "高员外的记忆之花 · 其三：独占",
@@ -3865,12 +3874,12 @@ window.PBZ_DATA = {
      [
       "三面魔偶的记忆之花 · 其一：游医",
       "XiMeng",
-      0
+      1
      ],
      [
       "高员外的记忆之花 · 其二：非议",
       "XiMeng",
-      0
+      1
      ],
      [
       "玉儿的记忆之花 · 其三：圣躯",
@@ -4186,13 +4195,13 @@ window.PBZ_DATA = {
    {
     "zh": "刺骨混沌",
     "level": 30,
-    "key": "weapon__CiGuHunDun",
-    "inHand": true
+    "key": "weapon__CiGuHunDun"
    },
    {
     "zh": "黑伤双刃",
     "level": 30,
-    "key": "weapon__Double"
+    "key": "weapon__Double",
+    "inHand": true
    }
   ],
   "shaqi": [
@@ -4243,9 +4252,9 @@ window.PBZ_DATA = {
     "key": "accessory__AC_HeavyAttackDamage"
    },
    {
-    "zh": "妙手在握",
+    "zh": "妙手连环",
     "level": 1,
-    "key": "accessory__AC_Tang"
+    "key": "accessory__AC_Double"
    },
    {
     "zh": "正气凌然",
@@ -4273,6 +4282,16 @@ window.PBZ_DATA = {
       2
      ],
      [
+      "S1",
+      "找到“戏票”",
+      2
+     ],
+     [
+      "S2",
+      "用戏票打开戏楼的大门",
+      2
+     ],
+     [
       "2",
       "寻找装载着“煌心”的“圣躯”所在地",
       1
@@ -4283,18 +4302,8 @@ window.PBZ_DATA = {
       0
      ],
      [
-      "S1",
-      "找到“戏票”",
-      0
-     ],
-     [
       "S3",
       "继续前进，找到可以轰开的墙壁",
-      0
-     ],
-     [
-      "S2",
-      "用戏票打开戏楼的大门",
       0
      ],
      [
@@ -4304,7 +4313,7 @@ window.PBZ_DATA = {
      ]
     ],
     "goal": "寻找装载着“煌心”的“圣躯”所在地",
-    "stage": 2
+    "stage": 4
    },
    {
     "key": "MainCh1-2-GangTieJuTa",
@@ -5698,7 +5707,7 @@ window.PBZ_DATA = {
       "6",
       "集齐戏梦山庄中的奇珍异宝",
       1,
-      0,
+      2,
       3
      ],
      [
