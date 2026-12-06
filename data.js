@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-06T02:51:23.836Z",
+ "generatedAt": "2026-12-06T05:23:50.838Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.05-19.56.07",
-  "playSeconds": 139792,
+  "savedAt": "2026.12.06-06.21.40",
+  "playSeconds": 142951,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Pangzhen_WP",
-  "deaths": 121,
-  "dust": 1908916,
+  "level": "PBZ_Ximeng_WP",
+  "deaths": 125,
+  "dust": 2060036,
   "remainingDays": 53
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.05-19.56.07",
-   "playSeconds": 139792,
+   "savedAt": "2026.12.06-06.21.40",
+   "playSeconds": 142951,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
-   "deaths": 121,
-   "dust": 1908916,
+   "level": "PBZ_Ximeng_WP",
+   "deaths": 125,
+   "dust": 2060036,
    "remainingDays": 53
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.05-19.56.07",
-   "playSeconds": 139792,
+   "savedAt": "2026.12.06-06.21.40",
+   "playSeconds": 142951,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
-   "deaths": 121,
-   "dust": 1908916,
+   "level": "PBZ_Ximeng_WP",
+   "deaths": 125,
+   "dust": 2060036,
    "remainingDays": 53
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.05-19.51.36",
-   "playSeconds": 139521,
+   "savedAt": "2026.12.06-06.15.53",
+   "playSeconds": 142621,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
-   "deaths": 121,
-   "dust": 1910776,
+   "level": "PBZ_Houjie_WP",
+   "deaths": 125,
+   "dust": 2122656,
    "remainingDays": 53
   },
   {
@@ -1189,7 +1189,13 @@ window.PBZ_DATA = {
    "map": "MeiGu_YiJi",
    "order": 20,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 192304
+    }
+   }
   },
   {
    "id": "BP_Monster_YingMei_RedShadowBoneBlade",
@@ -1273,13 +1279,13 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 429,
+  "cur": 428,
   "total": 509,
   "cats": [
    {
     "id": "weapons",
     "zh": "主武器",
-    "cur": 17,
+    "cur": 18,
     "total": 23,
     "items": [
      [
@@ -1301,7 +1307,7 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "weapon__Long",
-      30
+      1
      ],
      [
       "黑伤双刃",
@@ -1375,8 +1381,9 @@ window.PBZ_DATA = {
      [
       "白影",
       "MeiGuHu",
-      0,
-      "weapon__BaiYing"
+      1,
+      "weapon__BaiYing",
+      30
      ],
      [
       "圣母邪扇",
@@ -2052,7 +2059,7 @@ window.PBZ_DATA = {
    {
     "id": "medicines",
     "zh": "药瓶",
-    "cur": 13,
+    "cur": 14,
     "total": 16,
     "items": [
      [
@@ -2092,8 +2099,9 @@ window.PBZ_DATA = {
      [
       "杀气溶血催化剂",
       "MeiGuHu",
-      0,
-      "medicine__Medicine_ShachiAttack"
+      1,
+      "medicine__Medicine_ShachiAttack",
+      0
      ],
      [
       "长生饮",
@@ -2169,7 +2177,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 135,
+    "cur": 131,
     "total": 161,
     "items": [
      [
@@ -2315,7 +2323,7 @@ window.PBZ_DATA = {
      [
       "迷雾消散处",
       "FuJiZhiLin",
-      1
+      0
      ],
      [
       "荒废官道",
@@ -2325,7 +2333,7 @@ window.PBZ_DATA = {
      [
       "丝线缠绕的巨树",
       "FuJiZhiLin",
-      1
+      0
      ],
      [
       "赤蛇屋",
@@ -2345,7 +2353,7 @@ window.PBZ_DATA = {
      [
       "镜林深处",
       "FuJiZhiLin",
-      1
+      0
      ],
      [
       "远眺庞镇之桥",
@@ -2370,12 +2378,12 @@ window.PBZ_DATA = {
      [
       "无名铃铛",
       "FuJiZhiLin",
-      1
+      0
      ],
      [
       "遗冢地",
       "FuJiZhiLin",
-      1
+      0
      ],
      [
       "悬崖山舍",
@@ -2640,7 +2648,7 @@ window.PBZ_DATA = {
      [
       "山庄后门",
       "XiMeng",
-      0
+      1
      ],
      [
       "心池水径",
@@ -3471,7 +3479,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 107,
+    "cur": 108,
     "total": 130,
     "items": [
      [
@@ -3692,7 +3700,7 @@ window.PBZ_DATA = {
      [
       "老根头的记忆之花",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "冷荼的记忆之花 · 其二：分享",
@@ -4131,15 +4139,15 @@ window.PBZ_DATA = {
  "equipment": {
   "weapons": [
    {
-    "zh": "长形黑伤",
+    "zh": "白影",
     "level": 30,
-    "key": "weapon__Long"
+    "key": "weapon__BaiYing",
+    "inHand": true
    },
    {
     "zh": "乱莺剑",
     "level": 30,
-    "key": "weapon__LuanYing",
-    "inHand": true
+    "key": "weapon__LuanYing"
    }
   ],
   "shaqi": [
@@ -4202,8 +4210,8 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 48,
-  "active": 8,
+  "done": 49,
+  "active": 7,
   "failed": 0,
   "none": 8,
   "total": 64,
@@ -4217,7 +4225,7 @@ window.PBZ_DATA = {
      [
       "1",
       "进入戏梦山庄",
-      1
+      2
      ],
      [
       "2",
@@ -4250,8 +4258,7 @@ window.PBZ_DATA = {
       0
      ]
     ],
-    "goal": "进入戏梦山庄",
-    "stage": 1
+    "stage": 2
    },
    {
     "key": "MainCh1-2-GangTieJuTa",
@@ -4454,61 +4461,6 @@ window.PBZ_DATA = {
     "stepCount": 1
    },
    {
-    "key": "HuXinMiMi",
-    "zh": "湖心秘密",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "找到幻术师萤火的记忆之花",
-      2
-     ],
-     [
-      "2",
-      "进入荡秽的藏身之处",
-      2
-     ],
-     [
-      "2-1",
-      "深入峡谷，找到荡秽的所在",
-      2
-     ],
-     [
-      "S2",
-      "在红房子寻找水晶人偶眼珠【阳】",
-      2
-     ],
-     [
-      "S4",
-      "找到带有符印的稻草人，击败藏匿的“灭法之法”",
-      2
-     ],
-     [
-      "3",
-      "找到进入湖心的方法",
-      1
-     ],
-     [
-      "S3",
-      "寻找九十九号人偶并镶入水晶眼珠",
-      1
-     ],
-     [
-      "4",
-      "摧毁湖心“仪式”！",
-      0
-     ],
-     [
-      "S1",
-      "收集四个“灭法之法”面具并进入“禁忌遗迹”",
-      0
-     ]
-    ],
-    "goal": "寻找九十九号人偶并镶入水晶眼珠",
-    "stage": 6
-   },
-   {
     "key": "SanMianHunDun",
     "zh": "三面混沌",
     "type": "迷局",
@@ -4638,6 +4590,59 @@ window.PBZ_DATA = {
       "3",
       "在梅谷湖的幻境之门弹奏琵琶",
       2
+     ]
+    ]
+   },
+   {
+    "key": "HuXinMiMi",
+    "zh": "湖心秘密",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "找到幻术师萤火的记忆之花",
+      2
+     ],
+     [
+      "2",
+      "进入荡秽的藏身之处",
+      2
+     ],
+     [
+      "2-1",
+      "深入峡谷，找到荡秽的所在",
+      2
+     ],
+     [
+      "S2",
+      "在红房子寻找水晶人偶眼珠【阳】",
+      2
+     ],
+     [
+      "S4",
+      "找到带有符印的稻草人，击败藏匿的“灭法之法”",
+      2
+     ],
+     [
+      "S3",
+      "寻找九十九号人偶并镶入水晶眼珠",
+      2
+     ],
+     [
+      "3",
+      "找到进入湖心的方法",
+      2
+     ],
+     [
+      "4",
+      "摧毁湖心“仪式”！",
+      1
+     ],
+     [
+      "S1",
+      "收集四个“灭法之法”面具并进入“禁忌遗迹”",
+      0
      ]
     ]
    },
@@ -5648,18 +5653,16 @@ window.PBZ_DATA = {
      [
       "5",
       "集齐梅谷湖一带的奇珍异宝",
-      1,
-      2,
-      3
-     ],
-     [
-      "6",
-      "集齐戏梦山庄中的奇珍异宝",
-      0
+      2
      ],
      [
       "5-1",
       "将梅谷湖一带的奇珍异宝带给妙手小张",
+      2
+     ],
+     [
+      "6",
+      "集齐戏梦山庄中的奇珍异宝",
       0
      ],
      [
@@ -5668,8 +5671,7 @@ window.PBZ_DATA = {
       0
      ]
     ],
-    "goal": "集齐梅谷湖一带的奇珍异宝",
-    "stage": 7
+    "stage": 9
    },
    {
     "key": "BaiYing",
