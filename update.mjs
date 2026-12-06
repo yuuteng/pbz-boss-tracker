@@ -107,6 +107,15 @@ for (const b of bosses) {
   if (b.id.endsWith('_Tutorial') && discovered.has(b.id) && Object.keys(b.records).length === 0) b.noRecord = true;
 }
 
+// A fight the story ends without a kill. With all five ribbons, 沐小葵's second phase stops at 25% health
+// and her guards take over, so the game records the attempt and never a kill. The tag proves that ending.
+const STORY_WINS = { BP_Monster_MuXiaoKui_P2: 'ljc.沐小葵.最终形态击杀' };
+const allTags = new Set(Object.values(slots).flatMap((doc) => doc.EventPipeline?.GlobalTags ?? []));
+for (const b of bosses) {
+  const tag = STORY_WINS[b.id];
+  if (tag && allTags.has(tag) && !Object.values(b.records).some((r) => r.kills > 0)) b.storyWin = true;
+}
+
 const mapOrder = new Map(maps.map((m) => [m.id, m.order]));
 bosses.sort((a, b) => (mapOrder.get(a.map) ?? 99) - (mapOrder.get(b.map) ?? 99) || a.order - b.order);
 
@@ -136,7 +145,7 @@ const unchanged = previousStamp !== undefined && previous === render({ ...data, 
 if (!unchanged) fs.writeFileSync(dataPath, render(data));
 
 const counted = bosses.filter((b) => b.counted);
-const defeated = counted.filter((b) => b.noRecord || Object.values(b.records).some((r) => r.kills > 0)).length;
+const defeated = counted.filter((b) => b.noRecord || b.storyWin || Object.values(b.records).some((r) => r.kills > 0)).length;
 const col = data.collection;
 const quests = data.quests;
 if (col) console.log(`Collection ${col.cur}/${col.total}: ${col.cats.map((x) => `${x.zh} ${x.cur}/${x.total}`).join(', ')}`);

@@ -446,8 +446,9 @@
       ...b,
       recs,
       attempts: recs.reduce((n, r) => n + r.attempts, 0),
-      deaths: recs.reduce((n, r) => n + Math.max(0, r.attempts - r.kills), 0),
-      state: wins.length || b.noRecord ? 'won' : recs.length ? 'tried' : 'unseen',
+      // The attempt that the story ended is not a death.
+      deaths: Math.max(0, recs.reduce((n, r) => n + Math.max(0, r.attempts - r.kills), 0) - (b.storyWin ? 1 : 0)),
+      state: wins.length || b.noRecord || b.storyWin ? 'won' : recs.length ? 'tried' : 'unseen',
       badge: (wins[0] ?? recs[0])?.key ?? null,
       best: best?.bestMs ?? null,
     };
@@ -488,6 +489,8 @@
     const lines = [];
     if (b.noRecord) {
       lines.push(`<div class="line">教学关卡</div>`);
+    } else if (b.storyWin) {
+      lines.push(`<div class="line">剧情击败</div>`);
     } else if (b.state === 'won') {
       lines.push(`<div class="line">最佳用时 ${b.best != null ? clock(b.best) : '-'}</div>`);
     } else if (b.state === 'tried') {
@@ -555,6 +558,7 @@
         <h2 id="detail-name">${esc(b.zh)}</h2>
         <div class="where">${esc(region)} · ${status}${b.counted ? '' : ' · 阶段战，不计入首领数量'}</div>
         ${b.noRecord ? '<p class="note">教学关卡，游戏不记录这场战斗的战绩。</p>' : `
+        ${b.storyWin ? '<p class="note">剧情击败：这场战斗由剧情收尾，游戏不记录击杀。</p>' : ''}
         <div class="facts">
           <div class="fact"><b>${b.deaths}</b><span>身陨</span></div>
           <div class="fact"><b>${b.attempts}</b><span>挑战</span></div>
