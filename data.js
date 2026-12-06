@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-04T22:52:20.459Z",
+ "generatedAt": "2026-12-06T02:51:23.836Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.04-23.51.50",
-  "playSeconds": 137366,
+  "savedAt": "2026.12.05-19.56.07",
+  "playSeconds": 139792,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Huanshuyiji2_WP",
-  "deaths": 120,
-  "dust": 1549179,
+  "level": "PBZ_Pangzhen_WP",
+  "deaths": 121,
+  "dust": 1908916,
   "remainingDays": 53
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.04-23.51.50",
-   "playSeconds": 137366,
+   "savedAt": "2026.12.05-19.56.07",
+   "playSeconds": 139792,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Huanshuyiji2_WP",
-   "deaths": 120,
-   "dust": 1549179,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 121,
+   "dust": 1908916,
    "remainingDays": 53
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.04-23.51.50",
-   "playSeconds": 137366,
+   "savedAt": "2026.12.05-19.56.07",
+   "playSeconds": 139792,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Huanshuyiji2_WP",
-   "deaths": 120,
-   "dust": 1549179,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 121,
+   "dust": 1908916,
    "remainingDays": 53
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.04-23.49.29",
-   "playSeconds": 137240,
+   "savedAt": "2026.12.05-19.51.36",
+   "playSeconds": 139521,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Huanshuyiji2_WP",
-   "deaths": 120,
-   "dust": 1543130,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 121,
+   "dust": 1910776,
    "remainingDays": 53
   },
   {
@@ -1273,7 +1273,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 410,
+  "cur": 429,
   "total": 509,
   "cats": [
    {
@@ -1471,7 +1471,7 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "shaqi__MiaoShouFeiDao",
-      29
+      30
      ],
      [
       "铁拳套",
@@ -1492,7 +1492,7 @@ window.PBZ_DATA = {
       "DengDingShanDao",
       1,
       "shaqi__XueDiZi",
-      26
+      29
      ],
      [
       "虚空华扇",
@@ -1520,7 +1520,7 @@ window.PBZ_DATA = {
       "MeiGuHu",
       1,
       "shaqi__NiTouChe",
-      23
+      1
      ],
      [
       "独眼弓",
@@ -1617,7 +1617,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 53,
+    "cur": 55,
     "total": 62,
     "items": [
      [
@@ -2036,21 +2036,23 @@ window.PBZ_DATA = {
      [
       "灭法冰棱",
       "MeiGu_YiJi",
-      0,
-      "accessory__AC_Frost"
+      1,
+      "accessory__AC_Frost",
+      0
      ],
      [
       "灭法拂尘丝",
       "MeiGu_YiJi",
-      0,
-      "accessory__AC_ElementRegen"
+      1,
+      "accessory__AC_ElementRegen",
+      0
      ]
     ]
    },
    {
     "id": "medicines",
     "zh": "药瓶",
-    "cur": 12,
+    "cur": 13,
     "total": 16,
     "items": [
      [
@@ -2158,15 +2160,16 @@ window.PBZ_DATA = {
      [
       "幻体灵药",
       "MeiGu_YiJi",
-      0,
-      "medicine__Medicine_Ghost"
+      1,
+      "medicine__Medicine_Ghost",
+      6
      ]
     ]
    },
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 133,
+    "cur": 135,
     "total": 161,
     "items": [
      [
@@ -2487,12 +2490,12 @@ window.PBZ_DATA = {
      [
       "禁忌之径",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "白影陨落之处",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "庞镇杀气塔顶",
@@ -3052,7 +3055,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 32,
+    "cur": 34,
     "total": 40,
     "items": [
      [
@@ -3248,19 +3251,19 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "杀气琥珀",
       "MeiGu_YiJi",
-      0
+      1
      ]
     ]
    },
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 31,
+    "cur": 33,
     "total": 40,
     "items": [
      [
@@ -3456,19 +3459,19 @@ window.PBZ_DATA = {
      [
       "黑石",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "黑石",
       "MeiGu_YiJi",
-      0
+      1
      ]
     ]
    },
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 97,
+    "cur": 107,
     "total": 130,
     "items": [
      [
@@ -3714,7 +3717,7 @@ window.PBZ_DATA = {
      [
       "风雪刀客的记忆之花 · 其六：封印",
       "MeiGuHu",
-      0
+      1
      ],
      [
       "玄礼的记忆之花 · 其五：融于“浊”者",
@@ -4074,12 +4077,12 @@ window.PBZ_DATA = {
      [
       "有关“禁忌浊经”的记忆之花 · 其三：归于覆没",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "有关“禁忌浊经”的记忆之花 · 其二：无上力量",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "玄礼的记忆之花 · 其一：玄家后人",
@@ -4089,37 +4092,37 @@ window.PBZ_DATA = {
      [
       "玄礼的记忆之花 · 其三：“龙”与“浊”",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "风雪刀客的记忆之花 · 其一：危机",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "风雪刀客的记忆之花 · 其四：中计",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "风雪刀客的记忆之花 · 其五：狂乱",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "风雪刀客的记忆之花 · 其三：深入",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "风雪刀客的记忆之花 · 其二：追凶",
       "MeiGu_YiJi",
-      0
+      1
      ],
      [
       "有关“禁忌浊经”的记忆之花 · 其一：开启之日",
       "MeiGu_YiJi",
-      0
+      1
      ]
     ]
    }
@@ -4141,9 +4144,9 @@ window.PBZ_DATA = {
   ],
   "shaqi": [
    {
-    "zh": "泥头车",
-    "level": 23,
-    "key": "shaqi__NiTouChe"
+    "zh": "妙手飞刀",
+    "level": 30,
+    "key": "shaqi__MiaoShouFeiDao"
    },
    {
     "zh": "长柄金瓜",
@@ -4199,10 +4202,10 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 47,
+  "done": 48,
   "active": 8,
   "failed": 0,
-  "none": 9,
+  "none": 8,
   "total": 64,
   "list": [
    {
@@ -5646,7 +5649,7 @@ window.PBZ_DATA = {
       "5",
       "集齐梅谷湖一带的奇珍异宝",
       1,
-      1,
+      2,
       3
      ],
      [
@@ -5667,6 +5670,19 @@ window.PBZ_DATA = {
     ],
     "goal": "集齐梅谷湖一带的奇珍异宝",
     "stage": 7
+   },
+   {
+    "key": "BaiYing",
+    "zh": "白影",
+    "type": "收集",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "收集关于风雪刀客的记忆之花",
+      2
+     ]
+    ]
    },
    {
     "key": "QiXingJianZhen",
@@ -5745,13 +5761,6 @@ window.PBZ_DATA = {
       2
      ]
     ]
-   },
-   {
-    "key": "BaiYing",
-    "zh": "白影",
-    "type": "收集",
-    "state": "none",
-    "stepCount": 1
    },
    {
     "key": "LongZhu",
