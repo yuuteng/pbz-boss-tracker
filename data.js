@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-06T07:45:58.898Z",
+ "generatedAt": "2026-12-06T07:49:51.270Z",
  "latest": {
   "name": "AutoSave0",
   "savedAt": "2026.12.06-08.45.36",
@@ -716,7 +716,8 @@ window.PBZ_DATA = {
      "kills": 0,
      "bestMs": null
     }
-   }
+   },
+   "storyWin": true
   },
   {
    "id": "BP_Monster_Yuu",
