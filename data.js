@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-06T07:01:55.817Z",
+ "generatedAt": "2026-12-06T07:45:58.898Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.06-08.01.30",
-  "playSeconds": 147933,
+  "savedAt": "2026.12.06-08.45.36",
+  "playSeconds": 150184,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Fujizhilin_WP",
-  "deaths": 127,
-  "dust": 1958474,
+  "level": "PBZ_Ximeng_WP",
+  "deaths": 128,
+  "dust": 1421560,
   "remainingDays": 53
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.06-08.01.30",
-   "playSeconds": 147933,
+   "savedAt": "2026.12.06-08.45.36",
+   "playSeconds": 150184,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Fujizhilin_WP",
-   "deaths": 127,
-   "dust": 1958474,
+   "level": "PBZ_Ximeng_WP",
+   "deaths": 128,
+   "dust": 1421560,
    "remainingDays": 53
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.06-08.01.30",
-   "playSeconds": 147933,
+   "savedAt": "2026.12.06-08.45.36",
+   "playSeconds": 150184,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Fujizhilin_WP",
-   "deaths": 127,
-   "dust": 1958474,
+   "level": "PBZ_Ximeng_WP",
+   "deaths": 128,
+   "dust": 1421560,
    "remainingDays": 53
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.06-07.58.24",
-   "playSeconds": 147792,
+   "savedAt": "2026.12.06-08.45.25",
+   "playSeconds": 150176,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Fujizhilin_WP",
-   "deaths": 127,
-   "dust": 1902254,
+   "level": "PBZ_Ximeng_WP",
+   "deaths": 128,
+   "dust": 1421560,
    "remainingDays": 53
   },
   {
@@ -536,12 +536,33 @@ window.PBZ_DATA = {
    }
   },
   {
+   "id": "BP_Monster_YuCong",
+   "zh": "卅四号.混沌魔偶：“玉琮”",
+   "map": "FuJiZhiLin",
+   "order": 28.5,
+   "counted": false,
+   "portrait": "BP_Monster_YuCong_P1",
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 201356
+    }
+   }
+  },
+  {
    "id": "BP_Monster_YuCong_P1",
    "zh": "卅四号.混沌魔偶：“玉琮”",
    "map": "FuJiZhiLin",
    "order": 29,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 128116
+    }
+   }
   },
   {
    "id": "BP_Monster_YuCong_WuLi",
@@ -549,7 +570,13 @@ window.PBZ_DATA = {
    "map": "FuJiZhiLin",
    "order": 30,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 2,
+     "bestMs": 47616
+    }
+   }
   },
   {
    "id": "BP_Monster_YuCong_Bing",
@@ -557,7 +584,13 @@ window.PBZ_DATA = {
    "map": "FuJiZhiLin",
    "order": 31,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 3,
+     "kills": 1,
+     "bestMs": 190743
+    }
+   }
   },
   {
    "id": "BP_Monster_YuCong_HunDun",
@@ -565,7 +598,13 @@ window.PBZ_DATA = {
    "map": "FuJiZhiLin",
    "order": 32,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 2,
+     "bestMs": 55715
+    }
+   }
   },
   {
    "id": "BP_Monster_Zhuobi",
@@ -1279,13 +1318,13 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 444,
+  "cur": 450,
   "total": 509,
   "cats": [
    {
     "id": "weapons",
     "zh": "主武器",
-    "cur": 18,
+    "cur": 19,
     "total": 23,
     "items": [
      [
@@ -1314,7 +1353,7 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "weapon__Double",
-      1
+      30
      ],
      [
       "痴者残剑",
@@ -1333,8 +1372,9 @@ window.PBZ_DATA = {
      [
       "刺骨混沌",
       "FuJiZhiLin",
-      0,
-      "weapon__CiGuHunDun"
+      1,
+      "weapon__CiGuHunDun",
+      30
      ],
      [
       "白蟒赤练",
@@ -1383,7 +1423,7 @@ window.PBZ_DATA = {
       "MeiGuHu",
       1,
       "weapon__BaiYing",
-      27
+      30
      ],
      [
       "圣母邪扇",
@@ -1624,7 +1664,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 57,
+    "cur": 58,
     "total": 62,
     "items": [
      [
@@ -1742,8 +1782,9 @@ window.PBZ_DATA = {
      [
       "混沌狂戒",
       "FuJiZhiLin",
-      0,
-      "accessory__AC_Chaos"
+      1,
+      "accessory__AC_Chaos",
+      0
      ],
      [
       "斩骑符",
@@ -2180,7 +2221,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 138,
+    "cur": 141,
     "total": 161,
     "items": [
      [
@@ -2326,7 +2367,7 @@ window.PBZ_DATA = {
      [
       "迷雾消散处",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "荒废官道",
@@ -2336,7 +2377,7 @@ window.PBZ_DATA = {
      [
       "丝线缠绕的巨树",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "赤蛇屋",
@@ -2356,7 +2397,7 @@ window.PBZ_DATA = {
      [
       "镜林深处",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "远眺庞镇之桥",
@@ -3066,7 +3107,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 35,
+    "cur": 36,
     "total": 40,
     "items": [
      [
@@ -3107,7 +3148,7 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "FuJiZhiLin",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -4142,15 +4183,15 @@ window.PBZ_DATA = {
  "equipment": {
   "weapons": [
    {
-    "zh": "长形黑伤",
+    "zh": "刺骨混沌",
     "level": 30,
-    "key": "weapon__Long",
-    "inHand": true
+    "key": "weapon__CiGuHunDun"
    },
    {
-    "zh": "乱莺剑",
+    "zh": "黑伤双刃",
     "level": 30,
-    "key": "weapon__LuanYing"
+    "key": "weapon__Double",
+    "inHand": true
    }
   ],
   "shaqi": [
@@ -4191,19 +4232,19 @@ window.PBZ_DATA = {
     "key": "accessory__AC_UltimateCharge"
    },
    {
-    "zh": "瑞狮火球",
-    "level": 1,
-    "key": "accessory__AC_Ignite"
-   },
-   {
     "zh": "羽扇残羽",
     "level": 1,
     "key": "accessory__AC_Elemental"
    },
    {
-    "zh": "妙手千钧",
+    "zh": "残破容器",
     "level": 1,
-    "key": "accessory__AC_Long"
+    "key": "accessory__AC_HeavyAttackDamage"
+   },
+   {
+    "zh": "妙手连环",
+    "level": 1,
+    "key": "accessory__AC_Double"
    },
    {
     "zh": "正气凌然",
@@ -4213,8 +4254,8 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 51,
-  "active": 7,
+  "done": 52,
+  "active": 6,
   "failed": 0,
   "none": 6,
   "total": 64,
@@ -4463,56 +4504,6 @@ window.PBZ_DATA = {
     "type": "故事",
     "state": "none",
     "stepCount": 1
-   },
-   {
-    "key": "SanMianHunDun",
-    "zh": "三面混沌",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "S1",
-      "那有三张面孔的人偶究竟是什么东西？",
-      2
-     ],
-     [
-      "S2",
-      "查出三面魔偶的信息，未来再击败她",
-      1
-     ],
-     [
-      "1",
-      "以炽刃击败逃往镜林的三面魔偶",
-      0
-     ],
-     [
-      "S3",
-      "在戏梦山庄内搜寻魔偶其他的记忆之花",
-      0
-     ],
-     [
-      "S4",
-      "回到溪谷，击败隐匿圣母像裂缝中的三面魔偶",
-      0
-     ],
-     [
-      "S5",
-      "穿行到“镜林入口”",
-      0
-     ],
-     [
-      "S7",
-      "所谓“三面魔偶”，究竟是什么东西？",
-      0
-     ],
-     [
-      "S6",
-      "往镜林深处进发",
-      0
-     ]
-    ],
-    "goal": "查出三面魔偶的信息，未来再击败她",
-    "stage": 2
    },
    {
     "key": "XueMaiJueXing",
@@ -4774,6 +4765,54 @@ window.PBZ_DATA = {
       "1",
       "打开通往梦差幻境的全部三扇门",
       2
+     ]
+    ]
+   },
+   {
+    "key": "SanMianHunDun",
+    "zh": "三面混沌",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "S1",
+      "那有三张面孔的人偶究竟是什么东西？",
+      2
+     ],
+     [
+      "S2",
+      "查出三面魔偶的信息，未来再击败她",
+      1
+     ],
+     [
+      "1",
+      "以炽刃击败逃往镜林的三面魔偶",
+      0
+     ],
+     [
+      "S3",
+      "在戏梦山庄内搜寻魔偶其他的记忆之花",
+      0
+     ],
+     [
+      "S4",
+      "回到溪谷，击败隐匿圣母像裂缝中的三面魔偶",
+      0
+     ],
+     [
+      "S5",
+      "穿行到“镜林入口”",
+      0
+     ],
+     [
+      "S7",
+      "所谓“三面魔偶”，究竟是什么东西？",
+      0
+     ],
+     [
+      "S6",
+      "往镜林深处进发",
+      0
      ]
     ]
    },
