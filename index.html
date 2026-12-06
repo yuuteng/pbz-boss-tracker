@@ -446,8 +446,7 @@
       ...b,
       recs,
       attempts: recs.reduce((n, r) => n + r.attempts, 0),
-      // The attempt that the story ended is not a death.
-      deaths: Math.max(0, recs.reduce((n, r) => n + Math.max(0, r.attempts - r.kills), 0) - (b.storyWin ? 1 : 0)),
+      deaths: recs.reduce((n, r) => n + Math.max(0, r.attempts - r.kills), 0),
       state: wins.length || b.noRecord || b.storyWin ? 'won' : recs.length ? 'tried' : 'unseen',
       badge: (wins[0] ?? recs[0])?.key ?? null,
       best: best?.bestMs ?? null,
