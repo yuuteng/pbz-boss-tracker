@@ -463,7 +463,7 @@
   $('reveal').checked = store.get('pbz.reveal', '0') === '1';
 
   function renderMeta() {
-    const L = D.latest;
+    const L = D.shown ?? D.latest;
     if (!L) return;
     const h = Math.floor(L.playSeconds / 3600), m = Math.floor((L.playSeconds % 3600) / 60);
     const parts = [

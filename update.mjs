@@ -119,9 +119,12 @@ for (const b of bosses) {
 const mapOrder = new Map(maps.map((m) => [m.id, m.order]));
 bosses.sort((a, b) => (mapOrder.get(a.map) ?? 99) - (mapOrder.get(b.map) ?? 99) || a.order - b.order);
 
-// Collection, equipment and quests come from the newest slot. Boss records above are account-wide.
+// Collection, equipment and quests come from the newest slot of the first cycle: a new cycle starts
+// with an empty world, and the page keeps the finished one. Boss records above are account-wide.
 const game = JSON.parse(fs.readFileSync(path.join(HERE, 'catalog', 'gameData.json'), 'utf8'));
-const progress = slotInfos[0] ? buildProgress(slots[slotInfos[0].name], game) : {};
+const shown = slotInfos.find((x) => x.cycle === 0) ?? slotInfos[0] ?? null;
+const laterSlot = slotInfos.find((x) => shown && x.cycle > shown.cycle);
+const progress = shown ? buildProgress(slots[shown.name], game, laterSlot && slots[laterSlot.name]) : {};
 // Names for every map id the page shows; the codex names win over the map table names.
 // The key order is the region order of the page: codex order first, then the rest of the map table.
 const mapNames = Object.fromEntries(maps.map((m) => [m.id, m.zh]));
@@ -130,6 +133,8 @@ for (const [id, m] of Object.entries(game.maps)) mapNames[id] ??= m.zh;
 const data = {
   generatedAt: new Date().toISOString(),
   latest: slotInfos[0] ?? null,
+  // The slot that the collection, equipment and quests are read from.
+  shown,
   slots: slotInfos,
   maps: maps.filter((m) => bosses.some((b) => b.map === m.id)),
   mapNames,
