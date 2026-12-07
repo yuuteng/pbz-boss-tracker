@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-07T21:44:36.874Z",
+ "generatedAt": "2026-12-07T21:58:49.166Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.07-21.21.03",
-  "playSeconds": 162502,
+  "savedAt": "2026.12.07-22.58.16",
+  "playSeconds": 163087,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Duanhun_WP",
   "deaths": 135,
-  "dust": 592764,
+  "dust": 582764,
   "remainingDays": 52
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.07-21.21.03",
-   "playSeconds": 162502,
+   "savedAt": "2026.12.07-22.58.16",
+   "playSeconds": 163087,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Duanhun_WP",
    "deaths": 135,
-   "dust": 592764,
+   "dust": 582764,
    "remainingDays": 52
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.07-21.21.03",
-   "playSeconds": 162502,
-   "difficulty": 3,
-   "cycle": 0,
-   "level": "PBZ_Duanhun_WP",
-   "deaths": 135,
-   "dust": 592764,
-   "remainingDays": 52
-  },
-  {
-   "name": "AutoSave2",
-   "savedAt": "2026.12.07-21.20.16",
-   "playSeconds": 162480,
+   "savedAt": "2026.12.07-22.58.00",
+   "playSeconds": 163071,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Zhengdaodaying_WP",
    "deaths": 135,
-   "dust": 592764,
+   "dust": 582764,
+   "remainingDays": 52
+  },
+  {
+   "name": "AutoSave2",
+   "savedAt": "2026.12.07-22.53.17",
+   "playSeconds": 162829,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Pangzhen_WP",
+   "deaths": 135,
+   "dust": 587764,
    "remainingDays": 52
   },
   {
@@ -4292,8 +4292,8 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 55,
-  "active": 4,
+  "done": 56,
+  "active": 3,
   "failed": 0,
   "none": 2,
   "total": 61,
@@ -4917,21 +4917,6 @@ window.PBZ_DATA = {
     ]
    },
    {
-    "key": "QuanXin",
-    "zh": "拳心",
-    "type": "异闻",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "在冰雪覆盖的镜林中寻找铁拳门主的墓碑",
-      1
-     ]
-    ],
-    "goal": "在冰雪覆盖的镜林中寻找铁拳门主的墓碑",
-    "stage": 1
-   },
-   {
     "key": "XiaoCui",
     "zh": "小翠",
     "type": "异闻",
@@ -5425,6 +5410,19 @@ window.PBZ_DATA = {
      [
       "2",
       "将断弦的羽弓交给驿站的老弓手",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "QuanXin",
+    "zh": "拳心",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "在冰雪覆盖的镜林中寻找铁拳门主的墓碑",
       2
      ]
     ]
