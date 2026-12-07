@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-07T12:19:37.135Z",
+ "generatedAt": "2026-12-07T16:22:02.262Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.07-13.12.28",
-  "playSeconds": 157811,
+  "savedAt": "2026.12.07-17.21.15",
+  "playSeconds": 159263,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Ximeng_WP",
-  "deaths": 131,
-  "dust": 843233,
+  "deaths": 132,
+  "dust": 379271,
   "remainingDays": 53
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.07-13.12.28",
-   "playSeconds": 157811,
+   "savedAt": "2026.12.07-17.21.15",
+   "playSeconds": 159263,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
-   "deaths": 131,
-   "dust": 843233,
+   "deaths": 132,
+   "dust": 379271,
    "remainingDays": 53
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.07-13.12.28",
-   "playSeconds": 157811,
+   "savedAt": "2026.12.07-17.21.15",
+   "playSeconds": 159263,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
-   "deaths": 131,
-   "dust": 843233,
+   "deaths": 132,
+   "dust": 379271,
    "remainingDays": 53
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.07-12.43.27",
-   "playSeconds": 156247,
+   "savedAt": "2026.12.07-17.18.54",
+   "playSeconds": 159121,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
-   "deaths": 130,
-   "dust": 1131654,
+   "deaths": 132,
+   "dust": 429363,
    "remainingDays": 53
   },
   {
@@ -1337,7 +1337,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 476,
+  "cur": 485,
   "total": 509,
   "cats": [
    {
@@ -1365,7 +1365,7 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "weapon__Long",
-      28
+      30
      ],
      [
       "黑伤双刃",
@@ -1684,7 +1684,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 60,
+    "cur": 61,
     "total": 62,
     "items": [
      [
@@ -1776,21 +1776,21 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "accessory__AC_HeavyAttackShachi",
-      0
+      1
      ],
      [
       "食物防腐罐",
       "FuJiZhiLin",
       1,
       "accessory__AC_ResistPoison",
-      0
+      1
      ],
      [
       "破盾符",
       "FuJiZhiLin",
       1,
       "accessory__AC_BreakShield",
-      0
+      1
      ],
      [
       "机簧护心镜",
@@ -1825,7 +1825,7 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "accessory__AC_Shachi",
-      0
+      1
      ],
      [
       "绝望护符",
@@ -1839,7 +1839,7 @@ window.PBZ_DATA = {
       "DengDingShanDao",
       1,
       "accessory__AC_MartialWeapon",
-      0
+      2
      ],
      [
       "绝地求生令",
@@ -1860,7 +1860,7 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "accessory__AC_UltimateBreak",
-      0
+      1
      ],
      [
       "碧血云天",
@@ -1874,14 +1874,14 @@ window.PBZ_DATA = {
       "PangZhen",
       1,
       "accessory__AC_DrinkCost",
-      0
+      1
      ],
      [
       "暗源方块",
       "PangZhen",
       1,
       "accessory__AC_ShachiWeapon",
-      0
+      2
      ],
      [
       "舞扇",
@@ -1962,8 +1962,9 @@ window.PBZ_DATA = {
      [
       "月雷华灯",
       "XiMeng",
-      0,
-      "accessory__AC_Electrified"
+      1,
+      "accessory__AC_Electrified",
+      0
      ],
      [
       "羽扇残羽",
@@ -1984,7 +1985,7 @@ window.PBZ_DATA = {
       "HouJie",
       1,
       "accessory__AC_RandomDrink",
-      0
+      2
      ],
      [
       "雪与血",
@@ -2061,7 +2062,7 @@ window.PBZ_DATA = {
       "LuJiaCun",
       1,
       "accessory__AC_PoisonRegen",
-      0
+      1
      ],
      [
       "人偶木心",
@@ -2110,14 +2111,14 @@ window.PBZ_DATA = {
       "MeiGu_YiJi",
       1,
       "accessory__AC_Frost",
-      0
+      1
      ],
      [
       "灭法拂尘丝",
       "MeiGu_YiJi",
       1,
       "accessory__AC_ElementRegen",
-      0
+      2
      ]
     ]
    },
@@ -2244,7 +2245,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 150,
+    "cur": 153,
     "total": 161,
     "items": [
      [
@@ -2720,7 +2721,7 @@ window.PBZ_DATA = {
      [
       "心池水径",
       "XiMeng",
-      0
+      1
      ],
      [
       "无名铃铛",
@@ -2770,7 +2771,7 @@ window.PBZ_DATA = {
      [
       "冷荼书房",
       "XiMeng",
-      0
+      1
      ],
      [
       "无名铃铛",
@@ -2780,7 +2781,7 @@ window.PBZ_DATA = {
      [
       "圣躯心池",
       "XiMeng",
-      0
+      1
      ],
      [
       "戏梦山庄小张藏身处",
@@ -3130,7 +3131,7 @@ window.PBZ_DATA = {
    {
     "id": "hupo",
     "zh": "琥珀",
-    "cur": 39,
+    "cur": 40,
     "total": 40,
     "items": [
      [
@@ -3251,7 +3252,7 @@ window.PBZ_DATA = {
      [
       "杀气琥珀",
       "XiMeng",
-      0
+      1
      ],
      [
       "杀气琥珀",
@@ -3338,7 +3339,7 @@ window.PBZ_DATA = {
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 37,
+    "cur": 38,
     "total": 40,
     "items": [
      [
@@ -3464,7 +3465,7 @@ window.PBZ_DATA = {
      [
       "黑石",
       "XiMeng",
-      0
+      1
      ],
      [
       "黑石",
@@ -3546,7 +3547,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 118,
+    "cur": 121,
     "total": 130,
     "items": [
      [
@@ -3832,7 +3833,7 @@ window.PBZ_DATA = {
      [
       "高员外的记忆之花 · 其三：独占",
       "XiMeng",
-      0
+      1
      ],
      [
       "冷荼的记忆之花 · 其六：枯骨裂缝",
@@ -3877,7 +3878,7 @@ window.PBZ_DATA = {
      [
       "三面魔偶的记忆之花 · 其三：三魂合一",
       "XiMeng",
-      0
+      1
      ],
      [
       "囚命弟子的记忆之花 · 其三：梦差真身？",
@@ -3897,7 +3898,7 @@ window.PBZ_DATA = {
      [
       "玉儿的记忆之花 · 其三：圣躯",
       "XiMeng",
-      0
+      1
      ],
      [
       "舞狮尊主的记忆之花 · 其六：木人",
@@ -4211,10 +4212,9 @@ window.PBZ_DATA = {
     "key": "weapon__LuanYing"
    },
    {
-    "zh": "黑伤",
+    "zh": "偃月刀",
     "level": 30,
-    "key": "weapon__Tang",
-    "inHand": true
+    "key": "weapon__RenOuYanYueDao"
    }
   ],
   "shaqi": [
@@ -4265,9 +4265,9 @@ window.PBZ_DATA = {
     "key": "accessory__AC_HeavyAttackDamage"
    },
    {
-    "zh": "妙手在握",
+    "zh": "妙手千钧",
     "level": 1,
-    "key": "accessory__AC_Tang"
+    "key": "accessory__AC_Long"
    },
    {
     "zh": "正气凌然",
@@ -5715,18 +5715,15 @@ window.PBZ_DATA = {
      [
       "6",
       "集齐戏梦山庄中的奇珍异宝",
-      1,
-      2,
-      3
+      2
      ],
      [
       "6-1",
       "将戏梦山庄的奇珍异宝带给妙手小张",
-      0
+      2
      ]
     ],
-    "goal": "集齐戏梦山庄中的奇珍异宝",
-    "stage": 9
+    "stage": 11
    },
    {
     "key": "BaiYing",
