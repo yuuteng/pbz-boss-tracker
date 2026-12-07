@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-06T22:51:11.722Z",
+ "generatedAt": "2026-12-07T12:19:37.135Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.06-23.50.42",
-  "playSeconds": 155176,
+  "savedAt": "2026.12.07-13.12.28",
+  "playSeconds": 157811,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Ximeng_WP",
-  "deaths": 130,
-  "dust": 1183257,
+  "deaths": 131,
+  "dust": 843233,
   "remainingDays": 53
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.06-23.50.42",
-   "playSeconds": 155176,
+   "savedAt": "2026.12.07-13.12.28",
+   "playSeconds": 157811,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
-   "deaths": 130,
-   "dust": 1183257,
+   "deaths": 131,
+   "dust": 843233,
    "remainingDays": 53
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.06-23.50.42",
-   "playSeconds": 155176,
+   "savedAt": "2026.12.07-13.12.28",
+   "playSeconds": 157811,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
-   "deaths": 130,
-   "dust": 1183257,
+   "deaths": 131,
+   "dust": 843233,
    "remainingDays": 53
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.06-23.01.33",
-   "playSeconds": 152290,
+   "savedAt": "2026.12.07-12.43.27",
+   "playSeconds": 156247,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Ximeng_WP",
-   "deaths": 128,
-   "dust": 938803,
+   "deaths": 130,
+   "dust": 1131654,
    "remainingDays": 53
   },
   {
@@ -463,7 +463,13 @@ window.PBZ_DATA = {
    "map": "XiGu",
    "order": 26,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 1,
+     "bestMs": 160966
+    }
+   }
   },
   {
    "id": "BP_Monster_HuaQianXIao",
@@ -1243,7 +1249,13 @@ window.PBZ_DATA = {
    "map": "XiMeng",
    "order": 9,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 81613
+    }
+   }
   },
   {
    "id": "BP_Monster_FemaleVessel_YuDing",
@@ -1325,7 +1337,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 467,
+  "cur": 476,
   "total": 509,
   "cats": [
    {
@@ -1353,7 +1365,7 @@ window.PBZ_DATA = {
       "XiGu",
       1,
       "weapon__Long",
-      30
+      28
      ],
      [
       "黑伤双刃",
@@ -1381,7 +1393,7 @@ window.PBZ_DATA = {
       "FuJiZhiLin",
       1,
       "weapon__CiGuHunDun",
-      30
+      29
      ],
      [
       "白蟒赤练",
@@ -1455,7 +1467,7 @@ window.PBZ_DATA = {
       "XiMeng",
       1,
       "weapon__RenOuYanYueDao",
-      1
+      30
      ],
      [
       "妖锯",
@@ -1672,7 +1684,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 59,
+    "cur": 60,
     "total": 62,
     "items": [
      [
@@ -1937,8 +1949,9 @@ window.PBZ_DATA = {
      [
       "影魅面具",
       "XiMeng",
-      0,
-      "accessory__AC_EvadePhantom"
+      1,
+      "accessory__AC_EvadePhantom",
+      0
      ],
      [
       "百相傩面",
@@ -2231,7 +2244,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 147,
+    "cur": 150,
     "total": 161,
     "items": [
      [
@@ -2712,7 +2725,7 @@ window.PBZ_DATA = {
      [
       "无名铃铛",
       "XiMeng",
-      0
+      1
      ],
      [
       "无名铃铛",
@@ -2737,7 +2750,7 @@ window.PBZ_DATA = {
      [
       "戏梦山庄龙柱",
       "XiMeng",
-      0
+      1
      ],
      [
       "后山",
@@ -2752,7 +2765,7 @@ window.PBZ_DATA = {
      [
       "连廊",
       "XiMeng",
-      0
+      1
      ],
      [
       "冷荼书房",
@@ -3044,7 +3057,7 @@ window.PBZ_DATA = {
    {
     "id": "challenges",
     "zh": "挑战",
-    "cur": 12,
+    "cur": 13,
     "total": 13,
     "items": [
      [
@@ -3085,7 +3098,7 @@ window.PBZ_DATA = {
      [
       "龙柱",
       "XiMeng",
-      0
+      1
      ],
      [
       "榕树之心",
@@ -3325,7 +3338,7 @@ window.PBZ_DATA = {
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 36,
+    "cur": 37,
     "total": 40,
     "items": [
      [
@@ -3446,7 +3459,7 @@ window.PBZ_DATA = {
      [
       "黑石",
       "XiMeng",
-      0
+      1
      ],
      [
       "黑石",
@@ -3533,7 +3546,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 115,
+    "cur": 118,
     "total": 130,
     "items": [
      [
@@ -3844,12 +3857,12 @@ window.PBZ_DATA = {
      [
       "囚命弟子的记忆之花 · 其四：梦差真身！",
       "XiMeng",
-      0
+      1
      ],
      [
       "三面魔偶的记忆之花 · 其二：寒冰与混沌",
       "XiMeng",
-      0
+      1
      ],
      [
       "冷荼的记忆之花 · 其四：装载煌心之躯",
@@ -3869,7 +3882,7 @@ window.PBZ_DATA = {
      [
       "囚命弟子的记忆之花 · 其三：梦差真身？",
       "XiMeng",
-      0
+      1
      ],
      [
       "三面魔偶的记忆之花 · 其一：游医",
@@ -4193,14 +4206,14 @@ window.PBZ_DATA = {
  "equipment": {
   "weapons": [
    {
-    "zh": "刺骨混沌",
+    "zh": "乱莺剑",
     "level": 30,
-    "key": "weapon__CiGuHunDun"
+    "key": "weapon__LuanYing"
    },
    {
-    "zh": "黑伤双刃",
+    "zh": "黑伤",
     "level": 30,
-    "key": "weapon__Double",
+    "key": "weapon__Tang",
     "inHand": true
    }
   ],
@@ -4242,9 +4255,9 @@ window.PBZ_DATA = {
     "key": "accessory__AC_UltimateCharge"
    },
    {
-    "zh": "羽扇残羽",
+    "zh": "舞扇",
     "level": 1,
-    "key": "accessory__AC_Elemental"
+    "key": "accessory__AC_AnimMovement"
    },
    {
     "zh": "残破容器",
@@ -4252,9 +4265,9 @@ window.PBZ_DATA = {
     "key": "accessory__AC_HeavyAttackDamage"
    },
    {
-    "zh": "妙手连环",
+    "zh": "妙手在握",
     "level": 1,
-    "key": "accessory__AC_Double"
+    "key": "accessory__AC_Tang"
    },
    {
     "zh": "正气凌然",
@@ -4264,8 +4277,8 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 53,
-  "active": 5,
+  "done": 54,
+  "active": 4,
   "failed": 0,
   "none": 6,
   "total": 64,
@@ -4514,33 +4527,6 @@ window.PBZ_DATA = {
     "type": "故事",
     "state": "none",
     "stepCount": 1
-   },
-   {
-    "key": "XueMaiJueXing",
-    "zh": "血脉觉醒",
-    "type": "迷局",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "找到五处龙柱，并完成所有试炼",
-      1,
-      4,
-      5
-     ],
-     [
-      "S1",
-      "有进一步发现后再回到龙柱",
-      0
-     ],
-     [
-      "S2",
-      "回到龙柱处查探一番",
-      0
-     ]
-    ],
-    "goal": "找到五处龙柱，并完成所有试炼",
-    "stage": 1
    },
    {
     "key": "HongFangZi",
@@ -4841,6 +4827,29 @@ window.PBZ_DATA = {
       "2",
       "找到隐匿在梅谷湖湖中岛屿上的烟千岁",
       2
+     ]
+    ]
+   },
+   {
+    "key": "XueMaiJueXing",
+    "zh": "血脉觉醒",
+    "type": "迷局",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "找到五处龙柱，并完成所有试炼",
+      2
+     ],
+     [
+      "S1",
+      "有进一步发现后再回到龙柱",
+      0
+     ],
+     [
+      "S2",
+      "回到龙柱处查探一番",
+      0
      ]
     ]
    },
