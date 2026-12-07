@@ -1,5 +1,5 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-07T20:22:01.014Z",
+ "generatedAt": "2026-12-07T21:44:36.874Z",
  "latest": {
   "name": "AutoSave0",
   "savedAt": "2026.12.07-21.21.03",
@@ -4295,8 +4295,8 @@ window.PBZ_DATA = {
   "done": 55,
   "active": 4,
   "failed": 0,
-  "none": 5,
-  "total": 64,
+  "none": 2,
+  "total": 61,
   "list": [
    {
     "key": "MainCh3-LongYuZuo",
@@ -5659,27 +5659,6 @@ window.PBZ_DATA = {
       1
      ]
     ]
-   },
-   {
-    "key": "CanCunZhiWu",
-    "zh": "残存之物",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 1
-   },
-   {
-    "key": "DuanZhi",
-    "zh": "断指",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 3
-   },
-   {
-    "key": "FengChe",
-    "zh": "风车",
-    "type": "异闻",
-    "state": "none",
-    "stepCount": 2
    },
    {
     "key": "RuMengQiZi",
