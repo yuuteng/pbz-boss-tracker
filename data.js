@@ -1,48 +1,59 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-07T22:29:08.813Z",
+ "generatedAt": "2026-12-07T23:34:15.463Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.07-23.27.48",
-  "playSeconds": 164730,
+  "savedAt": "2026.12.08-00.28.13",
+  "playSeconds": 168269,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Duanhun_WP",
-  "deaths": 135,
-  "dust": 841171,
+  "deaths": 139,
+  "dust": 1361171,
   "remainingDays": 52
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.07-23.27.48",
-   "playSeconds": 164730,
+   "savedAt": "2026.12.08-00.28.13",
+   "playSeconds": 168269,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Duanhun_WP",
-   "deaths": 135,
-   "dust": 841171,
+   "deaths": 139,
+   "dust": 1361171,
    "remainingDays": 52
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.07-23.27.48",
-   "playSeconds": 164730,
+   "savedAt": "2026.12.08-00.00.30",
+   "playSeconds": 166636,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Duanhun_WP",
    "deaths": 135,
-   "dust": 841171,
+   "dust": 1011171,
    "remainingDays": 52
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.07-23.17.14",
-   "playSeconds": 164107,
+   "savedAt": "2026.12.07-23.43.06",
+   "playSeconds": 165620,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Duanhun_WP",
    "deaths": 135,
-   "dust": 633973,
+   "dust": 831171,
+   "remainingDays": 52
+  },
+  {
+   "name": "EndingReturn_6A3B227E45BBECAFC4A4E4BF117981C9",
+   "savedAt": "2026.12.07-23.34.22",
+   "playSeconds": 165103,
+   "difficulty": 3,
+   "cycle": 0,
+   "level": "PBZ_Duanhun_WP",
+   "deaths": 135,
+   "dust": 831171,
    "remainingDays": 52
   },
   {
@@ -423,9 +434,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 1,
-     "kills": 1,
-     "bestMs": 204735
+     "attempts": 2,
+     "kills": 2,
+     "bestMs": 50753
     }
    }
   },
@@ -789,9 +800,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 2,
-     "kills": 1,
-     "bestMs": 133179
+     "attempts": 3,
+     "kills": 2,
+     "bestMs": 35027
     }
    }
   },
@@ -1041,9 +1052,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 1,
-     "kills": 1,
-     "bestMs": 181506
+     "attempts": 2,
+     "kills": 2,
+     "bestMs": 62986
     }
    }
   },
@@ -1055,9 +1066,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 1,
-     "kills": 1,
-     "bestMs": 75834
+     "attempts": 2,
+     "kills": 2,
+     "bestMs": 54816
     }
    }
   },
@@ -1265,9 +1276,9 @@ window.PBZ_DATA = {
    "counted": true,
    "records": {
     "0_3": {
-     "attempts": 3,
-     "kills": 1,
-     "bestMs": 245226
+     "attempts": 4,
+     "kills": 2,
+     "bestMs": 35357
     }
    }
   },
@@ -1333,7 +1344,13 @@ window.PBZ_DATA = {
    "map": "DuanHunYa",
    "order": 3,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 118328
+    }
+   }
   },
   {
    "id": "BP_Monster_MengHua",
@@ -1341,7 +1358,13 @@ window.PBZ_DATA = {
    "map": "DuanHunYa",
    "order": 4,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 173050
+    }
+   }
   },
   {
    "id": "BP_Monster_ZuoShang_Ending",
@@ -1349,7 +1372,13 @@ window.PBZ_DATA = {
    "map": "DuanHunYa",
    "order": 5,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 1,
+     "bestMs": 134982
+    }
+   }
   },
   {
    "id": "BP_Monster_ZuoShang_P2",
@@ -1357,17 +1386,23 @@ window.PBZ_DATA = {
    "map": "DuanHunYa",
    "order": 6,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 4,
+     "kills": 1,
+     "bestMs": 217973
+    }
+   }
   }
  ],
  "collection": {
-  "cur": 505,
+  "cur": 508,
   "total": 509,
   "cats": [
    {
     "id": "weapons",
     "zh": "主武器",
-    "cur": 21,
+    "cur": 22,
     "total": 23,
     "items": [
      [
@@ -1471,8 +1506,9 @@ window.PBZ_DATA = {
      [
       "圣母邪扇",
       "DuanHunYa",
-      0,
-      "weapon__FangHuaXieShan"
+      1,
+      "weapon__FangHuaXieShan",
+      1
      ],
      [
       "断肢锯",
@@ -2272,7 +2308,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 159,
+    "cur": 161,
     "total": 161,
     "items": [
      [
@@ -2708,7 +2744,7 @@ window.PBZ_DATA = {
      [
       "大梦倾颓处",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "最后的正道营地",
@@ -2723,7 +2759,7 @@ window.PBZ_DATA = {
      [
       "断魂崖",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "银白之路",
@@ -4236,13 +4272,13 @@ window.PBZ_DATA = {
    {
     "zh": "乱莺剑",
     "level": 30,
-    "key": "weapon__LuanYing",
-    "inHand": true
+    "key": "weapon__LuanYing"
    },
    {
     "zh": "偃月刀",
     "level": 30,
-    "key": "weapon__RenOuYanYueDao"
+    "key": "weapon__RenOuYanYueDao",
+    "inHand": true
    }
   ],
   "shaqi": [
@@ -4305,28 +4341,12 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 57,
-  "active": 2,
+  "done": 58,
+  "active": 1,
   "failed": 0,
   "none": 2,
   "total": 61,
   "list": [
-   {
-    "key": "MainCh3-LongYuZuo",
-    "zh": "断魂",
-    "type": "故事",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "登上断魂崖",
-      1
-     ]
-    ],
-    "goal": "登上断魂崖",
-    "stage": 1,
-    "tracked": true
-   },
    {
     "key": "MainCh1-2-GangTieJuTa",
     "zh": "钢铁巨塔",
@@ -4516,6 +4536,19 @@ window.PBZ_DATA = {
      [
       "S5",
       "由青蛇屋中的密道进入戏梦山庄",
+      2
+     ]
+    ]
+   },
+   {
+    "key": "MainCh3-LongYuZuo",
+    "zh": "断魂",
+    "type": "故事",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "登上断魂崖",
       2
      ]
     ]
