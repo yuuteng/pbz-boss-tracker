@@ -1,49 +1,49 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-07T16:22:02.262Z",
+ "generatedAt": "2026-12-07T20:22:01.014Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.07-17.21.15",
-  "playSeconds": 159263,
+  "savedAt": "2026.12.07-21.21.03",
+  "playSeconds": 162502,
   "difficulty": 3,
   "cycle": 0,
-  "level": "PBZ_Ximeng_WP",
-  "deaths": 132,
-  "dust": 379271,
-  "remainingDays": 53
+  "level": "PBZ_Duanhun_WP",
+  "deaths": 135,
+  "dust": 592764,
+  "remainingDays": 52
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.07-17.21.15",
-   "playSeconds": 159263,
+   "savedAt": "2026.12.07-21.21.03",
+   "playSeconds": 162502,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Ximeng_WP",
-   "deaths": 132,
-   "dust": 379271,
-   "remainingDays": 53
+   "level": "PBZ_Duanhun_WP",
+   "deaths": 135,
+   "dust": 592764,
+   "remainingDays": 52
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.07-17.21.15",
-   "playSeconds": 159263,
+   "savedAt": "2026.12.07-21.21.03",
+   "playSeconds": 162502,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Ximeng_WP",
-   "deaths": 132,
-   "dust": 379271,
-   "remainingDays": 53
+   "level": "PBZ_Duanhun_WP",
+   "deaths": 135,
+   "dust": 592764,
+   "remainingDays": 52
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.07-17.18.54",
-   "playSeconds": 159121,
+   "savedAt": "2026.12.07-21.20.16",
+   "playSeconds": 162480,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Ximeng_WP",
-   "deaths": 132,
-   "dust": 429363,
-   "remainingDays": 53
+   "level": "PBZ_Zhengdaodaying_WP",
+   "deaths": 135,
+   "dust": 592764,
+   "remainingDays": 52
   },
   {
    "name": "ManualSave14",
@@ -1277,7 +1277,13 @@ window.PBZ_DATA = {
    "map": "XiMeng",
    "order": 11,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 2,
+     "kills": 1,
+     "bestMs": 169724
+    }
+   }
   },
   {
    "id": "BP_Monster_LeiDang_P2",
@@ -1285,7 +1291,13 @@ window.PBZ_DATA = {
    "map": "XiMeng",
    "order": 12,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 4,
+     "kills": 2,
+     "bestMs": 104276
+    }
+   }
   },
   {
    "id": "BP_Monster_PowerMan",
@@ -1337,7 +1349,7 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 485,
+  "cur": 494,
   "total": 509,
   "cats": [
    {
@@ -1509,7 +1521,7 @@ window.PBZ_DATA = {
    {
     "id": "shaqi",
     "zh": "影之武装",
-    "cur": 23,
+    "cur": 24,
     "total": 24,
     "items": [
      [
@@ -1606,8 +1618,9 @@ window.PBZ_DATA = {
      [
       "虎炮",
       "XiMeng",
-      0,
-      "shaqi__TigerCannon"
+      1,
+      "shaqi__TigerCannon",
+      1
      ],
      [
       "雷霆枪",
@@ -1684,7 +1697,7 @@ window.PBZ_DATA = {
    {
     "id": "accessories",
     "zh": "饰品",
-    "cur": 61,
+    "cur": 62,
     "total": 62,
     "items": [
      [
@@ -1956,8 +1969,9 @@ window.PBZ_DATA = {
      [
       "百相傩面",
       "XiMeng",
-      0,
-      "accessory__AC_MagicWeapon"
+      1,
+      "accessory__AC_MagicWeapon",
+      0
      ],
      [
       "月雷华灯",
@@ -2245,7 +2259,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 153,
+    "cur": 154,
     "total": 161,
     "items": [
      [
@@ -2691,7 +2705,7 @@ window.PBZ_DATA = {
      [
       "山神庙",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "断魂崖",
@@ -3339,7 +3353,7 @@ window.PBZ_DATA = {
    {
     "id": "heishi",
     "zh": "黑石",
-    "cur": 38,
+    "cur": 40,
     "total": 40,
     "items": [
      [
@@ -3425,7 +3439,7 @@ window.PBZ_DATA = {
      [
       "黑石",
       "PangZhen",
-      0
+      1
      ],
      [
       "黑石",
@@ -3455,7 +3469,7 @@ window.PBZ_DATA = {
      [
       "黑石",
       "XiMeng",
-      0
+      1
      ],
      [
       "黑石",
@@ -3547,13 +3561,13 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 121,
+    "cur": 125,
     "total": 130,
     "items": [
      [
       "冷荼的记忆之花 · 其五：镜子和遗迹",
       "XiGu",
-      0
+      1
      ],
      [
       "拳痴铁狂的记忆之花 · 其二：不同的道路",
@@ -3818,7 +3832,7 @@ window.PBZ_DATA = {
      [
       "关于“怪物”的记忆之花 · 其一：细腿",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "玄礼的记忆之花 · 其六：掌控",
@@ -3838,7 +3852,7 @@ window.PBZ_DATA = {
      [
       "冷荼的记忆之花 · 其六：枯骨裂缝",
       "XiMeng",
-      0
+      1
      ],
      [
       "玉儿的记忆之花 · 其一：挣扎",
@@ -3868,7 +3882,7 @@ window.PBZ_DATA = {
      [
       "冷荼的记忆之花 · 其四：装载煌心之躯",
       "XiMeng",
-      0
+      1
      ],
      [
       "高员外的记忆之花 · 其一：囚命",
@@ -4214,7 +4228,8 @@ window.PBZ_DATA = {
    {
     "zh": "偃月刀",
     "level": 30,
-    "key": "weapon__RenOuYanYueDao"
+    "key": "weapon__RenOuYanYueDao",
+    "inHand": true
    }
   ],
   "shaqi": [
@@ -4265,9 +4280,9 @@ window.PBZ_DATA = {
     "key": "accessory__AC_HeavyAttackDamage"
    },
    {
-    "zh": "妙手千钧",
+    "zh": "妙手在握",
     "level": 1,
-    "key": "accessory__AC_Long"
+    "key": "accessory__AC_Tang"
    },
    {
     "zh": "正气凌然",
@@ -4277,56 +4292,27 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 54,
+  "done": 55,
   "active": 4,
   "failed": 0,
-  "none": 6,
+  "none": 5,
   "total": 64,
   "list": [
    {
-    "key": "MainCh3-PoJu",
-    "zh": "破局",
+    "key": "MainCh3-LongYuZuo",
+    "zh": "断魂",
     "type": "故事",
     "state": "active",
     "steps": [
      [
       "1",
-      "进入戏梦山庄",
-      2
-     ],
-     [
-      "S1",
-      "找到“戏票”",
-      2
-     ],
-     [
-      "S2",
-      "用戏票打开戏楼的大门",
-      2
-     ],
-     [
-      "2",
-      "寻找装载着“煌心”的“圣躯”所在地",
+      "登上断魂崖",
       1
-     ],
-     [
-      "3",
-      "前往断魂山",
-      0
-     ],
-     [
-      "S3",
-      "继续前进，找到可以轰开的墙壁",
-      0
-     ],
-     [
-      "S4",
-      "以虎炮轰开墙壁",
-      0
      ]
     ],
-    "goal": "寻找装载着“煌心”的“圣躯”所在地",
-    "stage": 4
+    "goal": "登上断魂崖",
+    "stage": 1,
+    "tracked": true
    },
    {
     "key": "MainCh1-2-GangTieJuTa",
@@ -4522,11 +4508,47 @@ window.PBZ_DATA = {
     ]
    },
    {
-    "key": "MainCh3-LongYuZuo",
-    "zh": "断魂",
+    "key": "MainCh3-PoJu",
+    "zh": "破局",
     "type": "故事",
-    "state": "none",
-    "stepCount": 1
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "进入戏梦山庄",
+      2
+     ],
+     [
+      "S1",
+      "找到“戏票”",
+      2
+     ],
+     [
+      "S2",
+      "用戏票打开戏楼的大门",
+      2
+     ],
+     [
+      "2",
+      "寻找装载着“煌心”的“圣躯”所在地",
+      2
+     ],
+     [
+      "S3",
+      "继续前进，找到可以轰开的墙壁",
+      2
+     ],
+     [
+      "S4",
+      "以虎炮轰开墙壁",
+      2
+     ],
+     [
+      "3",
+      "前往断魂山",
+      2
+     ]
+    ]
    },
    {
     "key": "HongFangZi",
