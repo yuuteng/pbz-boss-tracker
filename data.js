@@ -1,48 +1,48 @@
 window.PBZ_DATA = {
- "generatedAt": "2026-12-07T21:58:49.166Z",
+ "generatedAt": "2026-12-07T22:29:08.813Z",
  "latest": {
   "name": "AutoSave0",
-  "savedAt": "2026.12.07-22.58.16",
-  "playSeconds": 163087,
+  "savedAt": "2026.12.07-23.27.48",
+  "playSeconds": 164730,
   "difficulty": 3,
   "cycle": 0,
   "level": "PBZ_Duanhun_WP",
   "deaths": 135,
-  "dust": 582764,
+  "dust": 841171,
   "remainingDays": 52
  },
  "slots": [
   {
    "name": "AutoSave0",
-   "savedAt": "2026.12.07-22.58.16",
-   "playSeconds": 163087,
+   "savedAt": "2026.12.07-23.27.48",
+   "playSeconds": 164730,
    "difficulty": 3,
    "cycle": 0,
    "level": "PBZ_Duanhun_WP",
    "deaths": 135,
-   "dust": 582764,
+   "dust": 841171,
    "remainingDays": 52
   },
   {
    "name": "AutoSave1",
-   "savedAt": "2026.12.07-22.58.00",
-   "playSeconds": 163071,
+   "savedAt": "2026.12.07-23.27.48",
+   "playSeconds": 164730,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Zhengdaodaying_WP",
+   "level": "PBZ_Duanhun_WP",
    "deaths": 135,
-   "dust": 582764,
+   "dust": 841171,
    "remainingDays": 52
   },
   {
    "name": "AutoSave2",
-   "savedAt": "2026.12.07-22.53.17",
-   "playSeconds": 162829,
+   "savedAt": "2026.12.07-23.17.14",
+   "playSeconds": 164107,
    "difficulty": 3,
    "cycle": 0,
-   "level": "PBZ_Pangzhen_WP",
+   "level": "PBZ_Duanhun_WP",
    "deaths": 135,
-   "dust": 587764,
+   "dust": 633973,
    "remainingDays": 52
   },
   {
@@ -1305,7 +1305,13 @@ window.PBZ_DATA = {
    "map": "DuanHunYa",
    "order": 1,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 105590
+    }
+   }
   },
   {
    "id": "BP_Monster_PowerMan_P2",
@@ -1313,7 +1319,13 @@ window.PBZ_DATA = {
    "map": "DuanHunYa",
    "order": 2,
    "counted": true,
-   "records": {}
+   "records": {
+    "0_3": {
+     "attempts": 1,
+     "kills": 1,
+     "bestMs": 105964
+    }
+   }
   },
   {
    "id": "BP_Monster_LengTu",
@@ -1349,13 +1361,13 @@ window.PBZ_DATA = {
   }
  ],
  "collection": {
-  "cur": 494,
+  "cur": 505,
   "total": 509,
   "cats": [
    {
     "id": "weapons",
     "zh": "主武器",
-    "cur": 20,
+    "cur": 21,
     "total": 23,
     "items": [
      [
@@ -1465,8 +1477,9 @@ window.PBZ_DATA = {
      [
       "断肢锯",
       "DuanHunYa",
-      0,
-      "weapon__Jigsaw"
+      1,
+      "weapon__Jigsaw",
+      1
      ],
      [
       "紫冥剑",
@@ -2259,7 +2272,7 @@ window.PBZ_DATA = {
    {
     "id": "bells",
     "zh": "铃铛",
-    "cur": 154,
+    "cur": 159,
     "total": 161,
     "items": [
      [
@@ -2690,7 +2703,7 @@ window.PBZ_DATA = {
      [
       "寒崖冰窟",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "大梦倾颓处",
@@ -2700,7 +2713,7 @@ window.PBZ_DATA = {
      [
       "最后的正道营地",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "山神庙",
@@ -2715,17 +2728,17 @@ window.PBZ_DATA = {
      [
       "银白之路",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "巨物降服之地",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "巨物盘踞处",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "山庄后门",
@@ -3561,7 +3574,7 @@ window.PBZ_DATA = {
    {
     "id": "flowers",
     "zh": "记忆之花",
-    "cur": 125,
+    "cur": 130,
     "total": 130,
     "items": [
      [
@@ -3812,22 +3825,22 @@ window.PBZ_DATA = {
      [
       "玄礼的记忆之花 · 其五：融于“浊”者",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "关于“怪物”的记忆之花 · 其二：内讧",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "玄礼的记忆之花 · 其四：梦华",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "关于“怪物”的记忆之花 · 其三：主谋",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "关于“怪物”的记忆之花 · 其一：细腿",
@@ -3837,7 +3850,7 @@ window.PBZ_DATA = {
      [
       "玄礼的记忆之花 · 其六：掌控",
       "DuanHunYa",
-      0
+      1
      ],
      [
       "玉儿的记忆之花 · 其二：煌心实验",
@@ -4223,13 +4236,13 @@ window.PBZ_DATA = {
    {
     "zh": "乱莺剑",
     "level": 30,
-    "key": "weapon__LuanYing"
+    "key": "weapon__LuanYing",
+    "inHand": true
    },
    {
     "zh": "偃月刀",
     "level": 30,
-    "key": "weapon__RenOuYanYueDao",
-    "inHand": true
+    "key": "weapon__RenOuYanYueDao"
    }
   ],
   "shaqi": [
@@ -4292,8 +4305,8 @@ window.PBZ_DATA = {
   ]
  },
  "quests": {
-  "done": 56,
-  "active": 3,
+  "done": 57,
+  "active": 2,
   "failed": 0,
   "none": 2,
   "total": 61,
@@ -4917,56 +4930,6 @@ window.PBZ_DATA = {
     ]
    },
    {
-    "key": "XiaoCui",
-    "zh": "小翠",
-    "type": "异闻",
-    "state": "active",
-    "steps": [
-     [
-      "1",
-      "找到小翠的爷爷",
-      2
-     ],
-     [
-      "2",
-      "打开上山的门",
-      2
-     ],
-     [
-      "2-ex",
-      "陆三迁会到达宗祠吗？",
-      2
-     ],
-     [
-      "3",
-      "救出牢笼中的陆三迁",
-      2
-     ],
-     [
-      "4-A",
-      "陆三迁喝下了无根仙露，以后会再遇见他吗？",
-      2
-     ],
-     [
-      "5",
-      "找到小翠的父母",
-      1
-     ],
-     [
-      "4-B",
-      "陆三迁命不久矣，以后会再遇见他吗？",
-      0
-     ],
-     [
-      "6",
-      "找到陆三迁的孙女小翠",
-      0
-     ]
-    ],
-    "goal": "找到小翠的父母",
-    "stage": 6
-   },
-   {
     "key": "LanJiaGongZi",
     "zh": "兰家大少",
     "type": "异闻",
@@ -5511,6 +5474,54 @@ window.PBZ_DATA = {
       "1",
       "找到农户的弟弟下落",
       2
+     ]
+    ]
+   },
+   {
+    "key": "XiaoCui",
+    "zh": "小翠",
+    "type": "异闻",
+    "state": "done",
+    "steps": [
+     [
+      "1",
+      "找到小翠的爷爷",
+      2
+     ],
+     [
+      "2",
+      "打开上山的门",
+      2
+     ],
+     [
+      "2-ex",
+      "陆三迁会到达宗祠吗？",
+      2
+     ],
+     [
+      "3",
+      "救出牢笼中的陆三迁",
+      2
+     ],
+     [
+      "4-A",
+      "陆三迁喝下了无根仙露，以后会再遇见他吗？",
+      2
+     ],
+     [
+      "5",
+      "找到小翠的父母",
+      2
+     ],
+     [
+      "4-B",
+      "陆三迁命不久矣，以后会再遇见他吗？",
+      0
+     ],
+     [
+      "6",
+      "找到陆三迁的孙女小翠",
+      0
      ]
     ]
    },
